@@ -1,0 +1,9135 @@
+1
+00:00:00,160 --> 00:00:01,750
+
+In this video, you'll learn how to use
+
+2
+00:00:01,750 --> 00:00:01,760
+In this video, you'll learn how to use
+ 
+
+3
+00:00:01,760 --> 00:00:04,390
+In this video, you'll learn how to use
+the pandas library in Python. Now, if
+
+4
+00:00:04,390 --> 00:00:04,400
+the pandas library in Python. Now, if
+ 
+
+5
+00:00:04,400 --> 00:00:05,910
+the pandas library in Python. Now, if
+you're interested at all in data
+
+6
+00:00:05,910 --> 00:00:05,920
+you're interested at all in data
+ 
+
+7
+00:00:05,920 --> 00:00:08,390
+you're interested at all in data
+science, AI, machine learning, or data
+
+8
+00:00:08,390 --> 00:00:08,400
+science, AI, machine learning, or data
+ 
+
+9
+00:00:08,400 --> 00:00:11,030
+science, AI, machine learning, or data
+visualization, pandas is a must-learn.
+
+10
+00:00:11,030 --> 00:00:11,040
+visualization, pandas is a must-learn.
+ 
+
+11
+00:00:11,040 --> 00:00:12,870
+visualization, pandas is a must-learn.
+And fortunately, in just a short video
+
+12
+00:00:12,870 --> 00:00:12,880
+And fortunately, in just a short video
+ 
+
+13
+00:00:12,880 --> 00:00:14,629
+And fortunately, in just a short video
+like this, I can teach you almost all of
+
+14
+00:00:14,629 --> 00:00:14,639
+like this, I can teach you almost all of
+ 
+
+15
+00:00:14,639 --> 00:00:16,630
+like this, I can teach you almost all of
+the fundamentals that will get you quite
+
+16
+00:00:16,630 --> 00:00:16,640
+the fundamentals that will get you quite
+ 
+
+17
+00:00:16,640 --> 00:00:18,630
+the fundamentals that will get you quite
+far. So, with that said, let's get onto
+
+18
+00:00:18,630 --> 00:00:18,640
+far. So, with that said, let's get onto
+ 
+
+19
+00:00:18,640 --> 00:00:20,630
+far. So, with that said, let's get onto
+the computer and let me teach you pandas
+
+20
+00:00:20,630 --> 00:00:20,640
+the computer and let me teach you pandas
+ 
+
+21
+00:00:20,640 --> 00:00:22,630
+the computer and let me teach you pandas
+in Python. All right, so I've opened up
+
+22
+00:00:22,630 --> 00:00:22,640
+in Python. All right, so I've opened up
+ 
+
+23
+00:00:22,640 --> 00:00:24,390
+in Python. All right, so I've opened up
+a code editor here. Now, for this video,
+
+24
+00:00:24,390 --> 00:00:24,400
+a code editor here. Now, for this video,
+ 
+
+25
+00:00:24,400 --> 00:00:26,070
+a code editor here. Now, for this video,
+you can use anything that you want, but
+
+26
+00:00:26,070 --> 00:00:26,080
+you can use anything that you want, but
+ 
+
+27
+00:00:26,080 --> 00:00:27,349
+you can use anything that you want, but
+if you want to follow along with me,
+
+28
+00:00:27,349 --> 00:00:27,359
+if you want to follow along with me,
+ 
+
+29
+00:00:27,359 --> 00:00:29,349
+if you want to follow along with me,
+then I'd suggest using something like VS
+
+30
+00:00:29,349 --> 00:00:29,359
+then I'd suggest using something like VS
+ 
+
+31
+00:00:29,359 --> 00:00:32,069
+then I'd suggest using something like VS
+Code, Cursor, or potentially PyCharm.
+
+32
+00:00:32,069 --> 00:00:32,079
+Code, Cursor, or potentially PyCharm.
+ 
+
+33
+00:00:32,079 --> 00:00:33,190
+Code, Cursor, or potentially PyCharm.
+Now, that's because I'm going to show
+
+34
+00:00:33,190 --> 00:00:33,200
+Now, that's because I'm going to show
+ 
+
+35
+00:00:33,200 --> 00:00:34,870
+Now, that's because I'm going to show
+you how to write Pandanda's code from a
+
+36
+00:00:34,870 --> 00:00:34,880
+you how to write Pandanda's code from a
+ 
+
+37
+00:00:34,880 --> 00:00:36,950
+you how to write Pandanda's code from a
+normal Python file and also how to do it
+
+38
+00:00:36,950 --> 00:00:36,960
+normal Python file and also how to do it
+ 
+
+39
+00:00:36,960 --> 00:00:38,069
+normal Python file and also how to do it
+from something called a Jupyter
+
+40
+00:00:38,069 --> 00:00:38,079
+from something called a Jupyter
+ 
+
+41
+00:00:38,079 --> 00:00:39,750
+from something called a Jupyter
+notebook, which is quite useful when
+
+42
+00:00:39,750 --> 00:00:39,760
+notebook, which is quite useful when
+ 
+
+43
+00:00:39,760 --> 00:00:41,990
+notebook, which is quite useful when
+you're doing data related tasks. Okay,
+
+44
+00:00:41,990 --> 00:00:42,000
+you're doing data related tasks. Okay,
+ 
+
+45
+00:00:42,000 --> 00:00:43,510
+you're doing data related tasks. Okay,
+so first things first, if we want to
+
+46
+00:00:43,510 --> 00:00:43,520
+so first things first, if we want to
+ 
+
+47
+00:00:43,520 --> 00:00:45,750
+so first things first, if we want to
+work with pandas, we do need to install
+
+48
+00:00:45,750 --> 00:00:45,760
+work with pandas, we do need to install
+ 
+
+49
+00:00:45,760 --> 00:00:47,670
+work with pandas, we do need to install
+that. Now, in order to install pandas,
+
+50
+00:00:47,670 --> 00:00:47,680
+that. Now, in order to install pandas,
+ 
+
+51
+00:00:47,680 --> 00:00:48,950
+that. Now, in order to install pandas,
+you're going to go to your terminal or
+
+52
+00:00:48,950 --> 00:00:48,960
+you're going to go to your terminal or
+ 
+
+53
+00:00:48,960 --> 00:00:50,229
+you're going to go to your terminal or
+your command prompt and you're going to
+
+54
+00:00:50,229 --> 00:00:50,239
+your command prompt and you're going to
+ 
+
+55
+00:00:50,239 --> 00:00:52,869
+your command prompt and you're going to
+type pip install and then pandas. Now,
+
+56
+00:00:52,869 --> 00:00:52,879
+type pip install and then pandas. Now,
+ 
+
+57
+00:00:52,879 --> 00:00:54,630
+type pip install and then pandas. Now,
+if you're on Mac or Linux, you will need
+
+58
+00:00:54,630 --> 00:00:54,640
+if you're on Mac or Linux, you will need
+ 
+
+59
+00:00:54,640 --> 00:00:57,110
+if you're on Mac or Linux, you will need
+to use pip 3 install pandas. So, go
+
+60
+00:00:57,110 --> 00:00:57,120
+to use pip 3 install pandas. So, go
+ 
+
+61
+00:00:57,120 --> 00:00:58,790
+to use pip 3 install pandas. So, go
+ahead, run that command and install it.
+
+62
+00:00:58,790 --> 00:00:58,800
+ahead, run that command and install it.
+ 
+
+63
+00:00:58,800 --> 00:01:00,310
+ahead, run that command and install it.
+You can see in my case, it was already
+
+64
+00:01:00,310 --> 00:01:00,320
+You can see in my case, it was already
+ 
+
+65
+00:01:00,320 --> 00:01:02,150
+You can see in my case, it was already
+installed. Now, in case that's not
+
+66
+00:01:02,150 --> 00:01:02,160
+installed. Now, in case that's not
+ 
+
+67
+00:01:02,160 --> 00:01:03,910
+installed. Now, in case that's not
+working for you, you can also use a
+
+68
+00:01:03,910 --> 00:01:03,920
+working for you, you can also use a
+ 
+
+69
+00:01:03,920 --> 00:01:05,750
+working for you, you can also use a
+virtual environment to install this in.
+
+70
+00:01:05,750 --> 00:01:05,760
+virtual environment to install this in.
+ 
+
+71
+00:01:05,760 --> 00:01:06,870
+virtual environment to install this in.
+If you're familiar with virtual
+
+72
+00:01:06,870 --> 00:01:06,880
+If you're familiar with virtual
+ 
+
+73
+00:01:06,880 --> 00:01:08,230
+If you're familiar with virtual
+environments, you can go ahead and do
+
+74
+00:01:08,230 --> 00:01:08,240
+environments, you can go ahead and do
+ 
+
+75
+00:01:08,240 --> 00:01:10,310
+environments, you can go ahead and do
+that. One quick way to set one up is to
+
+76
+00:01:10,310 --> 00:01:10,320
+that. One quick way to set one up is to
+ 
+
+77
+00:01:10,320 --> 00:01:12,230
+that. One quick way to set one up is to
+use the UV command. This is something
+
+78
+00:01:12,230 --> 00:01:12,240
+use the UV command. This is something
+ 
+
+79
+00:01:12,240 --> 00:01:13,830
+use the UV command. This is something
+that you will need to install. So, I'll
+
+80
+00:01:13,830 --> 00:01:13,840
+that you will need to install. So, I'll
+ 
+
+81
+00:01:13,840 --> 00:01:15,270
+that you will need to install. So, I'll
+leave a video on screen that explains
+
+82
+00:01:15,270 --> 00:01:15,280
+leave a video on screen that explains
+ 
+
+83
+00:01:15,280 --> 00:01:17,109
+leave a video on screen that explains
+how to install this, but you can type
+
+84
+00:01:17,109 --> 00:01:17,119
+how to install this, but you can type
+ 
+
+85
+00:01:17,119 --> 00:01:19,270
+how to install this, but you can type
+uvit and then dot. That's going to
+
+86
+00:01:19,270 --> 00:01:19,280
+uvit and then dot. That's going to
+ 
+
+87
+00:01:19,280 --> 00:01:21,190
+uvit and then dot. That's going to
+create a virtual environment in the
+
+88
+00:01:21,190 --> 00:01:21,200
+create a virtual environment in the
+ 
+
+89
+00:01:21,200 --> 00:01:22,469
+create a virtual environment in the
+directory that you're currently inside
+
+90
+00:01:22,469 --> 00:01:22,479
+directory that you're currently inside
+ 
+
+91
+00:01:22,479 --> 00:01:24,070
+directory that you're currently inside
+of. So what I've done is I've opened a
+
+92
+00:01:24,070 --> 00:01:24,080
+of. So what I've done is I've opened a
+ 
+
+93
+00:01:24,080 --> 00:01:26,149
+of. So what I've done is I've opened a
+new folder here in VS Code and then I've
+
+94
+00:01:26,149 --> 00:01:26,159
+new folder here in VS Code and then I've
+ 
+
+95
+00:01:26,159 --> 00:01:28,789
+new folder here in VS Code and then I've
+typed uit from this pandas tutorial
+
+96
+00:01:28,789 --> 00:01:28,799
+typed uit from this pandas tutorial
+ 
+
+97
+00:01:28,799 --> 00:01:31,830
+typed uit from this pandas tutorial
+folder and then what I can do is type uv
+
+98
+00:01:31,830 --> 00:01:31,840
+folder and then what I can do is type uv
+ 
+
+99
+00:01:31,840 --> 00:01:33,910
+folder and then what I can do is type uv
+and then pandas. Now this has added it
+
+100
+00:01:33,910 --> 00:01:33,920
+and then pandas. Now this has added it
+ 
+
+101
+00:01:33,920 --> 00:01:35,749
+and then pandas. Now this has added it
+to my virtual environment. And now when
+
+102
+00:01:35,749 --> 00:01:35,759
+to my virtual environment. And now when
+ 
+
+103
+00:01:35,759 --> 00:01:37,670
+to my virtual environment. And now when
+I want to run my python code I would
+
+104
+00:01:37,670 --> 00:01:37,680
+I want to run my python code I would
+ 
+
+105
+00:01:37,680 --> 00:01:39,830
+I want to run my python code I would
+just use uv run and then the name of my
+
+106
+00:01:39,830 --> 00:01:39,840
+just use uv run and then the name of my
+ 
+
+107
+00:01:39,840 --> 00:01:42,230
+just use uv run and then the name of my
+python file and pandas will be available
+
+108
+00:01:42,230 --> 00:01:42,240
+python file and pandas will be available
+ 
+
+109
+00:01:42,240 --> 00:01:44,310
+python file and pandas will be available
+inside of that file. Okay. So I'm going
+
+110
+00:01:44,310 --> 00:01:44,320
+inside of that file. Okay. So I'm going
+ 
+
+111
+00:01:44,320 --> 00:01:46,069
+inside of that file. Okay. So I'm going
+to clear the terminal and for now we're
+
+112
+00:01:46,069 --> 00:01:46,079
+to clear the terminal and for now we're
+ 
+
+113
+00:01:46,079 --> 00:01:48,069
+to clear the terminal and for now we're
+going to start writing some pandas code.
+
+114
+00:01:48,069 --> 00:01:48,079
+going to start writing some pandas code.
+ 
+
+115
+00:01:48,079 --> 00:01:49,910
+going to start writing some pandas code.
+Okay, so in order to use pandas, we're
+
+116
+00:01:49,910 --> 00:01:49,920
+Okay, so in order to use pandas, we're
+ 
+
+117
+00:01:49,920 --> 00:01:54,310
+Okay, so in order to use pandas, we're
+going to say import pandas as pd. Okay,
+
+118
+00:01:54,310 --> 00:01:54,320
+going to say import pandas as pd. Okay,
+ 
+
+119
+00:01:54,320 --> 00:01:56,310
+going to say import pandas as pd. Okay,
+now you don't need to do this as pd, but
+
+120
+00:01:56,310 --> 00:01:56,320
+now you don't need to do this as pd, but
+ 
+
+121
+00:01:56,320 --> 00:01:58,149
+now you don't need to do this as pd, but
+it's common practice that anytime you
+
+122
+00:01:58,149 --> 00:01:58,159
+it's common practice that anytime you
+ 
+
+123
+00:01:58,159 --> 00:02:00,789
+it's common practice that anytime you
+import this module, you import it as pd,
+
+124
+00:02:00,789 --> 00:02:00,799
+import this module, you import it as pd,
+ 
+
+125
+00:02:00,799 --> 00:02:02,230
+import this module, you import it as pd,
+standing for pandas, because it's a
+
+126
+00:02:02,230 --> 00:02:02,240
+standing for pandas, because it's a
+ 
+
+127
+00:02:02,240 --> 00:02:04,069
+standing for pandas, because it's a
+little bit shorter and a bit easier for
+
+128
+00:02:04,069 --> 00:02:04,079
+little bit shorter and a bit easier for
+ 
+
+129
+00:02:04,079 --> 00:02:06,789
+little bit shorter and a bit easier for
+you to work with. Now, pandas has two
+
+130
+00:02:06,789 --> 00:02:06,799
+you to work with. Now, pandas has two
+ 
+
+131
+00:02:06,799 --> 00:02:09,190
+you to work with. Now, pandas has two
+main types that we need to understand.
+
+132
+00:02:09,190 --> 00:02:09,200
+main types that we need to understand.
+ 
+
+133
+00:02:09,200 --> 00:02:11,670
+main types that we need to understand.
+The first is a dataf frame, which we're
+
+134
+00:02:11,670 --> 00:02:11,680
+The first is a dataf frame, which we're
+ 
+
+135
+00:02:11,680 --> 00:02:13,350
+The first is a dataf frame, which we're
+going to talk about in a second, and the
+
+136
+00:02:13,350 --> 00:02:13,360
+going to talk about in a second, and the
+ 
+
+137
+00:02:13,360 --> 00:02:16,309
+going to talk about in a second, and the
+next is a series. Okay, a series is
+
+138
+00:02:16,309 --> 00:02:16,319
+next is a series. Okay, a series is
+ 
+
+139
+00:02:16,319 --> 00:02:18,790
+next is a series. Okay, a series is
+something like a row or a column. We'll
+
+140
+00:02:18,790 --> 00:02:18,800
+something like a row or a column. We'll
+ 
+
+141
+00:02:18,800 --> 00:02:20,309
+something like a row or a column. We'll
+discuss that in just one minute. Now,
+
+142
+00:02:20,309 --> 00:02:20,319
+discuss that in just one minute. Now,
+ 
+
+143
+00:02:20,319 --> 00:02:21,910
+discuss that in just one minute. Now,
+whenever you start working with pandas,
+
+144
+00:02:21,910 --> 00:02:21,920
+whenever you start working with pandas,
+ 
+
+145
+00:02:21,920 --> 00:02:23,190
+whenever you start working with pandas,
+typically the first thing that you're
+
+146
+00:02:23,190 --> 00:02:23,200
+typically the first thing that you're
+ 
+
+147
+00:02:23,200 --> 00:02:25,110
+typically the first thing that you're
+going to be doing is loading in some
+
+148
+00:02:25,110 --> 00:02:25,120
+going to be doing is loading in some
+ 
+
+149
+00:02:25,120 --> 00:02:26,869
+going to be doing is loading in some
+data. So, what I've done for this video
+
+150
+00:02:26,869 --> 00:02:26,879
+data. So, what I've done for this video
+ 
+
+151
+00:02:26,879 --> 00:02:30,550
+data. So, what I've done for this video
+is I've prepared a sample CSV file. CSV
+
+152
+00:02:30,550 --> 00:02:30,560
+is I've prepared a sample CSV file. CSV
+ 
+
+153
+00:02:30,560 --> 00:02:33,030
+is I've prepared a sample CSV file. CSV
+stands for commaepparated values. Now,
+
+154
+00:02:33,030 --> 00:02:33,040
+stands for commaepparated values. Now,
+ 
+
+155
+00:02:33,040 --> 00:02:34,949
+stands for commaepparated values. Now,
+pandas can work with all types of data,
+
+156
+00:02:34,949 --> 00:02:34,959
+pandas can work with all types of data,
+ 
+
+157
+00:02:34,959 --> 00:02:36,309
+pandas can work with all types of data,
+but it's common to work with something
+
+158
+00:02:36,309 --> 00:02:36,319
+but it's common to work with something
+ 
+
+159
+00:02:36,319 --> 00:02:38,790
+but it's common to work with something
+like CSV files or something like Excel
+
+160
+00:02:38,790 --> 00:02:38,800
+like CSV files or something like Excel
+ 
+
+161
+00:02:38,800 --> 00:02:40,710
+like CSV files or something like Excel
+spreadsheets. And that's because pandas
+
+162
+00:02:40,710 --> 00:02:40,720
+spreadsheets. And that's because pandas
+ 
+
+163
+00:02:40,720 --> 00:02:42,710
+spreadsheets. And that's because pandas
+is typically very good at representing
+
+164
+00:02:42,710 --> 00:02:42,720
+is typically very good at representing
+ 
+
+165
+00:02:42,720 --> 00:02:44,550
+is typically very good at representing
+two-dimensional data. So where you have
+
+166
+00:02:44,550 --> 00:02:44,560
+two-dimensional data. So where you have
+ 
+
+167
+00:02:44,560 --> 00:02:46,710
+two-dimensional data. So where you have
+some rows and you have some columns. So
+
+168
+00:02:46,710 --> 00:02:46,720
+some rows and you have some columns. So
+ 
+
+169
+00:02:46,720 --> 00:02:48,309
+some rows and you have some columns. So
+in this case we have a bunch of kind of
+
+170
+00:02:48,309 --> 00:02:48,319
+in this case we have a bunch of kind of
+ 
+
+171
+00:02:48,319 --> 00:02:50,309
+in this case we have a bunch of kind of
+headers right like we have an order ID,
+
+172
+00:02:50,309 --> 00:02:50,319
+headers right like we have an order ID,
+ 
+
+173
+00:02:50,319 --> 00:02:52,309
+headers right like we have an order ID,
+customer name, product, category,
+
+174
+00:02:52,309 --> 00:02:52,319
+customer name, product, category,
+ 
+
+175
+00:02:52,319 --> 00:02:54,630
+customer name, product, category,
+quantity, price, etc. And then we have
+
+176
+00:02:54,630 --> 00:02:54,640
+quantity, price, etc. And then we have
+ 
+
+177
+00:02:54,640 --> 00:02:55,910
+quantity, price, etc. And then we have
+all of these values. So we have the
+
+178
+00:02:55,910 --> 00:02:55,920
+all of these values. So we have the
+ 
+
+179
+00:02:55,920 --> 00:02:59,589
+all of these values. So we have the
+order ID, the name, laptop, etc. Now we
+
+180
+00:02:59,589 --> 00:02:59,599
+order ID, the name, laptop, etc. Now we
+ 
+
+181
+00:02:59,599 --> 00:03:01,350
+order ID, the name, laptop, etc. Now we
+can work with this in standard Python
+
+182
+00:03:01,350 --> 00:03:01,360
+can work with this in standard Python
+ 
+
+183
+00:03:01,360 --> 00:03:03,190
+can work with this in standard Python
+but pandas makes it a lot easier for us
+
+184
+00:03:03,190 --> 00:03:03,200
+but pandas makes it a lot easier for us
+ 
+
+185
+00:03:03,200 --> 00:03:05,270
+but pandas makes it a lot easier for us
+to work with this data. So we can load
+
+186
+00:03:05,270 --> 00:03:05,280
+to work with this data. So we can load
+ 
+
+187
+00:03:05,280 --> 00:03:07,509
+to work with this data. So we can load
+in this CSV file and we can also load in
+
+188
+00:03:07,509 --> 00:03:07,519
+in this CSV file and we can also load in
+ 
+
+189
+00:03:07,519 --> 00:03:09,509
+in this CSV file and we can also load in
+something like an Excel spreadsheet. And
+
+190
+00:03:09,509 --> 00:03:09,519
+something like an Excel spreadsheet. And
+ 
+
+191
+00:03:09,519 --> 00:03:11,030
+something like an Excel spreadsheet. And
+oftentimes when you're working with
+
+192
+00:03:11,030 --> 00:03:11,040
+oftentimes when you're working with
+ 
+
+193
+00:03:11,040 --> 00:03:12,869
+oftentimes when you're working with
+large machine learning libraries, it
+
+194
+00:03:12,869 --> 00:03:12,879
+large machine learning libraries, it
+ 
+
+195
+00:03:12,879 --> 00:03:14,869
+large machine learning libraries, it
+will already have Pandanda's data frames
+
+196
+00:03:14,869 --> 00:03:14,879
+will already have Pandanda's data frames
+ 
+
+197
+00:03:14,879 --> 00:03:17,190
+will already have Pandanda's data frames
+set up for you or you'll load data into
+
+198
+00:03:17,190 --> 00:03:17,200
+set up for you or you'll load data into
+ 
+
+199
+00:03:17,200 --> 00:03:18,949
+set up for you or you'll load data into
+those data frames before you pass them
+
+200
+00:03:18,949 --> 00:03:18,959
+those data frames before you pass them
+ 
+
+201
+00:03:18,959 --> 00:03:21,030
+those data frames before you pass them
+to your machine learning algorithm.
+
+202
+00:03:21,030 --> 00:03:21,040
+to your machine learning algorithm.
+ 
+
+203
+00:03:21,040 --> 00:03:22,869
+to your machine learning algorithm.
+Okay, so we have this data. If you want
+
+204
+00:03:22,869 --> 00:03:22,879
+Okay, so we have this data. If you want
+ 
+
+205
+00:03:22,879 --> 00:03:24,309
+Okay, so we have this data. If you want
+to download it, I will leave all of this
+
+206
+00:03:24,309 --> 00:03:24,319
+to download it, I will leave all of this
+ 
+
+207
+00:03:24,319 --> 00:03:26,070
+to download it, I will leave all of this
+code from the link in the description.
+
+208
+00:03:26,070 --> 00:03:26,080
+code from the link in the description.
+ 
+
+209
+00:03:26,080 --> 00:03:27,830
+code from the link in the description.
+There'll be a GitHub repository there.
+
+210
+00:03:27,830 --> 00:03:27,840
+There'll be a GitHub repository there.
+ 
+
+211
+00:03:27,840 --> 00:03:29,270
+There'll be a GitHub repository there.
+So you can simply download this and work
+
+212
+00:03:29,270 --> 00:03:29,280
+So you can simply download this and work
+ 
+
+213
+00:03:29,280 --> 00:03:31,350
+So you can simply download this and work
+with it for this video. Now in order to
+
+214
+00:03:31,350 --> 00:03:31,360
+with it for this video. Now in order to
+ 
+
+215
+00:03:31,360 --> 00:03:33,589
+with it for this video. Now in order to
+load in this file what we can do is we
+
+216
+00:03:33,589 --> 00:03:33,599
+load in this file what we can do is we
+ 
+
+217
+00:03:33,599 --> 00:03:36,229
+load in this file what we can do is we
+can say df which stands for dataf frame
+
+218
+00:03:36,229 --> 00:03:36,239
+can say df which stands for dataf frame
+ 
+
+219
+00:03:36,239 --> 00:03:39,750
+can say df which stands for dataf frame
+is equal to pd readad_csv
+
+220
+00:03:39,750 --> 00:03:39,760
+is equal to pd readad_csv
+ 
+
+221
+00:03:39,760 --> 00:03:43,110
+is equal to pd readad_csv
+and then we can read in the orders.csv.
+
+222
+00:03:43,110 --> 00:03:43,120
+and then we can read in the orders.csv.
+ 
+
+223
+00:03:43,120 --> 00:03:44,789
+and then we can read in the orders.csv.
+Okay, so this is going to load the CSV
+
+224
+00:03:44,789 --> 00:03:44,799
+Okay, so this is going to load the CSV
+ 
+
+225
+00:03:44,799 --> 00:03:46,470
+Okay, so this is going to load the CSV
+file for us and it's going to store it
+
+226
+00:03:46,470 --> 00:03:46,480
+file for us and it's going to store it
+ 
+
+227
+00:03:46,480 --> 00:03:48,390
+file for us and it's going to store it
+in a dataf frame. So what I want to do
+
+228
+00:03:48,390 --> 00:03:48,400
+in a dataf frame. So what I want to do
+ 
+
+229
+00:03:48,400 --> 00:03:50,229
+in a dataf frame. So what I want to do
+for now is I just want to print out the
+
+230
+00:03:50,229 --> 00:03:50,239
+for now is I just want to print out the
+ 
+
+231
+00:03:50,239 --> 00:03:51,670
+for now is I just want to print out the
+data frame and I want to show you what
+
+232
+00:03:51,670 --> 00:03:51,680
+data frame and I want to show you what
+ 
+
+233
+00:03:51,680 --> 00:03:53,110
+data frame and I want to show you what
+this looks like and we'll continue
+
+234
+00:03:53,110 --> 00:03:53,120
+this looks like and we'll continue
+ 
+
+235
+00:03:53,120 --> 00:03:54,309
+this looks like and we'll continue
+getting into a little bit more
+
+236
+00:03:54,309 --> 00:03:54,319
+getting into a little bit more
+ 
+
+237
+00:03:54,319 --> 00:03:56,710
+getting into a little bit more
+information. Okay, so from here if I
+
+238
+00:03:56,710 --> 00:03:56,720
+information. Okay, so from here if I
+ 
+
+239
+00:03:56,720 --> 00:03:59,350
+information. Okay, so from here if I
+want to run my code, I can type uv run
+
+240
+00:03:59,350 --> 00:03:59,360
+want to run my code, I can type uv run
+ 
+
+241
+00:03:59,360 --> 00:04:01,589
+want to run my code, I can type uv run
+and then main.py. This is going to run
+
+242
+00:04:01,589 --> 00:04:01,599
+and then main.py. This is going to run
+ 
+
+243
+00:04:01,599 --> 00:04:03,509
+and then main.py. This is going to run
+my pandas file for me. And you can see
+
+244
+00:04:03,509 --> 00:04:03,519
+my pandas file for me. And you can see
+ 
+
+245
+00:04:03,519 --> 00:04:05,110
+my pandas file for me. And you can see
+that it kind of prints out this data
+
+246
+00:04:05,110 --> 00:04:05,120
+that it kind of prints out this data
+ 
+
+247
+00:04:05,120 --> 00:04:07,830
+that it kind of prints out this data
+frame for me. And we get this well like
+
+248
+00:04:07,830 --> 00:04:07,840
+frame for me. And we get this well like
+ 
+
+249
+00:04:07,840 --> 00:04:10,470
+frame for me. And we get this well like
+table, right? So we have 40 rows and
+
+250
+00:04:10,470 --> 00:04:10,480
+table, right? So we have 40 rows and
+ 
+
+251
+00:04:10,480 --> 00:04:12,309
+table, right? So we have 40 rows and
+nine columns and it gives us all of this
+
+252
+00:04:12,309 --> 00:04:12,319
+nine columns and it gives us all of this
+ 
+
+253
+00:04:12,319 --> 00:04:13,750
+nine columns and it gives us all of this
+information. So I just want to show you
+
+254
+00:04:13,750 --> 00:04:13,760
+information. So I just want to show you
+ 
+
+255
+00:04:13,760 --> 00:04:15,190
+information. So I just want to show you
+that's kind of what the data frame looks
+
+256
+00:04:15,190 --> 00:04:15,200
+that's kind of what the data frame looks
+ 
+
+257
+00:04:15,200 --> 00:04:17,509
+that's kind of what the data frame looks
+like. Right now automatically when we
+
+258
+00:04:17,509 --> 00:04:17,519
+like. Right now automatically when we
+ 
+
+259
+00:04:17,519 --> 00:04:19,270
+like. Right now automatically when we
+load something in with the data frame,
+
+260
+00:04:19,270 --> 00:04:19,280
+load something in with the data frame,
+ 
+
+261
+00:04:19,280 --> 00:04:21,030
+load something in with the data frame,
+it's automatically going to assign
+
+262
+00:04:21,030 --> 00:04:21,040
+it's automatically going to assign
+ 
+
+263
+00:04:21,040 --> 00:04:23,749
+it's automatically going to assign
+indices to every single row that gets
+
+264
+00:04:23,749 --> 00:04:23,759
+indices to every single row that gets
+ 
+
+265
+00:04:23,759 --> 00:04:25,270
+indices to every single row that gets
+loaded in. Now, if you're confused by
+
+266
+00:04:25,270 --> 00:04:25,280
+loaded in. Now, if you're confused by
+ 
+
+267
+00:04:25,280 --> 00:04:26,469
+loaded in. Now, if you're confused by
+that, don't worry. I'm going to pull up
+
+268
+00:04:26,469 --> 00:04:26,479
+that, don't worry. I'm going to pull up
+ 
+
+269
+00:04:26,479 --> 00:04:28,230
+that, don't worry. I'm going to pull up
+a document right now so we can visualize
+
+270
+00:04:28,230 --> 00:04:28,240
+a document right now so we can visualize
+ 
+
+271
+00:04:28,240 --> 00:04:29,830
+a document right now so we can visualize
+what the data frame looks like better.
+
+272
+00:04:29,830 --> 00:04:29,840
+what the data frame looks like better.
+ 
+
+273
+00:04:29,840 --> 00:04:31,670
+what the data frame looks like better.
+And then we'll get into more code. Okay,
+
+274
+00:04:31,670 --> 00:04:31,680
+And then we'll get into more code. Okay,
+ 
+
+275
+00:04:31,680 --> 00:04:33,030
+And then we'll get into more code. Okay,
+so quick pause. We're going to get into
+
+276
+00:04:33,030 --> 00:04:33,040
+so quick pause. We're going to get into
+ 
+
+277
+00:04:33,040 --> 00:04:35,350
+so quick pause. We're going to get into
+it in 1 second after a quick word from
+
+278
+00:04:35,350 --> 00:04:35,360
+it in 1 second after a quick word from
+ 
+
+279
+00:04:35,360 --> 00:04:37,909
+it in 1 second after a quick word from
+our sponsor, Postmark. The simplest way
+
+280
+00:04:37,909 --> 00:04:37,919
+our sponsor, Postmark. The simplest way
+ 
+
+281
+00:04:37,919 --> 00:04:40,390
+our sponsor, Postmark. The simplest way
+to ensure your emails always reach your
+
+282
+00:04:40,390 --> 00:04:40,400
+to ensure your emails always reach your
+ 
+
+283
+00:04:40,400 --> 00:04:42,469
+to ensure your emails always reach your
+users. Look, we've all dealt with
+
+284
+00:04:42,469 --> 00:04:42,479
+users. Look, we've all dealt with
+ 
+
+285
+00:04:42,479 --> 00:04:44,710
+users. Look, we've all dealt with
+unreliable email delivery, whether it's
+
+286
+00:04:44,710 --> 00:04:44,720
+unreliable email delivery, whether it's
+ 
+
+287
+00:04:44,720 --> 00:04:47,030
+unreliable email delivery, whether it's
+password resets, notifications, or
+
+288
+00:04:47,030 --> 00:04:47,040
+password resets, notifications, or
+ 
+
+289
+00:04:47,040 --> 00:04:49,670
+password resets, notifications, or
+critical order confirmations. Postmark
+
+290
+00:04:49,670 --> 00:04:49,680
+critical order confirmations. Postmark
+ 
+
+291
+00:04:49,680 --> 00:04:51,670
+critical order confirmations. Postmark
+solves this by offering lightning fast
+
+292
+00:04:51,670 --> 00:04:51,680
+solves this by offering lightning fast
+ 
+
+293
+00:04:51,680 --> 00:04:53,830
+solves this by offering lightning fast
+delivery, ensuring your messages arrive
+
+294
+00:04:53,830 --> 00:04:53,840
+delivery, ensuring your messages arrive
+ 
+
+295
+00:04:53,840 --> 00:04:56,870
+delivery, ensuring your messages arrive
+in seconds, not in minutes. Now, plus
+
+296
+00:04:56,870 --> 00:04:56,880
+in seconds, not in minutes. Now, plus
+ 
+
+297
+00:04:56,880 --> 00:04:58,870
+in seconds, not in minutes. Now, plus
+with separate message streams, your
+
+298
+00:04:58,870 --> 00:04:58,880
+with separate message streams, your
+ 
+
+299
+00:04:58,880 --> 00:05:00,870
+with separate message streams, your
+transactional emails stay protected from
+
+300
+00:05:00,870 --> 00:05:00,880
+transactional emails stay protected from
+ 
+
+301
+00:05:00,880 --> 00:05:03,350
+transactional emails stay protected from
+marketing email reputation issues thanks
+
+302
+00:05:03,350 --> 00:05:03,360
+marketing email reputation issues thanks
+ 
+
+303
+00:05:03,360 --> 00:05:05,590
+marketing email reputation issues thanks
+to dedicated infrastructure. Postmark is
+
+304
+00:05:05,590 --> 00:05:05,600
+to dedicated infrastructure. Postmark is
+ 
+
+305
+00:05:05,600 --> 00:05:08,310
+to dedicated infrastructure. Postmark is
+built by developers for developers. It
+
+306
+00:05:08,310 --> 00:05:08,320
+built by developers for developers. It
+ 
+
+307
+00:05:08,320 --> 00:05:11,110
+built by developers for developers. It
+gives you simple, clean APIs that just
+
+308
+00:05:11,110 --> 00:05:11,120
+gives you simple, clean APIs that just
+ 
+
+309
+00:05:11,120 --> 00:05:13,749
+gives you simple, clean APIs that just
+work. It also has a user-friendly API
+
+310
+00:05:13,749 --> 00:05:13,759
+work. It also has a user-friendly API
+ 
+
+311
+00:05:13,759 --> 00:05:16,070
+work. It also has a user-friendly API
+explorer and a new MCP server that
+
+312
+00:05:16,070 --> 00:05:16,080
+explorer and a new MCP server that
+ 
+
+313
+00:05:16,080 --> 00:05:18,230
+explorer and a new MCP server that
+integrates easily with AI tools like
+
+314
+00:05:18,230 --> 00:05:18,240
+integrates easily with AI tools like
+ 
+
+315
+00:05:18,240 --> 00:05:21,270
+integrates easily with AI tools like
+Cursor, Claude, Bolt, and Lovable. Plus,
+
+316
+00:05:21,270 --> 00:05:21,280
+Cursor, Claude, Bolt, and Lovable. Plus,
+ 
+
+317
+00:05:21,280 --> 00:05:22,790
+Cursor, Claude, Bolt, and Lovable. Plus,
+you'll always know exactly what's
+
+318
+00:05:22,790 --> 00:05:22,800
+you'll always know exactly what's
+ 
+
+319
+00:05:22,800 --> 00:05:24,390
+you'll always know exactly what's
+happening to your emails thanks to
+
+320
+00:05:24,390 --> 00:05:24,400
+happening to your emails thanks to
+ 
+
+321
+00:05:24,400 --> 00:05:26,310
+happening to your emails thanks to
+detailed analytics and in-depth
+
+322
+00:05:26,310 --> 00:05:26,320
+detailed analytics and in-depth
+ 
+
+323
+00:05:26,320 --> 00:05:28,230
+detailed analytics and in-depth
+tracking. If you send any user
+
+324
+00:05:28,230 --> 00:05:28,240
+tracking. If you send any user
+ 
+
+325
+00:05:28,240 --> 00:05:30,150
+tracking. If you send any user
+notifications, receipts, shipping
+
+326
+00:05:30,150 --> 00:05:30,160
+notifications, receipts, shipping
+ 
+
+327
+00:05:30,160 --> 00:05:31,990
+notifications, receipts, shipping
+updates, reminders, or honestly just
+
+328
+00:05:31,990 --> 00:05:32,000
+updates, reminders, or honestly just
+ 
+
+329
+00:05:32,000 --> 00:05:34,469
+updates, reminders, or honestly just
+need a reliable email service, you need
+
+330
+00:05:34,469 --> 00:05:34,479
+need a reliable email service, you need
+ 
+
+331
+00:05:34,479 --> 00:05:36,629
+need a reliable email service, you need
+Postmark. They have a delivery rate of
+
+332
+00:05:36,629 --> 00:05:36,639
+Postmark. They have a delivery rate of
+ 
+
+333
+00:05:36,639 --> 00:05:40,150
+Postmark. They have a delivery rate of
+99% and stellar customer support. Just
+
+334
+00:05:40,150 --> 00:05:40,160
+99% and stellar customer support. Just
+ 
+
+335
+00:05:40,160 --> 00:05:42,390
+99% and stellar customer support. Just
+check out their G2. Stop fighting with
+
+336
+00:05:42,390 --> 00:05:42,400
+check out their G2. Stop fighting with
+ 
+
+337
+00:05:42,400 --> 00:05:44,150
+check out their G2. Stop fighting with
+spam filters and start focusing on
+
+338
+00:05:44,150 --> 00:05:44,160
+spam filters and start focusing on
+ 
+
+339
+00:05:44,160 --> 00:05:46,070
+spam filters and start focusing on
+building great features by visiting
+
+340
+00:05:46,070 --> 00:05:46,080
+building great features by visiting
+ 
+
+341
+00:05:46,080 --> 00:05:49,830
+building great features by visiting
+postmarkapp.com/lp/techwithtim
+
+342
+00:05:49,830 --> 00:05:49,840
+
+ 
+
+343
+00:05:49,840 --> 00:05:52,150
+
+and use the coupon code techim to get
+
+344
+00:05:52,150 --> 00:05:52,160
+and use the coupon code techim to get
+ 
+
+345
+00:05:52,160 --> 00:05:55,270
+and use the coupon code techim to get
+20% off any plan for 3 months. Thanks to
+
+346
+00:05:55,270 --> 00:05:55,280
+20% off any plan for 3 months. Thanks to
+ 
+
+347
+00:05:55,280 --> 00:05:57,430
+20% off any plan for 3 months. Thanks to
+Postmark. Now, let's get back into it.
+
+348
+00:05:57,430 --> 00:05:57,440
+Postmark. Now, let's get back into it.
+ 
+
+349
+00:05:57,440 --> 00:05:58,550
+Postmark. Now, let's get back into it.
+All right, so I've just prepared a
+
+350
+00:05:58,550 --> 00:05:58,560
+All right, so I've just prepared a
+ 
+
+351
+00:05:58,560 --> 00:06:00,230
+All right, so I've just prepared a
+readme file which will also be available
+
+352
+00:06:00,230 --> 00:06:00,240
+readme file which will also be available
+ 
+
+353
+00:06:00,240 --> 00:06:01,749
+readme file which will also be available
+to download just to make this a little
+
+354
+00:06:01,749 --> 00:06:01,759
+to download just to make this a little
+ 
+
+355
+00:06:01,759 --> 00:06:03,830
+to download just to make this a little
+bit easier to follow along with. So you
+
+356
+00:06:03,830 --> 00:06:03,840
+bit easier to follow along with. So you
+ 
+
+357
+00:06:03,840 --> 00:06:05,990
+bit easier to follow along with. So you
+can see first, what is pandas? Pandas is
+
+358
+00:06:05,990 --> 00:06:06,000
+can see first, what is pandas? Pandas is
+ 
+
+359
+00:06:06,000 --> 00:06:07,510
+can see first, what is pandas? Pandas is
+an open source Python library designed
+
+360
+00:06:07,510 --> 00:06:07,520
+an open source Python library designed
+ 
+
+361
+00:06:07,520 --> 00:06:09,510
+an open source Python library designed
+for data manipulation and analysis. We
+
+362
+00:06:09,510 --> 00:06:09,520
+for data manipulation and analysis. We
+ 
+
+363
+00:06:09,520 --> 00:06:11,110
+for data manipulation and analysis. We
+already discussed that. And there's two
+
+364
+00:06:11,110 --> 00:06:11,120
+already discussed that. And there's two
+ 
+
+365
+00:06:11,120 --> 00:06:12,469
+already discussed that. And there's two
+core data structures that we're
+
+366
+00:06:12,469 --> 00:06:12,479
+core data structures that we're
+ 
+
+367
+00:06:12,479 --> 00:06:14,950
+core data structures that we're
+concerned with. Series, which is a 1D
+
+368
+00:06:14,950 --> 00:06:14,960
+concerned with. Series, which is a 1D
+ 
+
+369
+00:06:14,960 --> 00:06:16,309
+concerned with. Series, which is a 1D
+labeled array, so something like a
+
+370
+00:06:16,309 --> 00:06:16,319
+labeled array, so something like a
+ 
+
+371
+00:06:16,319 --> 00:06:18,309
+labeled array, so something like a
+column or maybe a row. And then a dataf
+
+372
+00:06:18,309 --> 00:06:18,319
+column or maybe a row. And then a dataf
+ 
+
+373
+00:06:18,319 --> 00:06:21,029
+column or maybe a row. And then a dataf
+frame, a 2D labeled data structure, like
+
+374
+00:06:21,029 --> 00:06:21,039
+frame, a 2D labeled data structure, like
+ 
+
+375
+00:06:21,039 --> 00:06:23,350
+frame, a 2D labeled data structure, like
+a full spreadsheet or a SQL table. So
+
+376
+00:06:23,350 --> 00:06:23,360
+a full spreadsheet or a SQL table. So
+ 
+
+377
+00:06:23,360 --> 00:06:25,029
+a full spreadsheet or a SQL table. So
+what we just loaded in there and created
+
+378
+00:06:25,029 --> 00:06:25,039
+what we just loaded in there and created
+ 
+
+379
+00:06:25,039 --> 00:06:27,029
+what we just loaded in there and created
+is a data frame. We'll just read the
+
+380
+00:06:27,029 --> 00:06:27,039
+is a data frame. We'll just read the
+ 
+
+381
+00:06:27,039 --> 00:06:29,029
+is a data frame. We'll just read the
+definition, which is a two-dimensional
+
+382
+00:06:29,029 --> 00:06:29,039
+definition, which is a two-dimensional
+ 
+
+383
+00:06:29,039 --> 00:06:31,350
+definition, which is a two-dimensional
+tabular data structure with labeled rows
+
+384
+00:06:31,350 --> 00:06:31,360
+tabular data structure with labeled rows
+ 
+
+385
+00:06:31,360 --> 00:06:33,590
+tabular data structure with labeled rows
+and columns. Think of it like a Python
+
+386
+00:06:33,590 --> 00:06:33,600
+and columns. Think of it like a Python
+ 
+
+387
+00:06:33,600 --> 00:06:35,189
+and columns. Think of it like a Python
+native spreadsheet, but much more
+
+388
+00:06:35,189 --> 00:06:35,199
+native spreadsheet, but much more
+ 
+
+389
+00:06:35,199 --> 00:06:37,270
+native spreadsheet, but much more
+powerful and programmable. Now, a few
+
+390
+00:06:37,270 --> 00:06:37,280
+powerful and programmable. Now, a few
+ 
+
+391
+00:06:37,280 --> 00:06:38,629
+powerful and programmable. Now, a few
+key features you should know. We have
+
+392
+00:06:38,629 --> 00:06:38,639
+key features you should know. We have
+ 
+
+393
+00:06:38,639 --> 00:06:41,189
+key features you should know. We have
+labelbased indexing, column-wise and
+
+394
+00:06:41,189 --> 00:06:41,199
+labelbased indexing, column-wise and
+ 
+
+395
+00:06:41,199 --> 00:06:42,710
+labelbased indexing, column-wise and
+row-wise operations. That means we can
+
+396
+00:06:42,710 --> 00:06:42,720
+row-wise operations. That means we can
+ 
+
+397
+00:06:42,720 --> 00:06:44,629
+row-wise operations. That means we can
+do operations on the entire row or the
+
+398
+00:06:44,629 --> 00:06:44,639
+do operations on the entire row or the
+ 
+
+399
+00:06:44,639 --> 00:06:46,790
+do operations on the entire row or the
+entire column. Support for various data
+
+400
+00:06:46,790 --> 00:06:46,800
+entire column. Support for various data
+ 
+
+401
+00:06:46,800 --> 00:06:48,790
+entire column. Support for various data
+types. Okay? And then this is extremely
+
+402
+00:06:48,790 --> 00:06:48,800
+types. Okay? And then this is extremely
+ 
+
+403
+00:06:48,800 --> 00:06:51,029
+types. Okay? And then this is extremely
+fast. So, it's built on NumPy in the
+
+404
+00:06:51,029 --> 00:06:51,039
+fast. So, it's built on NumPy in the
+ 
+
+405
+00:06:51,039 --> 00:06:53,270
+fast. So, it's built on NumPy in the
+background, which is just a much faster
+
+406
+00:06:53,270 --> 00:06:53,280
+background, which is just a much faster
+ 
+
+407
+00:06:53,280 --> 00:06:55,749
+background, which is just a much faster
+kind of C-based library that doesn't use
+
+408
+00:06:55,749 --> 00:06:55,759
+kind of C-based library that doesn't use
+ 
+
+409
+00:06:55,759 --> 00:06:57,350
+kind of C-based library that doesn't use
+all of the built-in Python types. So,
+
+410
+00:06:57,350 --> 00:06:57,360
+all of the built-in Python types. So,
+ 
+
+411
+00:06:57,360 --> 00:06:58,710
+all of the built-in Python types. So,
+it's much more performant than simply
+
+412
+00:06:58,710 --> 00:06:58,720
+it's much more performant than simply
+ 
+
+413
+00:06:58,720 --> 00:07:00,710
+it's much more performant than simply
+using like a two-dimensional list in
+
+414
+00:07:00,710 --> 00:07:00,720
+using like a two-dimensional list in
+ 
+
+415
+00:07:00,720 --> 00:07:02,870
+using like a two-dimensional list in
+Python. Now just a few examples quickly
+
+416
+00:07:02,870 --> 00:07:02,880
+Python. Now just a few examples quickly
+ 
+
+417
+00:07:02,880 --> 00:07:04,070
+Python. Now just a few examples quickly
+just to kind of look at the data frame,
+
+418
+00:07:04,070 --> 00:07:04,080
+just to kind of look at the data frame,
+ 
+
+419
+00:07:04,080 --> 00:07:05,830
+just to kind of look at the data frame,
+right? So this is an example of manually
+
+420
+00:07:05,830 --> 00:07:05,840
+right? So this is an example of manually
+ 
+
+421
+00:07:05,840 --> 00:07:07,430
+right? So this is an example of manually
+creating a data frame. So what we could
+
+422
+00:07:07,430 --> 00:07:07,440
+creating a data frame. So what we could
+ 
+
+423
+00:07:07,440 --> 00:07:09,510
+creating a data frame. So what we could
+do is we could have a dictionary. We can
+
+424
+00:07:09,510 --> 00:07:09,520
+do is we could have a dictionary. We can
+ 
+
+425
+00:07:09,520 --> 00:07:11,749
+do is we could have a dictionary. We can
+have some names, ages and countries
+
+426
+00:07:11,749 --> 00:07:11,759
+have some names, ages and countries
+ 
+
+427
+00:07:11,759 --> 00:07:13,350
+have some names, ages and countries
+where we have kind of profiles like
+
+428
+00:07:13,350 --> 00:07:13,360
+where we have kind of profiles like
+ 
+
+429
+00:07:13,360 --> 00:07:15,430
+where we have kind of profiles like
+this. We have Alice who's 25 who lives
+
+430
+00:07:15,430 --> 00:07:15,440
+this. We have Alice who's 25 who lives
+ 
+
+431
+00:07:15,440 --> 00:07:18,230
+this. We have Alice who's 25 who lives
+in the USA. Bob who's 30 who lives in
+
+432
+00:07:18,230 --> 00:07:18,240
+in the USA. Bob who's 30 who lives in
+ 
+
+433
+00:07:18,240 --> 00:07:21,110
+in the USA. Bob who's 30 who lives in
+Canada. Charlie 35 lives in UK. And then
+
+434
+00:07:21,110 --> 00:07:21,120
+Canada. Charlie 35 lives in UK. And then
+ 
+
+435
+00:07:21,120 --> 00:07:22,550
+Canada. Charlie 35 lives in UK. And then
+you can see if we print this out, this
+
+436
+00:07:22,550 --> 00:07:22,560
+you can see if we print this out, this
+ 
+
+437
+00:07:22,560 --> 00:07:24,230
+you can see if we print this out, this
+is what the data frame would look like.
+
+438
+00:07:24,230 --> 00:07:24,240
+is what the data frame would look like.
+ 
+
+439
+00:07:24,240 --> 00:07:25,909
+is what the data frame would look like.
+Now the reason why I'm showing you this
+
+440
+00:07:25,909 --> 00:07:25,919
+Now the reason why I'm showing you this
+ 
+
+441
+00:07:25,919 --> 00:07:27,430
+Now the reason why I'm showing you this
+example is because notice we have these
+
+442
+00:07:27,430 --> 00:07:27,440
+example is because notice we have these
+ 
+
+443
+00:07:27,440 --> 00:07:30,950
+example is because notice we have these
+indices 0 1 and two. So these are kind
+
+444
+00:07:30,950 --> 00:07:30,960
+indices 0 1 and two. So these are kind
+ 
+
+445
+00:07:30,960 --> 00:07:33,510
+indices 0 1 and two. So these are kind
+of the indexes of each row. So even
+
+446
+00:07:33,510 --> 00:07:33,520
+of the indexes of each row. So even
+ 
+
+447
+00:07:33,520 --> 00:07:35,189
+of the indexes of each row. So even
+though we didn't include any indexes
+
+448
+00:07:35,189 --> 00:07:35,199
+though we didn't include any indexes
+ 
+
+449
+00:07:35,199 --> 00:07:37,189
+though we didn't include any indexes
+here, by default when we create a data
+
+450
+00:07:37,189 --> 00:07:37,199
+here, by default when we create a data
+ 
+
+451
+00:07:37,199 --> 00:07:39,270
+here, by default when we create a data
+frame, every single row is given this
+
+452
+00:07:39,270 --> 00:07:39,280
+frame, every single row is given this
+ 
+
+453
+00:07:39,280 --> 00:07:41,670
+frame, every single row is given this
+index. So the first row is index zero,
+
+454
+00:07:41,670 --> 00:07:41,680
+index. So the first row is index zero,
+ 
+
+455
+00:07:41,680 --> 00:07:43,990
+index. So the first row is index zero,
+the second row index one, the last row
+
+456
+00:07:43,990 --> 00:07:44,000
+the second row index one, the last row
+ 
+
+457
+00:07:44,000 --> 00:07:45,990
+the second row index one, the last row
+index two. Okay, so it's important to
+
+458
+00:07:45,990 --> 00:07:46,000
+index two. Okay, so it's important to
+ 
+
+459
+00:07:46,000 --> 00:07:47,350
+index two. Okay, so it's important to
+know that because that's a way that you
+
+460
+00:07:47,350 --> 00:07:47,360
+know that because that's a way that you
+ 
+
+461
+00:07:47,360 --> 00:07:50,150
+know that because that's a way that you
+can locate data in a dataf frame. Now,
+
+462
+00:07:50,150 --> 00:07:50,160
+can locate data in a dataf frame. Now,
+ 
+
+463
+00:07:50,160 --> 00:07:51,670
+can locate data in a dataf frame. Now,
+in terms of loading a data frame, and
+
+464
+00:07:51,670 --> 00:07:51,680
+in terms of loading a data frame, and
+ 
+
+465
+00:07:51,680 --> 00:07:52,790
+in terms of loading a data frame, and
+I'm going to go back into the code and
+
+466
+00:07:52,790 --> 00:07:52,800
+I'm going to go back into the code and
+ 
+
+467
+00:07:52,800 --> 00:07:54,230
+I'm going to go back into the code and
+show you some examples here. I just want
+
+468
+00:07:54,230 --> 00:07:54,240
+show you some examples here. I just want
+ 
+
+469
+00:07:54,240 --> 00:07:55,990
+show you some examples here. I just want
+to quickly show you what I have here. We
+
+470
+00:07:55,990 --> 00:07:56,000
+to quickly show you what I have here. We
+ 
+
+471
+00:07:56,000 --> 00:07:57,430
+to quickly show you what I have here. We
+have kind of three main ways. There's a
+
+472
+00:07:57,430 --> 00:07:57,440
+have kind of three main ways. There's a
+ 
+
+473
+00:07:57,440 --> 00:07:58,710
+have kind of three main ways. There's a
+few other ways as well, but these are
+
+474
+00:07:58,710 --> 00:07:58,720
+few other ways as well, but these are
+ 
+
+475
+00:07:58,720 --> 00:08:00,950
+few other ways as well, but these are
+the popular ones. We can load from a CSV
+
+476
+00:08:00,950 --> 00:08:00,960
+the popular ones. We can load from a CSV
+ 
+
+477
+00:08:00,960 --> 00:08:02,710
+the popular ones. We can load from a CSV
+file, which we've already done. We could
+
+478
+00:08:02,710 --> 00:08:02,720
+file, which we've already done. We could
+ 
+
+479
+00:08:02,720 --> 00:08:05,589
+file, which we've already done. We could
+load from an Excel document, so an XLSX
+
+480
+00:08:05,589 --> 00:08:05,599
+load from an Excel document, so an XLSX
+ 
+
+481
+00:08:05,599 --> 00:08:07,430
+load from an Excel document, so an XLSX
+document. You could download this from
+
+482
+00:08:07,430 --> 00:08:07,440
+document. You could download this from
+ 
+
+483
+00:08:07,440 --> 00:08:08,869
+document. You could download this from
+Google Sheets, for example, or if you
+
+484
+00:08:08,869 --> 00:08:08,879
+Google Sheets, for example, or if you
+ 
+
+485
+00:08:08,879 --> 00:08:10,390
+Google Sheets, for example, or if you
+have Microsoft Excel, obviously, you
+
+486
+00:08:10,390 --> 00:08:10,400
+have Microsoft Excel, obviously, you
+ 
+
+487
+00:08:10,400 --> 00:08:11,909
+have Microsoft Excel, obviously, you
+could just open that. And then you can
+
+488
+00:08:11,909 --> 00:08:11,919
+could just open that. And then you can
+ 
+
+489
+00:08:11,919 --> 00:08:14,390
+could just open that. And then you can
+manually create one from a dictionary,
+
+490
+00:08:14,390 --> 00:08:14,400
+manually create one from a dictionary,
+ 
+
+491
+00:08:14,400 --> 00:08:15,749
+manually create one from a dictionary,
+something like this. You could actually
+
+492
+00:08:15,749 --> 00:08:15,759
+something like this. You could actually
+ 
+
+493
+00:08:15,759 --> 00:08:17,189
+something like this. You could actually
+have an empty data frame and then
+
+494
+00:08:17,189 --> 00:08:17,199
+have an empty data frame and then
+ 
+
+495
+00:08:17,199 --> 00:08:19,189
+have an empty data frame and then
+populate it later. But for now, these
+
+496
+00:08:19,189 --> 00:08:19,199
+populate it later. But for now, these
+ 
+
+497
+00:08:19,199 --> 00:08:21,189
+populate it later. But for now, these
+are kind of the three main ways. Okay,
+
+498
+00:08:21,189 --> 00:08:21,199
+are kind of the three main ways. Okay,
+ 
+
+499
+00:08:21,199 --> 00:08:23,029
+are kind of the three main ways. Okay,
+so let's close that. Let's go back into
+
+500
+00:08:23,029 --> 00:08:23,039
+so let's close that. Let's go back into
+ 
+
+501
+00:08:23,039 --> 00:08:24,469
+so let's close that. Let's go back into
+the code editor and let's start messing
+
+502
+00:08:24,469 --> 00:08:24,479
+the code editor and let's start messing
+ 
+
+503
+00:08:24,479 --> 00:08:26,710
+the code editor and let's start messing
+around with some more pandas operations.
+
+504
+00:08:26,710 --> 00:08:26,720
+around with some more pandas operations.
+ 
+
+505
+00:08:26,720 --> 00:08:28,230
+around with some more pandas operations.
+All right, so first things first, I
+
+506
+00:08:28,230 --> 00:08:28,240
+All right, so first things first, I
+ 
+
+507
+00:08:28,240 --> 00:08:29,589
+All right, so first things first, I
+actually don't really want to work in
+
+508
+00:08:29,589 --> 00:08:29,599
+actually don't really want to work in
+ 
+
+509
+00:08:29,599 --> 00:08:31,670
+actually don't really want to work in
+sort of inside of sort a normal Python
+
+510
+00:08:31,670 --> 00:08:31,680
+sort of inside of sort a normal Python
+ 
+
+511
+00:08:31,680 --> 00:08:33,670
+sort of inside of sort a normal Python
+file. The reason for that is that this
+
+512
+00:08:33,670 --> 00:08:33,680
+file. The reason for that is that this
+ 
+
+513
+00:08:33,680 --> 00:08:35,029
+file. The reason for that is that this
+isn't really the best way to work with
+
+514
+00:08:35,029 --> 00:08:35,039
+isn't really the best way to work with
+ 
+
+515
+00:08:35,039 --> 00:08:36,630
+isn't really the best way to work with
+pandas because a lot of times when we're
+
+516
+00:08:36,630 --> 00:08:36,640
+pandas because a lot of times when we're
+ 
+
+517
+00:08:36,640 --> 00:08:38,310
+pandas because a lot of times when we're
+dealing with pandas, we want to really
+
+518
+00:08:38,310 --> 00:08:38,320
+dealing with pandas, we want to really
+ 
+
+519
+00:08:38,320 --> 00:08:39,909
+dealing with pandas, we want to really
+quickly be able to run and execute
+
+520
+00:08:39,909 --> 00:08:39,919
+quickly be able to run and execute
+ 
+
+521
+00:08:39,919 --> 00:08:41,750
+quickly be able to run and execute
+different parts of our code and kind of
+
+522
+00:08:41,750 --> 00:08:41,760
+different parts of our code and kind of
+ 
+
+523
+00:08:41,760 --> 00:08:44,149
+different parts of our code and kind of
+analyze, clean, and interpret data.
+
+524
+00:08:44,149 --> 00:08:44,159
+analyze, clean, and interpret data.
+ 
+
+525
+00:08:44,159 --> 00:08:45,269
+analyze, clean, and interpret data.
+That's really what the point of this
+
+526
+00:08:45,269 --> 00:08:45,279
+That's really what the point of this
+ 
+
+527
+00:08:45,279 --> 00:08:47,829
+That's really what the point of this
+library is. So what we can do is we can
+
+528
+00:08:47,829 --> 00:08:47,839
+library is. So what we can do is we can
+ 
+
+529
+00:08:47,839 --> 00:08:49,190
+library is. So what we can do is we can
+open something called a Jupyter
+
+530
+00:08:49,190 --> 00:08:49,200
+open something called a Jupyter
+ 
+
+531
+00:08:49,200 --> 00:08:51,030
+open something called a Jupyter
+notebook. Now in order to do that if
+
+532
+00:08:51,030 --> 00:08:51,040
+notebook. Now in order to do that if
+ 
+
+533
+00:08:51,040 --> 00:08:52,949
+notebook. Now in order to do that if
+you're working inside of VS Code or any
+
+534
+00:08:52,949 --> 00:08:52,959
+you're working inside of VS Code or any
+ 
+
+535
+00:08:52,959 --> 00:08:54,949
+you're working inside of VS Code or any
+VS code fork so something like cursor
+
+536
+00:08:54,949 --> 00:08:54,959
+VS code fork so something like cursor
+ 
+
+537
+00:08:54,959 --> 00:08:56,630
+VS code fork so something like cursor
+then what you can do is hit control
+
+538
+00:08:56,630 --> 00:08:56,640
+then what you can do is hit control
+ 
+
+539
+00:08:56,640 --> 00:08:59,670
+then what you can do is hit control
+shiftp okay or commandshiftp depending
+
+540
+00:08:59,670 --> 00:08:59,680
+shiftp okay or commandshiftp depending
+ 
+
+541
+00:08:59,680 --> 00:09:01,430
+shiftp okay or commandshiftp depending
+on your operating system and you can
+
+542
+00:09:01,430 --> 00:09:01,440
+on your operating system and you can
+ 
+
+543
+00:09:01,440 --> 00:09:05,750
+on your operating system and you can
+type new jupitter notebook okay now in
+
+544
+00:09:05,750 --> 00:09:05,760
+type new jupitter notebook okay now in
+ 
+
+545
+00:09:05,760 --> 00:09:07,269
+type new jupitter notebook okay now in
+order for this to work you do need the
+
+546
+00:09:07,269 --> 00:09:07,279
+order for this to work you do need the
+ 
+
+547
+00:09:07,279 --> 00:09:09,110
+order for this to work you do need the
+python extension installed on your
+
+548
+00:09:09,110 --> 00:09:09,120
+python extension installed on your
+ 
+
+549
+00:09:09,120 --> 00:09:10,230
+python extension installed on your
+computer I'm going to show you how you
+
+550
+00:09:10,230 --> 00:09:10,240
+computer I'm going to show you how you
+ 
+
+551
+00:09:10,240 --> 00:09:11,990
+computer I'm going to show you how you
+get that in one second but for now we're
+
+552
+00:09:11,990 --> 00:09:12,000
+get that in one second but for now we're
+ 
+
+553
+00:09:12,000 --> 00:09:13,269
+get that in one second but for now we're
+going to do this we're going to create a
+
+554
+00:09:13,269 --> 00:09:13,279
+going to do this we're going to create a
+ 
+
+555
+00:09:13,279 --> 00:09:15,190
+going to do this we're going to create a
+new Jupyter notebook you also could just
+
+556
+00:09:15,190 --> 00:09:15,200
+new Jupyter notebook you also could just
+ 
+
+557
+00:09:15,200 --> 00:09:18,389
+new Jupyter notebook you also could just
+make a new file that ends in i pi andb
+
+558
+00:09:18,389 --> 00:09:18,399
+make a new file that ends in i pi andb
+ 
+
+559
+00:09:18,399 --> 00:09:20,470
+make a new file that ends in i pi andb
+okay now I'm going to save this file.
+
+560
+00:09:20,470 --> 00:09:20,480
+okay now I'm going to save this file.
+ 
+
+561
+00:09:20,480 --> 00:09:23,910
+okay now I'm going to save this file.
+So, I'll just save it here as notebook.
+
+562
+00:09:23,910 --> 00:09:23,920
+So, I'll just save it here as notebook.
+ 
+
+563
+00:09:23,920 --> 00:09:24,949
+So, I'll just save it here as notebook.
+All right. And this is where I'm going
+
+564
+00:09:24,949 --> 00:09:24,959
+All right. And this is where I'm going
+ 
+
+565
+00:09:24,959 --> 00:09:26,710
+All right. And this is where I'm going
+to start writing my Pandas code. Now,
+
+566
+00:09:26,710 --> 00:09:26,720
+to start writing my Pandas code. Now,
+ 
+
+567
+00:09:26,720 --> 00:09:28,550
+to start writing my Pandas code. Now,
+again, Pandas needs to be installed in
+
+568
+00:09:28,550 --> 00:09:28,560
+again, Pandas needs to be installed in
+ 
+
+569
+00:09:28,560 --> 00:09:30,230
+again, Pandas needs to be installed in
+order for this to work. Now, if you
+
+570
+00:09:30,230 --> 00:09:30,240
+order for this to work. Now, if you
+ 
+
+571
+00:09:30,240 --> 00:09:32,389
+order for this to work. Now, if you
+don't have the Python extension, you can
+
+572
+00:09:32,389 --> 00:09:32,399
+don't have the Python extension, you can
+ 
+
+573
+00:09:32,399 --> 00:09:34,550
+don't have the Python extension, you can
+install that by going to the extensions
+
+574
+00:09:34,550 --> 00:09:34,560
+install that by going to the extensions
+ 
+
+575
+00:09:34,560 --> 00:09:37,030
+install that by going to the extensions
+paid in extensions pane, sorry, in VS
+
+576
+00:09:37,030 --> 00:09:37,040
+paid in extensions pane, sorry, in VS
+ 
+
+577
+00:09:37,040 --> 00:09:40,230
+paid in extensions pane, sorry, in VS
+Code and simply typing Python and then
+
+578
+00:09:40,230 --> 00:09:40,240
+Code and simply typing Python and then
+ 
+
+579
+00:09:40,240 --> 00:09:41,829
+Code and simply typing Python and then
+just installing the Python extension.
+
+580
+00:09:41,829 --> 00:09:41,839
+just installing the Python extension.
+ 
+
+581
+00:09:41,839 --> 00:09:42,949
+just installing the Python extension.
+So, you can see it's this one right
+
+582
+00:09:42,949 --> 00:09:42,959
+So, you can see it's this one right
+ 
+
+583
+00:09:42,959 --> 00:09:44,710
+So, you can see it's this one right
+here, just Python. Okay, just install
+
+584
+00:09:44,710 --> 00:09:44,720
+here, just Python. Okay, just install
+ 
+
+585
+00:09:44,720 --> 00:09:45,910
+here, just Python. Okay, just install
+that and then you should have the
+
+586
+00:09:45,910 --> 00:09:45,920
+that and then you should have the
+ 
+
+587
+00:09:45,920 --> 00:09:47,910
+that and then you should have the
+ability to use Jupyter Notebooks. All
+
+588
+00:09:47,910 --> 00:09:47,920
+ability to use Jupyter Notebooks. All
+ 
+
+589
+00:09:47,920 --> 00:09:49,750
+ability to use Jupyter Notebooks. All
+right. So now what I'm going to do is
+
+590
+00:09:49,750 --> 00:09:49,760
+right. So now what I'm going to do is
+ 
+
+591
+00:09:49,760 --> 00:09:52,710
+right. So now what I'm going to do is
+I'm going to again say import pandas as
+
+592
+00:09:52,710 --> 00:09:52,720
+I'm going to again say import pandas as
+ 
+
+593
+00:09:52,720 --> 00:09:55,030
+I'm going to again say import pandas as
+pd and I'm going to load in my data
+
+594
+00:09:55,030 --> 00:09:55,040
+pd and I'm going to load in my data
+ 
+
+595
+00:09:55,040 --> 00:09:56,870
+pd and I'm going to load in my data
+frame. So I'm going to say df is equal
+
+596
+00:09:56,870 --> 00:09:56,880
+frame. So I'm going to say df is equal
+ 
+
+597
+00:09:56,880 --> 00:09:59,269
+frame. So I'm going to say df is equal
+to pd readcsv and then read my
+
+598
+00:09:59,269 --> 00:09:59,279
+to pd readcsv and then read my
+ 
+
+599
+00:09:59,279 --> 00:10:01,750
+to pd readcsv and then read my
+orders.csv. Now the interesting thing
+
+600
+00:10:01,750 --> 00:10:01,760
+orders.csv. Now the interesting thing
+ 
+
+601
+00:10:01,760 --> 00:10:03,829
+orders.csv. Now the interesting thing
+when we are using the Jupyter notebook
+
+602
+00:10:03,829 --> 00:10:03,839
+when we are using the Jupyter notebook
+ 
+
+603
+00:10:03,839 --> 00:10:05,190
+when we are using the Jupyter notebook
+here is that we have these different
+
+604
+00:10:05,190 --> 00:10:05,200
+here is that we have these different
+ 
+
+605
+00:10:05,200 --> 00:10:07,030
+here is that we have these different
+cells. So you see that I kind of have
+
+606
+00:10:07,030 --> 00:10:07,040
+cells. So you see that I kind of have
+ 
+
+607
+00:10:07,040 --> 00:10:09,350
+cells. So you see that I kind of have
+this cell that's created and I can just
+
+608
+00:10:09,350 --> 00:10:09,360
+this cell that's created and I can just
+ 
+
+609
+00:10:09,360 --> 00:10:11,350
+this cell that's created and I can just
+run and execute this cell. So I just
+
+610
+00:10:11,350 --> 00:10:11,360
+run and execute this cell. So I just
+ 
+
+611
+00:10:11,360 --> 00:10:12,710
+run and execute this cell. So I just
+choose a Python version that I want to
+
+612
+00:10:12,710 --> 00:10:12,720
+choose a Python version that I want to
+ 
+
+613
+00:10:12,720 --> 00:10:14,710
+choose a Python version that I want to
+run it with and now I've loaded in this
+
+614
+00:10:14,710 --> 00:10:14,720
+run it with and now I've loaded in this
+ 
+
+615
+00:10:14,720 --> 00:10:16,550
+run it with and now I've loaded in this
+data frame. And then what I can do is I
+
+616
+00:10:16,550 --> 00:10:16,560
+data frame. And then what I can do is I
+ 
+
+617
+00:10:16,560 --> 00:10:18,630
+data frame. And then what I can do is I
+can make a new cell below this and I
+
+618
+00:10:18,630 --> 00:10:18,640
+can make a new cell below this and I
+ 
+
+619
+00:10:18,640 --> 00:10:20,550
+can make a new cell below this and I
+could do something like print dataf
+
+620
+00:10:20,550 --> 00:10:20,560
+could do something like print dataf
+ 
+
+621
+00:10:20,560 --> 00:10:22,630
+could do something like print dataf
+frame and then I can just run this cell
+
+622
+00:10:22,630 --> 00:10:22,640
+frame and then I can just run this cell
+ 
+
+623
+00:10:22,640 --> 00:10:24,949
+frame and then I can just run this cell
+independently of running this cell. So
+
+624
+00:10:24,949 --> 00:10:24,959
+independently of running this cell. So
+ 
+
+625
+00:10:24,959 --> 00:10:26,630
+independently of running this cell. So
+right now my data frame is loaded and
+
+626
+00:10:26,630 --> 00:10:26,640
+right now my data frame is loaded and
+ 
+
+627
+00:10:26,640 --> 00:10:28,230
+right now my data frame is loaded and
+then if I want to print it I can just
+
+628
+00:10:28,230 --> 00:10:28,240
+then if I want to print it I can just
+ 
+
+629
+00:10:28,240 --> 00:10:30,069
+then if I want to print it I can just
+run this cell and you see it prints out
+
+630
+00:10:30,069 --> 00:10:30,079
+run this cell and you see it prints out
+ 
+
+631
+00:10:30,079 --> 00:10:31,590
+run this cell and you see it prints out
+and it looks a little bit nicer right
+
+632
+00:10:31,590 --> 00:10:31,600
+and it looks a little bit nicer right
+ 
+
+633
+00:10:31,600 --> 00:10:33,110
+and it looks a little bit nicer right
+when it's inside of this Jupyter
+
+634
+00:10:33,110 --> 00:10:33,120
+when it's inside of this Jupyter
+ 
+
+635
+00:10:33,120 --> 00:10:34,949
+when it's inside of this Jupyter
+notebook. Okay. So just something to
+
+636
+00:10:34,949 --> 00:10:34,959
+notebook. Okay. So just something to
+ 
+
+637
+00:10:34,959 --> 00:10:36,150
+notebook. Okay. So just something to
+note there. You have these different
+
+638
+00:10:36,150 --> 00:10:36,160
+note there. You have these different
+ 
+
+639
+00:10:36,160 --> 00:10:38,150
+note there. You have these different
+cells in order to run the cells. You can
+
+640
+00:10:38,150 --> 00:10:38,160
+cells in order to run the cells. You can
+ 
+
+641
+00:10:38,160 --> 00:10:39,910
+cells in order to run the cells. You can
+press here. You can also press here like
+
+642
+00:10:39,910 --> 00:10:39,920
+press here. You can also press here like
+ 
+
+643
+00:10:39,920 --> 00:10:41,910
+press here. You can also press here like
+to above uh to execute above execute
+
+644
+00:10:41,910 --> 00:10:41,920
+to above uh to execute above execute
+ 
+
+645
+00:10:41,920 --> 00:10:44,230
+to above uh to execute above execute
+below. You can delete the cells. And
+
+646
+00:10:44,230 --> 00:10:44,240
+below. You can delete the cells. And
+ 
+
+647
+00:10:44,240 --> 00:10:45,990
+below. You can delete the cells. And
+this is kind of more of like a temporary
+
+648
+00:10:45,990 --> 00:10:46,000
+this is kind of more of like a temporary
+ 
+
+649
+00:10:46,000 --> 00:10:48,310
+this is kind of more of like a temporary
+space where it's a little bit easier to
+
+650
+00:10:48,310 --> 00:10:48,320
+space where it's a little bit easier to
+ 
+
+651
+00:10:48,320 --> 00:10:49,750
+space where it's a little bit easier to
+experiment and mess around with the
+
+652
+00:10:49,750 --> 00:10:49,760
+experiment and mess around with the
+ 
+
+653
+00:10:49,760 --> 00:10:51,509
+experiment and mess around with the
+code. And then you can save the output
+
+654
+00:10:51,509 --> 00:10:51,519
+code. And then you can save the output
+ 
+
+655
+00:10:51,519 --> 00:10:53,350
+code. And then you can save the output
+and you can see it as you move on to the
+
+656
+00:10:53,350 --> 00:10:53,360
+and you can see it as you move on to the
+ 
+
+657
+00:10:53,360 --> 00:10:55,030
+and you can see it as you move on to the
+next cell. Now, if you want to clear the
+
+658
+00:10:55,030 --> 00:10:55,040
+next cell. Now, if you want to clear the
+ 
+
+659
+00:10:55,040 --> 00:10:56,710
+next cell. Now, if you want to clear the
+output, you can just press these three
+
+660
+00:10:56,710 --> 00:10:56,720
+output, you can just press these three
+ 
+
+661
+00:10:56,720 --> 00:10:59,350
+output, you can just press these three
+dots here and clear the cell outputs.
+
+662
+00:10:59,350 --> 00:10:59,360
+dots here and clear the cell outputs.
+ 
+
+663
+00:10:59,360 --> 00:11:01,030
+dots here and clear the cell outputs.
+Cool. So, let's keep going. All right.
+
+664
+00:11:01,030 --> 00:11:01,040
+Cool. So, let's keep going. All right.
+ 
+
+665
+00:11:01,040 --> 00:11:03,750
+Cool. So, let's keep going. All right.
+So, once we load a data frame here,
+
+666
+00:11:03,750 --> 00:11:03,760
+So, once we load a data frame here,
+ 
+
+667
+00:11:03,760 --> 00:11:05,670
+So, once we load a data frame here,
+there's a few pieces of information that
+
+668
+00:11:05,670 --> 00:11:05,680
+there's a few pieces of information that
+ 
+
+669
+00:11:05,680 --> 00:11:07,910
+there's a few pieces of information that
+we typically want to see. So, the first
+
+670
+00:11:07,910 --> 00:11:07,920
+we typically want to see. So, the first
+ 
+
+671
+00:11:07,920 --> 00:11:09,590
+we typically want to see. So, the first
+thing we can do is we can look at the
+
+672
+00:11:09,590 --> 00:11:09,600
+thing we can do is we can look at the
+ 
+
+673
+00:11:09,600 --> 00:11:11,509
+thing we can do is we can look at the
+head of our data frame. Now the head of
+
+674
+00:11:11,509 --> 00:11:11,519
+head of our data frame. Now the head of
+ 
+
+675
+00:11:11,519 --> 00:11:13,110
+head of our data frame. Now the head of
+the dataf frame is going to print out
+
+676
+00:11:13,110 --> 00:11:13,120
+the dataf frame is going to print out
+ 
+
+677
+00:11:13,120 --> 00:11:15,269
+the dataf frame is going to print out
+the first five rows just to show you
+
+678
+00:11:15,269 --> 00:11:15,279
+the first five rows just to show you
+ 
+
+679
+00:11:15,279 --> 00:11:17,030
+the first five rows just to show you
+what the data frame looks like. So a lot
+
+680
+00:11:17,030 --> 00:11:17,040
+what the data frame looks like. So a lot
+ 
+
+681
+00:11:17,040 --> 00:11:18,310
+what the data frame looks like. So a lot
+of times you don't want to just view the
+
+682
+00:11:18,310 --> 00:11:18,320
+of times you don't want to just view the
+ 
+
+683
+00:11:18,320 --> 00:11:19,590
+of times you don't want to just view the
+entire data frame. You just want to view
+
+684
+00:11:19,590 --> 00:11:19,600
+entire data frame. You just want to view
+ 
+
+685
+00:11:19,600 --> 00:11:21,269
+entire data frame. You just want to view
+a little bit of it. So what I can do is
+
+686
+00:11:21,269 --> 00:11:21,279
+a little bit of it. So what I can do is
+ 
+
+687
+00:11:21,279 --> 00:11:22,949
+a little bit of it. So what I can do is
+I can run this here and you'll see that
+
+688
+00:11:22,949 --> 00:11:22,959
+I can run this here and you'll see that
+ 
+
+689
+00:11:22,959 --> 00:11:24,550
+I can run this here and you'll see that
+it gives me a nice table here with just
+
+690
+00:11:24,550 --> 00:11:24,560
+it gives me a nice table here with just
+ 
+
+691
+00:11:24,560 --> 00:11:26,310
+it gives me a nice table here with just
+the first five rows. Okay. So we have
+
+692
+00:11:26,310 --> 00:11:26,320
+the first five rows. Okay. So we have
+ 
+
+693
+00:11:26,320 --> 00:11:29,030
+the first five rows. Okay. So we have
+order ID, customer name, product, etc.
+
+694
+00:11:29,030 --> 00:11:29,040
+order ID, customer name, product, etc.
+ 
+
+695
+00:11:29,040 --> 00:11:30,790
+order ID, customer name, product, etc.
+So we can kind of start examining this
+
+696
+00:11:30,790 --> 00:11:30,800
+So we can kind of start examining this
+ 
+
+697
+00:11:30,800 --> 00:11:32,150
+So we can kind of start examining this
+data frame and seeing the different
+
+698
+00:11:32,150 --> 00:11:32,160
+data frame and seeing the different
+ 
+
+699
+00:11:32,160 --> 00:11:34,310
+data frame and seeing the different
+information that we have. So head is
+
+700
+00:11:34,310 --> 00:11:34,320
+information that we have. So head is
+ 
+
+701
+00:11:34,320 --> 00:11:35,750
+information that we have. So head is
+interesting but of course as well as
+
+702
+00:11:35,750 --> 00:11:35,760
+interesting but of course as well as
+ 
+
+703
+00:11:35,760 --> 00:11:38,550
+interesting but of course as well as
+head we also have tail. Now tail just
+
+704
+00:11:38,550 --> 00:11:38,560
+head we also have tail. Now tail just
+ 
+
+705
+00:11:38,560 --> 00:11:39,990
+head we also have tail. Now tail just
+like head is going to give us the last
+
+706
+00:11:39,990 --> 00:11:40,000
+like head is going to give us the last
+ 
+
+707
+00:11:40,000 --> 00:11:41,990
+like head is going to give us the last
+five rows in the data frame. So if we go
+
+708
+00:11:41,990 --> 00:11:42,000
+five rows in the data frame. So if we go
+ 
+
+709
+00:11:42,000 --> 00:11:43,910
+five rows in the data frame. So if we go
+down here you can see we have our last
+
+710
+00:11:43,910 --> 00:11:43,920
+down here you can see we have our last
+ 
+
+711
+00:11:43,920 --> 00:11:46,389
+down here you can see we have our last
+five rows. Perfect. Now a few other
+
+712
+00:11:46,389 --> 00:11:46,399
+five rows. Perfect. Now a few other
+ 
+
+713
+00:11:46,399 --> 00:11:47,990
+five rows. Perfect. Now a few other
+methods that you'll want to be aware of
+
+714
+00:11:47,990 --> 00:11:48,000
+methods that you'll want to be aware of
+ 
+
+715
+00:11:48,000 --> 00:11:50,630
+methods that you'll want to be aware of
+are info. So if you use info this will
+
+716
+00:11:50,630 --> 00:11:50,640
+are info. So if you use info this will
+ 
+
+717
+00:11:50,640 --> 00:11:52,470
+are info. So if you use info this will
+give you general information on the data
+
+718
+00:11:52,470 --> 00:11:52,480
+give you general information on the data
+ 
+
+719
+00:11:52,480 --> 00:11:54,710
+give you general information on the data
+frame. So you see hey this is a pandas
+
+720
+00:11:54,710 --> 00:11:54,720
+frame. So you see hey this is a pandas
+ 
+
+721
+00:11:54,720 --> 00:11:57,509
+frame. So you see hey this is a pandas
+dataf frame. It has 40 entries. It has
+
+722
+00:11:57,509 --> 00:11:57,519
+dataf frame. It has 40 entries. It has
+ 
+
+723
+00:11:57,519 --> 00:11:59,509
+dataf frame. It has 40 entries. It has
+nine data columns and then it tells you
+
+724
+00:11:59,509 --> 00:11:59,519
+nine data columns and then it tells you
+ 
+
+725
+00:11:59,519 --> 00:12:01,430
+nine data columns and then it tells you
+all of the columns and their types. So
+
+726
+00:12:01,430 --> 00:12:01,440
+all of the columns and their types. So
+ 
+
+727
+00:12:01,440 --> 00:12:04,069
+all of the columns and their types. So
+we have object object object int float
+
+728
+00:12:04,069 --> 00:12:04,079
+we have object object object int float
+ 
+
+729
+00:12:04,079 --> 00:12:06,389
+we have object object object int float
+object object object. Okay. And then it
+
+730
+00:12:06,389 --> 00:12:06,399
+object object object. Okay. And then it
+ 
+
+731
+00:12:06,399 --> 00:12:07,590
+object object object. Okay. And then it
+gives you kind of the various types
+
+732
+00:12:07,590 --> 00:12:07,600
+gives you kind of the various types
+ 
+
+733
+00:12:07,600 --> 00:12:09,110
+gives you kind of the various types
+right here. And the reason why they're
+
+734
+00:12:09,110 --> 00:12:09,120
+right here. And the reason why they're
+ 
+
+735
+00:12:09,120 --> 00:12:10,629
+right here. And the reason why they're
+being represented as objects and not
+
+736
+00:12:10,629 --> 00:12:10,639
+being represented as objects and not
+ 
+
+737
+00:12:10,639 --> 00:12:12,550
+being represented as objects and not
+strings is because if we look inside of
+
+738
+00:12:12,550 --> 00:12:12,560
+strings is because if we look inside of
+ 
+
+739
+00:12:12,560 --> 00:12:14,150
+strings is because if we look inside of
+our data frame here, we didn't surround
+
+740
+00:12:14,150 --> 00:12:14,160
+our data frame here, we didn't surround
+ 
+
+741
+00:12:14,160 --> 00:12:16,069
+our data frame here, we didn't surround
+them inside of quotation marks. We can
+
+742
+00:12:16,069 --> 00:12:16,079
+them inside of quotation marks. We can
+ 
+
+743
+00:12:16,079 --> 00:12:17,750
+them inside of quotation marks. We can
+actually change the type of these to be
+
+744
+00:12:17,750 --> 00:12:17,760
+actually change the type of these to be
+ 
+
+745
+00:12:17,760 --> 00:12:19,670
+actually change the type of these to be
+strings if we want to. But for right
+
+746
+00:12:19,670 --> 00:12:19,680
+strings if we want to. But for right
+ 
+
+747
+00:12:19,680 --> 00:12:22,389
+strings if we want to. But for right
+now, this is okay. All right. So that's
+
+748
+00:12:22,389 --> 00:12:22,399
+now, this is okay. All right. So that's
+ 
+
+749
+00:12:22,399 --> 00:12:24,470
+now, this is okay. All right. So that's
+info. And then we also have the ability
+
+750
+00:12:24,470 --> 00:12:24,480
+info. And then we also have the ability
+ 
+
+751
+00:12:24,480 --> 00:12:26,710
+info. And then we also have the ability
+to describe. So here, this actually
+
+752
+00:12:26,710 --> 00:12:26,720
+to describe. So here, this actually
+ 
+
+753
+00:12:26,720 --> 00:12:28,230
+to describe. So here, this actually
+generates a table for us. And if we go
+
+754
+00:12:28,230 --> 00:12:28,240
+generates a table for us. And if we go
+ 
+
+755
+00:12:28,240 --> 00:12:29,670
+generates a table for us. And if we go
+to the method signature, you can see it
+
+756
+00:12:29,670 --> 00:12:29,680
+to the method signature, you can see it
+ 
+
+757
+00:12:29,680 --> 00:12:32,069
+to the method signature, you can see it
+says generate descriptive statistics. So
+
+758
+00:12:32,069 --> 00:12:32,079
+says generate descriptive statistics. So
+ 
+
+759
+00:12:32,079 --> 00:12:33,910
+says generate descriptive statistics. So
+it gives us values that summarizes the
+
+760
+00:12:33,910 --> 00:12:33,920
+it gives us values that summarizes the
+ 
+
+761
+00:12:33,920 --> 00:12:35,990
+it gives us values that summarizes the
+central tendency dispersion and shape of
+
+762
+00:12:35,990 --> 00:12:36,000
+central tendency dispersion and shape of
+ 
+
+763
+00:12:36,000 --> 00:12:37,990
+central tendency dispersion and shape of
+the data set's distribution. Okay. And
+
+764
+00:12:37,990 --> 00:12:38,000
+the data set's distribution. Okay. And
+ 
+
+765
+00:12:38,000 --> 00:12:39,829
+the data set's distribution. Okay. And
+it analyzes both numeric and object
+
+766
+00:12:39,829 --> 00:12:39,839
+it analyzes both numeric and object
+ 
+
+767
+00:12:39,839 --> 00:12:41,590
+it analyzes both numeric and object
+series. All right. Now if you look here
+
+768
+00:12:41,590 --> 00:12:41,600
+series. All right. Now if you look here
+ 
+
+769
+00:12:41,600 --> 00:12:43,110
+series. All right. Now if you look here
+you can see kind of that information. So
+
+770
+00:12:43,110 --> 00:12:43,120
+you can see kind of that information. So
+ 
+
+771
+00:12:43,120 --> 00:12:45,350
+you can see kind of that information. So
+for the order we have you know 25% 50%
+
+772
+00:12:45,350 --> 00:12:45,360
+for the order we have you know 25% 50%
+ 
+
+773
+00:12:45,360 --> 00:12:48,150
+for the order we have you know 25% 50%
+75% etc. If you've ever taken any type
+
+774
+00:12:48,150 --> 00:12:48,160
+75% etc. If you've ever taken any type
+ 
+
+775
+00:12:48,160 --> 00:12:49,990
+75% etc. If you've ever taken any type
+of probability class you probably know
+
+776
+00:12:49,990 --> 00:12:50,000
+of probability class you probably know
+ 
+
+777
+00:12:50,000 --> 00:12:51,350
+of probability class you probably know
+what this means better than I can
+
+778
+00:12:51,350 --> 00:12:51,360
+what this means better than I can
+ 
+
+779
+00:12:51,360 --> 00:12:53,030
+what this means better than I can
+explain it to you. So let's continue.
+
+780
+00:12:53,030 --> 00:12:53,040
+explain it to you. So let's continue.
+ 
+
+781
+00:12:53,040 --> 00:12:54,870
+explain it to you. So let's continue.
+All right. So we have df describe and
+
+782
+00:12:54,870 --> 00:12:54,880
+All right. So we have df describe and
+ 
+
+783
+00:12:54,880 --> 00:12:57,350
+All right. So we have df describe and
+then we also have df.c columns. Okay.
+
+784
+00:12:57,350 --> 00:12:57,360
+then we also have df.c columns. Okay.
+ 
+
+785
+00:12:57,360 --> 00:12:58,949
+then we also have df.c columns. Okay.
+Now if we do columns again it will just
+
+786
+00:12:58,949 --> 00:12:58,959
+Now if we do columns again it will just
+ 
+
+787
+00:12:58,959 --> 00:13:00,550
+Now if we do columns again it will just
+give us a list of all of these different
+
+788
+00:13:00,550 --> 00:13:00,560
+give us a list of all of these different
+ 
+
+789
+00:13:00,560 --> 00:13:02,150
+give us a list of all of these different
+columns here. so we can see what they
+
+790
+00:13:02,150 --> 00:13:02,160
+columns here. so we can see what they
+ 
+
+791
+00:13:02,160 --> 00:13:04,870
+columns here. so we can see what they
+look like. And then lastly, we can do
+
+792
+00:13:04,870 --> 00:13:04,880
+look like. And then lastly, we can do
+ 
+
+793
+00:13:04,880 --> 00:13:07,030
+look like. And then lastly, we can do
+index. And if we do dot index, it gives
+
+794
+00:13:07,030 --> 00:13:07,040
+index. And if we do dot index, it gives
+ 
+
+795
+00:13:07,040 --> 00:13:09,030
+index. And if we do dot index, it gives
+us a range here that would allow us to
+
+796
+00:13:09,030 --> 00:13:09,040
+us a range here that would allow us to
+ 
+
+797
+00:13:09,040 --> 00:13:11,030
+us a range here that would allow us to
+step over the data frame. So we would
+
+798
+00:13:11,030 --> 00:13:11,040
+step over the data frame. So we would
+ 
+
+799
+00:13:11,040 --> 00:13:13,910
+step over the data frame. So we would
+start at zero, stop at 40, and step by
+
+800
+00:13:13,910 --> 00:13:13,920
+start at zero, stop at 40, and step by
+ 
+
+801
+00:13:13,920 --> 00:13:16,150
+start at zero, stop at 40, and step by
+one. Okay, so this is kind of the first
+
+802
+00:13:16,150 --> 00:13:16,160
+one. Okay, so this is kind of the first
+ 
+
+803
+00:13:16,160 --> 00:13:17,590
+one. Okay, so this is kind of the first
+few things that you're typically going
+
+804
+00:13:17,590 --> 00:13:17,600
+few things that you're typically going
+ 
+
+805
+00:13:17,600 --> 00:13:19,910
+few things that you're typically going
+to run when you load in a data frame so
+
+806
+00:13:19,910 --> 00:13:19,920
+to run when you load in a data frame so
+ 
+
+807
+00:13:19,920 --> 00:13:21,910
+to run when you load in a data frame so
+that you can start analyzing this data
+
+808
+00:13:21,910 --> 00:13:21,920
+that you can start analyzing this data
+ 
+
+809
+00:13:21,920 --> 00:13:23,509
+that you can start analyzing this data
+set and understanding what you're
+
+810
+00:13:23,509 --> 00:13:23,519
+set and understanding what you're
+ 
+
+811
+00:13:23,519 --> 00:13:25,430
+set and understanding what you're
+actually working with. Once you have
+
+812
+00:13:25,430 --> 00:13:25,440
+actually working with. Once you have
+ 
+
+813
+00:13:25,440 --> 00:13:27,430
+actually working with. Once you have
+that information, you probably want to
+
+814
+00:13:27,430 --> 00:13:27,440
+that information, you probably want to
+ 
+
+815
+00:13:27,440 --> 00:13:29,350
+that information, you probably want to
+start pulling out certain rows or
+
+816
+00:13:29,350 --> 00:13:29,360
+start pulling out certain rows or
+ 
+
+817
+00:13:29,360 --> 00:13:31,350
+start pulling out certain rows or
+columns or modifying the data frame,
+
+818
+00:13:31,350 --> 00:13:31,360
+columns or modifying the data frame,
+ 
+
+819
+00:13:31,360 --> 00:13:32,949
+columns or modifying the data frame,
+which we can do now. So, let's create a
+
+820
+00:13:32,949 --> 00:13:32,959
+which we can do now. So, let's create a
+ 
+
+821
+00:13:32,959 --> 00:13:35,110
+which we can do now. So, let's create a
+new cell down here and let's start
+
+822
+00:13:35,110 --> 00:13:35,120
+new cell down here and let's start
+ 
+
+823
+00:13:35,120 --> 00:13:36,550
+new cell down here and let's start
+messing around with that. So, if I write
+
+824
+00:13:36,550 --> 00:13:36,560
+messing around with that. So, if I write
+ 
+
+825
+00:13:36,560 --> 00:13:38,949
+messing around with that. So, if I write
+something like DF and then let's look at
+
+826
+00:13:38,949 --> 00:13:38,959
+something like DF and then let's look at
+ 
+
+827
+00:13:38,959 --> 00:13:40,550
+something like DF and then let's look at
+one of our columns. So, actually, let's
+
+828
+00:13:40,550 --> 00:13:40,560
+one of our columns. So, actually, let's
+ 
+
+829
+00:13:40,560 --> 00:13:44,710
+one of our columns. So, actually, let's
+go up here and go df doc columns. Let's
+
+830
+00:13:44,710 --> 00:13:44,720
+go up here and go df doc columns. Let's
+ 
+
+831
+00:13:44,720 --> 00:13:46,790
+go up here and go df doc columns. Let's
+run that. Okay. And let's look at maybe
+
+832
+00:13:46,790 --> 00:13:46,800
+run that. Okay. And let's look at maybe
+ 
+
+833
+00:13:46,800 --> 00:13:48,949
+run that. Okay. And let's look at maybe
+we want to look at the country or
+
+834
+00:13:48,949 --> 00:13:48,959
+we want to look at the country or
+ 
+
+835
+00:13:48,959 --> 00:13:52,150
+we want to look at the country or
+something. We can say df country. And
+
+836
+00:13:52,150 --> 00:13:52,160
+something. We can say df country. And
+ 
+
+837
+00:13:52,160 --> 00:13:54,150
+something. We can say df country. And
+when we do this, this actually allows us
+
+838
+00:13:54,150 --> 00:13:54,160
+when we do this, this actually allows us
+ 
+
+839
+00:13:54,160 --> 00:13:56,470
+when we do this, this actually allows us
+to index all of the values that are
+
+840
+00:13:56,470 --> 00:13:56,480
+to index all of the values that are
+ 
+
+841
+00:13:56,480 --> 00:13:58,870
+to index all of the values that are
+inside of the country column. So this is
+
+842
+00:13:58,870 --> 00:13:58,880
+inside of the country column. So this is
+ 
+
+843
+00:13:58,880 --> 00:14:00,710
+inside of the country column. So this is
+going to return to us something called a
+
+844
+00:14:00,710 --> 00:14:00,720
+going to return to us something called a
+ 
+
+845
+00:14:00,720 --> 00:14:02,790
+going to return to us something called a
+series. So not a data frame, but a panda
+
+846
+00:14:02,790 --> 00:14:02,800
+series. So not a data frame, but a panda
+ 
+
+847
+00:14:02,800 --> 00:14:04,550
+series. So not a data frame, but a panda
+series, which will include all of the
+
+848
+00:14:04,550 --> 00:14:04,560
+series, which will include all of the
+ 
+
+849
+00:14:04,560 --> 00:14:06,949
+series, which will include all of the
+values that are in the country column.
+
+850
+00:14:06,949 --> 00:14:06,959
+values that are in the country column.
+ 
+
+851
+00:14:06,959 --> 00:14:08,389
+values that are in the country column.
+So with your data frame, what's
+
+852
+00:14:08,389 --> 00:14:08,399
+So with your data frame, what's
+ 
+
+853
+00:14:08,399 --> 00:14:10,389
+So with your data frame, what's
+interesting is that you can index by the
+
+854
+00:14:10,389 --> 00:14:10,399
+interesting is that you can index by the
+ 
+
+855
+00:14:10,399 --> 00:14:11,990
+interesting is that you can index by the
+row, but you can also index by the
+
+856
+00:14:11,990 --> 00:14:12,000
+row, but you can also index by the
+ 
+
+857
+00:14:12,000 --> 00:14:13,829
+row, but you can also index by the
+column. So when I run this, notice now
+
+858
+00:14:13,829 --> 00:14:13,839
+column. So when I run this, notice now
+ 
+
+859
+00:14:13,839 --> 00:14:15,350
+column. So when I run this, notice now
+that it's going to give me all of the
+
+860
+00:14:15,350 --> 00:14:15,360
+that it's going to give me all of the
+ 
+
+861
+00:14:15,360 --> 00:14:16,790
+that it's going to give me all of the
+different countries, right? And then I
+
+862
+00:14:16,790 --> 00:14:16,800
+different countries, right? And then I
+ 
+
+863
+00:14:16,800 --> 00:14:18,150
+different countries, right? And then I
+can start doing some more complex
+
+864
+00:14:18,150 --> 00:14:18,160
+can start doing some more complex
+ 
+
+865
+00:14:18,160 --> 00:14:19,670
+can start doing some more complex
+operations on here. Now, you notice it
+
+866
+00:14:19,670 --> 00:14:19,680
+operations on here. Now, you notice it
+ 
+
+867
+00:14:19,680 --> 00:14:21,590
+operations on here. Now, you notice it
+doesn't print everything out. uh it's
+
+868
+00:14:21,590 --> 00:14:21,600
+doesn't print everything out. uh it's
+ 
+
+869
+00:14:21,600 --> 00:14:22,949
+doesn't print everything out. uh it's
+truncating it because of kind of how
+
+870
+00:14:22,949 --> 00:14:22,959
+truncating it because of kind of how
+ 
+
+871
+00:14:22,959 --> 00:14:24,790
+truncating it because of kind of how
+this is set up, but that's okay. All
+
+872
+00:14:24,790 --> 00:14:24,800
+this is set up, but that's okay. All
+ 
+
+873
+00:14:24,800 --> 00:14:26,550
+this is set up, but that's okay. All
+right, so we have DF country. And then
+
+874
+00:14:26,550 --> 00:14:26,560
+right, so we have DF country. And then
+ 
+
+875
+00:14:26,560 --> 00:14:27,910
+right, so we have DF country. And then
+if we wanted to, right, we could do
+
+876
+00:14:27,910 --> 00:14:27,920
+if we wanted to, right, we could do
+ 
+
+877
+00:14:27,920 --> 00:14:30,069
+if we wanted to, right, we could do
+something like maybe print the length of
+
+878
+00:14:30,069 --> 00:14:30,079
+something like maybe print the length of
+ 
+
+879
+00:14:30,079 --> 00:14:33,509
+something like maybe print the length of
+this. We could say length of DF country.
+
+880
+00:14:33,509 --> 00:14:33,519
+this. We could say length of DF country.
+ 
+
+881
+00:14:33,519 --> 00:14:36,150
+this. We could say length of DF country.
+Okay, we could run this. We get 40. I
+
+882
+00:14:36,150 --> 00:14:36,160
+Okay, we could run this. We get 40. I
+ 
+
+883
+00:14:36,160 --> 00:14:38,870
+Okay, we could run this. We get 40. I
+could print maybe the set of DF country.
+
+884
+00:14:38,870 --> 00:14:38,880
+could print maybe the set of DF country.
+ 
+
+885
+00:14:38,880 --> 00:14:40,069
+could print maybe the set of DF country.
+And then it's going to give me all of
+
+886
+00:14:40,069 --> 00:14:40,079
+And then it's going to give me all of
+ 
+
+887
+00:14:40,079 --> 00:14:41,590
+And then it's going to give me all of
+the unique values that I have inside of
+
+888
+00:14:41,590 --> 00:14:41,600
+the unique values that I have inside of
+ 
+
+889
+00:14:41,600 --> 00:14:43,110
+the unique values that I have inside of
+here and remove any of the other ones.
+
+890
+00:14:43,110 --> 00:14:43,120
+here and remove any of the other ones.
+ 
+
+891
+00:14:43,120 --> 00:14:44,310
+here and remove any of the other ones.
+And you get the idea. You can start
+
+892
+00:14:44,310 --> 00:14:44,320
+And you get the idea. You can start
+ 
+
+893
+00:14:44,320 --> 00:14:45,670
+And you get the idea. You can start
+doing some pretty cool stuff. Those
+
+894
+00:14:45,670 --> 00:14:45,680
+doing some pretty cool stuff. Those
+ 
+
+895
+00:14:45,680 --> 00:14:47,110
+doing some pretty cool stuff. Those
+aren't even pandas operations, but
+
+896
+00:14:47,110 --> 00:14:47,120
+aren't even pandas operations, but
+ 
+
+897
+00:14:47,120 --> 00:14:48,389
+aren't even pandas operations, but
+that's kind of the interesting component
+
+898
+00:14:48,389 --> 00:14:48,399
+that's kind of the interesting component
+ 
+
+899
+00:14:48,399 --> 00:14:50,949
+that's kind of the interesting component
+of being able to reference things here
+
+900
+00:14:50,949 --> 00:14:50,959
+of being able to reference things here
+ 
+
+901
+00:14:50,959 --> 00:14:53,189
+of being able to reference things here
+by the uh what do you call it? Uh
+
+902
+00:14:53,189 --> 00:14:53,199
+by the uh what do you call it? Uh
+ 
+
+903
+00:14:53,199 --> 00:14:54,710
+by the uh what do you call it? Uh
+column. Now, what's interesting as well
+
+904
+00:14:54,710 --> 00:14:54,720
+column. Now, what's interesting as well
+ 
+
+905
+00:14:54,720 --> 00:14:56,150
+column. Now, what's interesting as well
+is that you can actually reference by
+
+906
+00:14:56,150 --> 00:14:56,160
+is that you can actually reference by
+ 
+
+907
+00:14:56,160 --> 00:14:57,910
+is that you can actually reference by
+multiple columns. So, what we could do
+
+908
+00:14:57,910 --> 00:14:57,920
+multiple columns. So, what we could do
+ 
+
+909
+00:14:57,920 --> 00:14:59,990
+multiple columns. So, what we could do
+is we could put a list inside of here
+
+910
+00:14:59,990 --> 00:15:00,000
+is we could put a list inside of here
+ 
+
+911
+00:15:00,000 --> 00:15:02,470
+is we could put a list inside of here
+and we could reference by the country
+
+912
+00:15:02,470 --> 00:15:02,480
+and we could reference by the country
+ 
+
+913
+00:15:02,480 --> 00:15:04,790
+and we could reference by the country
+and then maybe we want to get the
+
+914
+00:15:04,790 --> 00:15:04,800
+and then maybe we want to get the
+ 
+
+915
+00:15:04,800 --> 00:15:07,189
+and then maybe we want to get the
+product. Okay. Now, if I run this, you
+
+916
+00:15:07,189 --> 00:15:07,199
+product. Okay. Now, if I run this, you
+ 
+
+917
+00:15:07,199 --> 00:15:09,110
+product. Okay. Now, if I run this, you
+see that we now get a new data frame.
+
+918
+00:15:09,110 --> 00:15:09,120
+see that we now get a new data frame.
+ 
+
+919
+00:15:09,120 --> 00:15:10,310
+see that we now get a new data frame.
+So, when we do this, it doesn't give us
+
+920
+00:15:10,310 --> 00:15:10,320
+So, when we do this, it doesn't give us
+ 
+
+921
+00:15:10,320 --> 00:15:11,910
+So, when we do this, it doesn't give us
+a series. It actually gives us a data
+
+922
+00:15:11,910 --> 00:15:11,920
+a series. It actually gives us a data
+ 
+
+923
+00:15:11,920 --> 00:15:13,590
+a series. It actually gives us a data
+frame where we have all of the countries
+
+924
+00:15:13,590 --> 00:15:13,600
+frame where we have all of the countries
+ 
+
+925
+00:15:13,600 --> 00:15:15,509
+frame where we have all of the countries
+and then the associated product that was
+
+926
+00:15:15,509 --> 00:15:15,519
+and then the associated product that was
+ 
+
+927
+00:15:15,519 --> 00:15:17,269
+and then the associated product that was
+kind of with that order. So you can
+
+928
+00:15:17,269 --> 00:15:17,279
+kind of with that order. So you can
+ 
+
+929
+00:15:17,279 --> 00:15:18,949
+kind of with that order. So you can
+really create some interesting views of
+
+930
+00:15:18,949 --> 00:15:18,959
+really create some interesting views of
+ 
+
+931
+00:15:18,959 --> 00:15:20,710
+really create some interesting views of
+the data frame here. And this returns
+
+932
+00:15:20,710 --> 00:15:20,720
+the data frame here. And this returns
+ 
+
+933
+00:15:20,720 --> 00:15:22,470
+the data frame here. And this returns
+again a new data frame because we have
+
+934
+00:15:22,470 --> 00:15:22,480
+again a new data frame because we have
+ 
+
+935
+00:15:22,480 --> 00:15:23,829
+again a new data frame because we have
+two different entries that we're
+
+936
+00:15:23,829 --> 00:15:23,839
+two different entries that we're
+ 
+
+937
+00:15:23,839 --> 00:15:25,910
+two different entries that we're
+indexing by. If we just do one then
+
+938
+00:15:25,910 --> 00:15:25,920
+indexing by. If we just do one then
+ 
+
+939
+00:15:25,920 --> 00:15:27,990
+indexing by. If we just do one then
+we're just going to get a series. Okay.
+
+940
+00:15:27,990 --> 00:15:28,000
+we're just going to get a series. Okay.
+ 
+
+941
+00:15:28,000 --> 00:15:30,230
+we're just going to get a series. Okay.
+So that's how you kind of index based on
+
+942
+00:15:30,230 --> 00:15:30,240
+So that's how you kind of index based on
+ 
+
+943
+00:15:30,240 --> 00:15:32,710
+So that's how you kind of index based on
+the uh what do you call it the columns.
+
+944
+00:15:32,710 --> 00:15:32,720
+the uh what do you call it the columns.
+ 
+
+945
+00:15:32,720 --> 00:15:35,189
+the uh what do you call it the columns.
+But if you want to index based on the
+
+946
+00:15:35,189 --> 00:15:35,199
+But if you want to index based on the
+ 
+
+947
+00:15:35,199 --> 00:15:36,949
+But if you want to index based on the
+row so you want to get row zero, row
+
+948
+00:15:36,949 --> 00:15:36,959
+row so you want to get row zero, row
+ 
+
+949
+00:15:36,959 --> 00:15:39,829
+row so you want to get row zero, row
+one, row two etc. then you can use the
+
+950
+00:15:39,829 --> 00:15:39,839
+one, row two etc. then you can use the
+ 
+
+951
+00:15:39,839 --> 00:15:42,629
+one, row two etc. then you can use the
+following. Okay, so you can use ILocc.
+
+952
+00:15:42,629 --> 00:15:42,639
+following. Okay, so you can use ILocc.
+ 
+
+953
+00:15:42,639 --> 00:15:45,750
+following. Okay, so you can use ILocc.
+Now ILOC stands for index location. At
+
+954
+00:15:45,750 --> 00:15:45,760
+Now ILOC stands for index location. At
+ 
+
+955
+00:15:45,760 --> 00:15:47,350
+Now ILOC stands for index location. At
+least that's what I like to remember it
+
+956
+00:15:47,350 --> 00:15:47,360
+least that's what I like to remember it
+ 
+
+957
+00:15:47,360 --> 00:15:48,629
+least that's what I like to remember it
+by. I'm not sure if that's exactly what
+
+958
+00:15:48,629 --> 00:15:48,639
+by. I'm not sure if that's exactly what
+ 
+
+959
+00:15:48,639 --> 00:15:50,150
+by. I'm not sure if that's exactly what
+it means, but for me that makes sense.
+
+960
+00:15:50,150 --> 00:15:50,160
+it means, but for me that makes sense.
+ 
+
+961
+00:15:50,160 --> 00:15:52,550
+it means, but for me that makes sense.
+So what I can do is I can say df do
+
+962
+00:15:52,550 --> 00:15:52,560
+So what I can do is I can say df do
+ 
+
+963
+00:15:52,560 --> 00:15:54,949
+So what I can do is I can say df do
+eyilock zero. And when I do that, it's
+
+964
+00:15:54,949 --> 00:15:54,959
+eyilock zero. And when I do that, it's
+ 
+
+965
+00:15:54,959 --> 00:15:57,110
+eyilock zero. And when I do that, it's
+going to give me all of the values for
+
+966
+00:15:57,110 --> 00:15:57,120
+going to give me all of the values for
+ 
+
+967
+00:15:57,120 --> 00:15:59,829
+going to give me all of the values for
+the first row or the zeroth row. Okay,
+
+968
+00:15:59,829 --> 00:15:59,839
+the first row or the zeroth row. Okay,
+ 
+
+969
+00:15:59,839 --> 00:16:02,069
+the first row or the zeroth row. Okay,
+inside of my data frame. Now I could do
+
+970
+00:16:02,069 --> 00:16:02,079
+inside of my data frame. Now I could do
+ 
+
+971
+00:16:02,079 --> 00:16:03,749
+inside of my data frame. Now I could do
+maybe 10. And now I'm going to access
+
+972
+00:16:03,749 --> 00:16:03,759
+maybe 10. And now I'm going to access
+ 
+
+973
+00:16:03,759 --> 00:16:06,310
+maybe 10. And now I'm going to access
+the 10th row and I get the values. And
+
+974
+00:16:06,310 --> 00:16:06,320
+the 10th row and I get the values. And
+ 
+
+975
+00:16:06,320 --> 00:16:07,590
+the 10th row and I get the values. And
+again, if I wanted to, I could do
+
+976
+00:16:07,590 --> 00:16:07,600
+again, if I wanted to, I could do
+ 
+
+977
+00:16:07,600 --> 00:16:10,389
+again, if I wanted to, I could do
+something like list. Okay? And if I do
+
+978
+00:16:10,389 --> 00:16:10,399
+something like list. Okay? And if I do
+ 
+
+979
+00:16:10,399 --> 00:16:11,829
+something like list. Okay? And if I do
+list, now it's going to convert this to
+
+980
+00:16:11,829 --> 00:16:11,839
+list, now it's going to convert this to
+ 
+
+981
+00:16:11,839 --> 00:16:13,590
+list, now it's going to convert this to
+a list for me and give me all of the
+
+982
+00:16:13,590 --> 00:16:13,600
+a list for me and give me all of the
+ 
+
+983
+00:16:13,600 --> 00:16:14,790
+a list for me and give me all of the
+values. Okay? And you can see we have
+
+984
+00:16:14,790 --> 00:16:14,800
+values. Okay? And you can see we have
+ 
+
+985
+00:16:14,800 --> 00:16:17,990
+values. Okay? And you can see we have
+these ins, floats, strings, etc. All of
+
+986
+00:16:17,990 --> 00:16:18,000
+these ins, floats, strings, etc. All of
+ 
+
+987
+00:16:18,000 --> 00:16:20,790
+these ins, floats, strings, etc. All of
+the stuff. Okay? Because the pandas data
+
+988
+00:16:20,790 --> 00:16:20,800
+the stuff. Okay? Because the pandas data
+ 
+
+989
+00:16:20,800 --> 00:16:22,230
+the stuff. Okay? Because the pandas data
+type is a little bit different than the
+
+990
+00:16:22,230 --> 00:16:22,240
+type is a little bit different than the
+ 
+
+991
+00:16:22,240 --> 00:16:24,470
+type is a little bit different than the
+built-in uh Python data type. So you
+
+992
+00:16:24,470 --> 00:16:24,480
+built-in uh Python data type. So you
+ 
+
+993
+00:16:24,480 --> 00:16:25,670
+built-in uh Python data type. So you
+just need to be a little bit careful
+
+994
+00:16:25,670 --> 00:16:25,680
+just need to be a little bit careful
+ 
+
+995
+00:16:25,680 --> 00:16:27,509
+just need to be a little bit careful
+when you're kind of using this because
+
+996
+00:16:27,509 --> 00:16:27,519
+when you're kind of using this because
+ 
+
+997
+00:16:27,519 --> 00:16:30,470
+when you're kind of using this because
+for example if I do dfilock and then 10
+
+998
+00:16:30,470 --> 00:16:30,480
+for example if I do dfilock and then 10
+ 
+
+999
+00:16:30,480 --> 00:16:32,710
+for example if I do dfilock and then 10
+now if I want right and I try to access
+
+1000
+00:16:32,710 --> 00:16:32,720
+now if I want right and I try to access
+ 
+
+1001
+00:16:32,720 --> 00:16:34,550
+now if I want right and I try to access
+index zero you see that it actually
+
+1002
+00:16:34,550 --> 00:16:34,560
+index zero you see that it actually
+ 
+
+1003
+00:16:34,560 --> 00:16:36,470
+index zero you see that it actually
+gives me this right so it gives me the
+
+1004
+00:16:36,470 --> 00:16:36,480
+gives me this right so it gives me the
+ 
+
+1005
+00:16:36,480 --> 00:16:39,110
+gives me this right so it gives me the
+first value I can access index one gives
+
+1006
+00:16:39,110 --> 00:16:39,120
+first value I can access index one gives
+ 
+
+1007
+00:16:39,120 --> 00:16:42,069
+first value I can access index one gives
+me the second value or alternatively I
+
+1008
+00:16:42,069 --> 00:16:42,079
+me the second value or alternatively I
+ 
+
+1009
+00:16:42,079 --> 00:16:43,910
+me the second value or alternatively I
+could do something like directly access
+
+1010
+00:16:43,910 --> 00:16:43,920
+could do something like directly access
+ 
+
+1011
+00:16:43,920 --> 00:16:46,389
+could do something like directly access
+the row value of country and then get
+
+1012
+00:16:46,389 --> 00:16:46,399
+the row value of country and then get
+ 
+
+1013
+00:16:46,399 --> 00:16:48,230
+the row value of country and then get
+friends. So this just works a little bit
+
+1014
+00:16:48,230 --> 00:16:48,240
+friends. So this just works a little bit
+ 
+
+1015
+00:16:48,240 --> 00:16:49,670
+friends. So this just works a little bit
+differently than the built-in Python
+
+1016
+00:16:49,670 --> 00:16:49,680
+differently than the built-in Python
+ 
+
+1017
+00:16:49,680 --> 00:16:52,470
+differently than the built-in Python
+data type. So I get this row. Then from
+
+1018
+00:16:52,470 --> 00:16:52,480
+data type. So I get this row. Then from
+ 
+
+1019
+00:16:52,480 --> 00:16:54,230
+data type. So I get this row. Then from
+this row I can either access the
+
+1020
+00:16:54,230 --> 00:16:54,240
+this row I can either access the
+ 
+
+1021
+00:16:54,240 --> 00:16:56,310
+this row I can either access the
+individual values by their index because
+
+1022
+00:16:56,310 --> 00:16:56,320
+individual values by their index because
+ 
+
+1023
+00:16:56,320 --> 00:16:58,629
+individual values by their index because
+it's kind of represented like a list or
+
+1024
+00:16:58,629 --> 00:16:58,639
+it's kind of represented like a list or
+ 
+
+1025
+00:16:58,639 --> 00:17:00,470
+it's kind of represented like a list or
+I can reference it by the column name.
+
+1026
+00:17:00,470 --> 00:17:00,480
+I can reference it by the column name.
+ 
+
+1027
+00:17:00,480 --> 00:17:02,629
+I can reference it by the column name.
+So I can get the country, I can get
+
+1028
+00:17:02,629 --> 00:17:02,639
+So I can get the country, I can get
+ 
+
+1029
+00:17:02,639 --> 00:17:05,110
+So I can get the country, I can get
+shipped, etc. Okay, and you guys get the
+
+1030
+00:17:05,110 --> 00:17:05,120
+shipped, etc. Okay, and you guys get the
+ 
+
+1031
+00:17:05,120 --> 00:17:06,470
+shipped, etc. Okay, and you guys get the
+idea. All right, so let's keep going
+
+1032
+00:17:06,470 --> 00:17:06,480
+idea. All right, so let's keep going
+ 
+
+1033
+00:17:06,480 --> 00:17:08,630
+idea. All right, so let's keep going
+here and let's get into some filtering.
+
+1034
+00:17:08,630 --> 00:17:08,640
+here and let's get into some filtering.
+ 
+
+1035
+00:17:08,640 --> 00:17:10,390
+here and let's get into some filtering.
+Now, I want to just make a note here
+
+1036
+00:17:10,390 --> 00:17:10,400
+Now, I want to just make a note here
+ 
+
+1037
+00:17:10,400 --> 00:17:11,669
+Now, I want to just make a note here
+that what I'm about to show you in the
+
+1038
+00:17:11,669 --> 00:17:11,679
+that what I'm about to show you in the
+ 
+
+1039
+00:17:11,679 --> 00:17:12,789
+that what I'm about to show you in the
+rest of the video is really just
+
+1040
+00:17:12,789 --> 00:17:12,799
+rest of the video is really just
+ 
+
+1041
+00:17:12,799 --> 00:17:14,150
+rest of the video is really just
+scratching the surface of what's
+
+1042
+00:17:14,150 --> 00:17:14,160
+scratching the surface of what's
+ 
+
+1043
+00:17:14,160 --> 00:17:16,789
+scratching the surface of what's
+possible here. Pandas can get very, very
+
+1044
+00:17:16,789 --> 00:17:16,799
+possible here. Pandas can get very, very
+ 
+
+1045
+00:17:16,799 --> 00:17:18,470
+possible here. Pandas can get very, very
+advanced. That's not the point of this
+
+1046
+00:17:18,470 --> 00:17:18,480
+advanced. That's not the point of this
+ 
+
+1047
+00:17:18,480 --> 00:17:19,829
+advanced. That's not the point of this
+video. I just want to give you the
+
+1048
+00:17:19,829 --> 00:17:19,839
+video. I just want to give you the
+ 
+
+1049
+00:17:19,839 --> 00:17:21,429
+video. I just want to give you the
+basics. So if you think I'm missing
+
+1050
+00:17:21,429 --> 00:17:21,439
+basics. So if you think I'm missing
+ 
+
+1051
+00:17:21,439 --> 00:17:23,029
+basics. So if you think I'm missing
+something, it is because I am missing
+
+1052
+00:17:23,029 --> 00:17:23,039
+something, it is because I am missing
+ 
+
+1053
+00:17:23,039 --> 00:17:23,990
+something, it is because I am missing
+something because I'm not going to cover
+
+1054
+00:17:23,990 --> 00:17:24,000
+something because I'm not going to cover
+ 
+
+1055
+00:17:24,000 --> 00:17:26,150
+something because I'm not going to cover
+the entire library in this short video.
+
+1056
+00:17:26,150 --> 00:17:26,160
+the entire library in this short video.
+ 
+
+1057
+00:17:26,160 --> 00:17:28,069
+the entire library in this short video.
+Okay. So first let's just look at our
+
+1058
+00:17:28,069 --> 00:17:28,079
+Okay. So first let's just look at our
+ 
+
+1059
+00:17:28,079 --> 00:17:29,669
+Okay. So first let's just look at our
+data frame again because maybe I just
+
+1060
+00:17:29,669 --> 00:17:29,679
+data frame again because maybe I just
+ 
+
+1061
+00:17:29,679 --> 00:17:30,950
+data frame again because maybe I just
+want to see what's in here. So I could
+
+1062
+00:17:30,950 --> 00:17:30,960
+want to see what's in here. So I could
+ 
+
+1063
+00:17:30,960 --> 00:17:32,310
+want to see what's in here. So I could
+try to come up with like an interesting
+
+1064
+00:17:32,310 --> 00:17:32,320
+try to come up with like an interesting
+ 
+
+1065
+00:17:32,320 --> 00:17:34,310
+try to come up with like an interesting
+filter. So I see, okay, I have like
+
+1066
+00:17:34,310 --> 00:17:34,320
+filter. So I see, okay, I have like
+ 
+
+1067
+00:17:34,320 --> 00:17:36,549
+filter. So I see, okay, I have like
+customer name, product, category. So
+
+1068
+00:17:36,549 --> 00:17:36,559
+customer name, product, category. So
+ 
+
+1069
+00:17:36,559 --> 00:17:38,310
+customer name, product, category. So
+maybe I want to do something like find
+
+1070
+00:17:38,310 --> 00:17:38,320
+maybe I want to do something like find
+ 
+
+1071
+00:17:38,320 --> 00:17:40,470
+maybe I want to do something like find
+all of the electronics. Let me get rid
+
+1072
+00:17:40,470 --> 00:17:40,480
+all of the electronics. Let me get rid
+ 
+
+1073
+00:17:40,480 --> 00:17:42,070
+all of the electronics. Let me get rid
+of that. So what I could do is something
+
+1074
+00:17:42,070 --> 00:17:42,080
+of that. So what I could do is something
+ 
+
+1075
+00:17:42,080 --> 00:17:44,549
+of that. So what I could do is something
+like DF. Okay. And then I'm going to say
+
+1076
+00:17:44,549 --> 00:17:44,559
+like DF. Okay. And then I'm going to say
+ 
+
+1077
+00:17:44,559 --> 00:17:48,230
+like DF. Okay. And then I'm going to say
+DF and then this is product. Okay. and
+
+1078
+00:17:48,230 --> 00:17:48,240
+DF and then this is product. Okay. and
+ 
+
+1079
+00:17:48,240 --> 00:17:50,230
+DF and then this is product. Okay. and
+I'm going to say this is equal to and
+
+1080
+00:17:50,230 --> 00:17:50,240
+I'm going to say this is equal to and
+ 
+
+1081
+00:17:50,240 --> 00:17:52,310
+I'm going to say this is equal to and
+then electronics. So what I'm doing is
+
+1082
+00:17:52,310 --> 00:17:52,320
+then electronics. So what I'm doing is
+ 
+
+1083
+00:17:52,320 --> 00:17:53,750
+then electronics. So what I'm doing is
+I'm actually applying a filter. I'm
+
+1084
+00:17:53,750 --> 00:17:53,760
+I'm actually applying a filter. I'm
+ 
+
+1085
+00:17:53,760 --> 00:17:55,669
+I'm actually applying a filter. I'm
+saying all right in my data frame I want
+
+1086
+00:17:55,669 --> 00:17:55,679
+saying all right in my data frame I want
+ 
+
+1087
+00:17:55,679 --> 00:17:58,070
+saying all right in my data frame I want
+to look for all of the values that match
+
+1088
+00:17:58,070 --> 00:17:58,080
+to look for all of the values that match
+ 
+
+1089
+00:17:58,080 --> 00:17:59,990
+to look for all of the values that match
+this where the data frame at the column
+
+1090
+00:17:59,990 --> 00:18:00,000
+this where the data frame at the column
+ 
+
+1091
+00:18:00,000 --> 00:18:02,710
+this where the data frame at the column
+product is equal to electronics. So now
+
+1092
+00:18:02,710 --> 00:18:02,720
+product is equal to electronics. So now
+ 
+
+1093
+00:18:02,720 --> 00:18:04,549
+product is equal to electronics. So now
+if I do this I get an empty table and
+
+1094
+00:18:04,549 --> 00:18:04,559
+if I do this I get an empty table and
+ 
+
+1095
+00:18:04,559 --> 00:18:06,070
+if I do this I get an empty table and
+that's because I meant to go category
+
+1096
+00:18:06,070 --> 00:18:06,080
+that's because I meant to go category
+ 
+
+1097
+00:18:06,080 --> 00:18:09,190
+that's because I meant to go category
+not product. So sorry, let's swap that
+
+1098
+00:18:09,190 --> 00:18:09,200
+not product. So sorry, let's swap that
+ 
+
+1099
+00:18:09,200 --> 00:18:11,750
+not product. So sorry, let's swap that
+and run. And now you see that we get all
+
+1100
+00:18:11,750 --> 00:18:11,760
+and run. And now you see that we get all
+ 
+
+1101
+00:18:11,760 --> 00:18:13,110
+and run. And now you see that we get all
+of the products that are in the
+
+1102
+00:18:13,110 --> 00:18:13,120
+of the products that are in the
+ 
+
+1103
+00:18:13,120 --> 00:18:15,430
+of the products that are in the
+electronics category. Okay. So we just
+
+1104
+00:18:15,430 --> 00:18:15,440
+electronics category. Okay. So we just
+ 
+
+1105
+00:18:15,440 --> 00:18:17,350
+electronics category. Okay. So we just
+applied a filter there. Now if we wanted
+
+1106
+00:18:17,350 --> 00:18:17,360
+applied a filter there. Now if we wanted
+ 
+
+1107
+00:18:17,360 --> 00:18:19,270
+applied a filter there. Now if we wanted
+to we could actually apply multiple
+
+1108
+00:18:19,270 --> 00:18:19,280
+to we could actually apply multiple
+ 
+
+1109
+00:18:19,280 --> 00:18:21,110
+to we could actually apply multiple
+filters. So I can put this in a set of
+
+1110
+00:18:21,110 --> 00:18:21,120
+filters. So I can put this in a set of
+ 
+
+1111
+00:18:21,120 --> 00:18:23,190
+filters. So I can put this in a set of
+parenthesis. I could put an and
+
+1112
+00:18:23,190 --> 00:18:23,200
+parenthesis. I could put an and
+ 
+
+1113
+00:18:23,200 --> 00:18:25,590
+parenthesis. I could put an and
+operator. Okay? So just a single and not
+
+1114
+00:18:25,590 --> 00:18:25,600
+operator. Okay? So just a single and not
+ 
+
+1115
+00:18:25,600 --> 00:18:27,510
+operator. Okay? So just a single and not
+two like we would in Python. And then I
+
+1116
+00:18:27,510 --> 00:18:27,520
+two like we would in Python. And then I
+ 
+
+1117
+00:18:27,520 --> 00:18:29,909
+two like we would in Python. And then I
+could do something like df
+
+1118
+00:18:29,909 --> 00:18:29,919
+could do something like df
+ 
+
+1119
+00:18:29,919 --> 00:18:33,669
+could do something like df
+country is equal to maybe USA. So now
+
+1120
+00:18:33,669 --> 00:18:33,679
+country is equal to maybe USA. So now
+ 
+
+1121
+00:18:33,679 --> 00:18:35,909
+country is equal to maybe USA. So now
+I'm getting all of the electronics that
+
+1122
+00:18:35,909 --> 00:18:35,919
+I'm getting all of the electronics that
+ 
+
+1123
+00:18:35,919 --> 00:18:38,310
+I'm getting all of the electronics that
+are in the USA. So now if I run this you
+
+1124
+00:18:38,310 --> 00:18:38,320
+are in the USA. So now if I run this you
+ 
+
+1125
+00:18:38,320 --> 00:18:40,549
+are in the USA. So now if I run this you
+see that we only have one entry here.
+
+1126
+00:18:40,549 --> 00:18:40,559
+see that we only have one entry here.
+ 
+
+1127
+00:18:40,559 --> 00:18:42,630
+see that we only have one entry here.
+Okay. If we can scroll through for some
+
+1128
+00:18:42,630 --> 00:18:42,640
+Okay. If we can scroll through for some
+ 
+
+1129
+00:18:42,640 --> 00:18:44,070
+Okay. If we can scroll through for some
+reason it's being a bit difficult to
+
+1130
+00:18:44,070 --> 00:18:44,080
+reason it's being a bit difficult to
+ 
+
+1131
+00:18:44,080 --> 00:18:45,750
+reason it's being a bit difficult to
+scroll but you guys get the idea. And
+
+1132
+00:18:45,750 --> 00:18:45,760
+scroll but you guys get the idea. And
+ 
+
+1133
+00:18:45,760 --> 00:18:47,350
+scroll but you guys get the idea. And
+then this would say USA if we were able
+
+1134
+00:18:47,350 --> 00:18:47,360
+then this would say USA if we were able
+ 
+
+1135
+00:18:47,360 --> 00:18:48,470
+then this would say USA if we were able
+to scroll over and see that. Actually,
+
+1136
+00:18:48,470 --> 00:18:48,480
+to scroll over and see that. Actually,
+ 
+
+1137
+00:18:48,480 --> 00:18:49,669
+to scroll over and see that. Actually,
+let's zoom out. And then boom, there you
+
+1138
+00:18:49,669 --> 00:18:49,679
+let's zoom out. And then boom, there you
+ 
+
+1139
+00:18:49,679 --> 00:18:51,590
+let's zoom out. And then boom, there you
+go. Okay, we have USA. All right, let's
+
+1140
+00:18:51,590 --> 00:18:51,600
+go. Okay, we have USA. All right, let's
+ 
+
+1141
+00:18:51,600 --> 00:18:52,950
+go. Okay, we have USA. All right, let's
+do another one. I'll leave that filter
+
+1142
+00:18:52,950 --> 00:18:52,960
+do another one. I'll leave that filter
+ 
+
+1143
+00:18:52,960 --> 00:18:55,510
+do another one. I'll leave that filter
+up. So maybe we want to check if the
+
+1144
+00:18:55,510 --> 00:18:55,520
+up. So maybe we want to check if the
+ 
+
+1145
+00:18:55,520 --> 00:18:57,909
+up. So maybe we want to check if the
+category is electronics or the country
+
+1146
+00:18:57,909 --> 00:18:57,919
+category is electronics or the country
+ 
+
+1147
+00:18:57,919 --> 00:18:59,990
+category is electronics or the country
+is USA. Now, if that's the case, then we
+
+1148
+00:18:59,990 --> 00:19:00,000
+is USA. Now, if that's the case, then we
+ 
+
+1149
+00:19:00,000 --> 00:19:02,630
+is USA. Now, if that's the case, then we
+can just use a single pipe operator.
+
+1150
+00:19:02,630 --> 00:19:02,640
+can just use a single pipe operator.
+ 
+
+1151
+00:19:02,640 --> 00:19:05,110
+can just use a single pipe operator.
+Okay, this is or. And then if I run this
+
+1152
+00:19:05,110 --> 00:19:05,120
+Okay, this is or. And then if I run this
+ 
+
+1153
+00:19:05,120 --> 00:19:06,789
+Okay, this is or. And then if I run this
+now, we get all of the ones where it's
+
+1154
+00:19:06,789 --> 00:19:06,799
+now, we get all of the ones where it's
+ 
+
+1155
+00:19:06,799 --> 00:19:08,630
+now, we get all of the ones where it's
+either electronics or the country is
+
+1156
+00:19:08,630 --> 00:19:08,640
+either electronics or the country is
+ 
+
+1157
+00:19:08,640 --> 00:19:10,789
+either electronics or the country is
+USA. So you can see we have this furnace
+
+1158
+00:19:10,789 --> 00:19:10,799
+USA. So you can see we have this furnace
+ 
+
+1159
+00:19:10,799 --> 00:19:12,470
+USA. So you can see we have this furnace
+where, you know, it's in the USA, but it
+
+1160
+00:19:12,470 --> 00:19:12,480
+where, you know, it's in the USA, but it
+ 
+
+1161
+00:19:12,480 --> 00:19:14,230
+where, you know, it's in the USA, but it
+wasn't electronics because we've used
+
+1162
+00:19:14,230 --> 00:19:14,240
+wasn't electronics because we've used
+ 
+
+1163
+00:19:14,240 --> 00:19:17,270
+wasn't electronics because we've used
+the ore. So we have and or etc. You can
+
+1164
+00:19:17,270 --> 00:19:17,280
+the ore. So we have and or etc. You can
+ 
+
+1165
+00:19:17,280 --> 00:19:19,590
+the ore. So we have and or etc. You can
+use those inside of the filters. Now
+
+1166
+00:19:19,590 --> 00:19:19,600
+use those inside of the filters. Now
+ 
+
+1167
+00:19:19,600 --> 00:19:22,390
+use those inside of the filters. Now
+let's do some more filters. So let's do
+
+1168
+00:19:22,390 --> 00:19:22,400
+let's do some more filters. So let's do
+ 
+
+1169
+00:19:22,400 --> 00:19:25,029
+let's do some more filters. So let's do
+something like maybe I don't know the
+
+1170
+00:19:25,029 --> 00:19:25,039
+something like maybe I don't know the
+ 
+
+1171
+00:19:25,039 --> 00:19:26,470
+something like maybe I don't know the
+quantity greater than a certain amount
+
+1172
+00:19:26,470 --> 00:19:26,480
+quantity greater than a certain amount
+ 
+
+1173
+00:19:26,480 --> 00:19:27,750
+quantity greater than a certain amount
+or something. Let me just look at this.
+
+1174
+00:19:27,750 --> 00:19:27,760
+or something. Let me just look at this.
+ 
+
+1175
+00:19:27,760 --> 00:19:31,830
+or something. Let me just look at this.
+Okay. So let's go df and then df
+
+1176
+00:19:31,830 --> 00:19:31,840
+Okay. So let's go df and then df
+ 
+
+1177
+00:19:31,840 --> 00:19:33,909
+Okay. So let's go df and then df
+quantity
+
+1178
+00:19:33,909 --> 00:19:33,919
+quantity
+ 
+
+1179
+00:19:33,919 --> 00:19:37,270
+quantity
+is greater than 20. Okay. And then we
+
+1180
+00:19:37,270 --> 00:19:37,280
+is greater than 20. Okay. And then we
+ 
+
+1181
+00:19:37,280 --> 00:19:38,950
+is greater than 20. Okay. And then we
+run this. And you can see now we have
+
+1182
+00:19:38,950 --> 00:19:38,960
+run this. And you can see now we have
+ 
+
+1183
+00:19:38,960 --> 00:19:40,150
+run this. And you can see now we have
+this one. It's the only quantity that
+
+1184
+00:19:40,150 --> 00:19:40,160
+this one. It's the only quantity that
+ 
+
+1185
+00:19:40,160 --> 00:19:41,510
+this one. It's the only quantity that
+was greater than 20. Maybe quantity
+
+1186
+00:19:41,510 --> 00:19:41,520
+was greater than 20. Maybe quantity
+ 
+
+1187
+00:19:41,520 --> 00:19:43,270
+was greater than 20. Maybe quantity
+greater than two. And then we get all of
+
+1188
+00:19:43,270 --> 00:19:43,280
+greater than two. And then we get all of
+ 
+
+1189
+00:19:43,280 --> 00:19:44,470
+greater than two. And then we get all of
+these where the quantity was greater
+
+1190
+00:19:44,470 --> 00:19:44,480
+these where the quantity was greater
+ 
+
+1191
+00:19:44,480 --> 00:19:45,830
+these where the quantity was greater
+than two. And then of course you could
+
+1192
+00:19:45,830 --> 00:19:45,840
+than two. And then of course you could
+ 
+
+1193
+00:19:45,840 --> 00:19:47,590
+than two. And then of course you could
+switch this around. You could say less
+
+1194
+00:19:47,590 --> 00:19:47,600
+switch this around. You could say less
+ 
+
+1195
+00:19:47,600 --> 00:19:49,590
+switch this around. You could say less
+than two. You could say less than or
+
+1196
+00:19:49,590 --> 00:19:49,600
+than two. You could say less than or
+ 
+
+1197
+00:19:49,600 --> 00:19:51,350
+than two. You could say less than or
+equal to two, right? And then you get
+
+1198
+00:19:51,350 --> 00:19:51,360
+equal to two, right? And then you get
+ 
+
+1199
+00:19:51,360 --> 00:19:53,350
+equal to two, right? And then you get
+going to get this. You could do not
+
+1200
+00:19:53,350 --> 00:19:53,360
+going to get this. You could do not
+ 
+
+1201
+00:19:53,360 --> 00:19:54,630
+going to get this. You could do not
+equal to two. Then you're going to get
+
+1202
+00:19:54,630 --> 00:19:54,640
+equal to two. Then you're going to get
+ 
+
+1203
+00:19:54,640 --> 00:19:56,070
+equal to two. Then you're going to get
+all the ones that aren't equal to two.
+
+1204
+00:19:56,070 --> 00:19:56,080
+all the ones that aren't equal to two.
+ 
+
+1205
+00:19:56,080 --> 00:19:57,430
+all the ones that aren't equal to two.
+And you guys get the idea. Okay? So you
+
+1206
+00:19:57,430 --> 00:19:57,440
+And you guys get the idea. Okay? So you
+ 
+
+1207
+00:19:57,440 --> 00:19:59,110
+And you guys get the idea. Okay? So you
+can mess around with these filters quite
+
+1208
+00:19:59,110 --> 00:19:59,120
+can mess around with these filters quite
+ 
+
+1209
+00:19:59,120 --> 00:20:00,870
+can mess around with these filters quite
+a bit. You can make them quite advanced
+
+1210
+00:20:00,870 --> 00:20:00,880
+a bit. You can make them quite advanced
+ 
+
+1211
+00:20:00,880 --> 00:20:02,470
+a bit. You can make them quite advanced
+and you can really look through and kind
+
+1212
+00:20:02,470 --> 00:20:02,480
+and you can really look through and kind
+ 
+
+1213
+00:20:02,480 --> 00:20:04,470
+and you can really look through and kind
+of prune this data set down to what you
+
+1214
+00:20:04,470 --> 00:20:04,480
+of prune this data set down to what you
+ 
+
+1215
+00:20:04,480 --> 00:20:06,310
+of prune this data set down to what you
+really want. All right. So let's keep
+
+1216
+00:20:06,310 --> 00:20:06,320
+really want. All right. So let's keep
+ 
+
+1217
+00:20:06,320 --> 00:20:09,029
+really want. All right. So let's keep
+going here and uh let's do some more
+
+1218
+00:20:09,029 --> 00:20:09,039
+going here and uh let's do some more
+ 
+
+1219
+00:20:09,039 --> 00:20:11,110
+going here and uh let's do some more
+advanced filtering. So that's kind of
+
+1220
+00:20:11,110 --> 00:20:11,120
+advanced filtering. So that's kind of
+ 
+
+1221
+00:20:11,120 --> 00:20:12,630
+advanced filtering. So that's kind of
+simple. like you're just filtering based
+
+1222
+00:20:12,630 --> 00:20:12,640
+simple. like you're just filtering based
+ 
+
+1223
+00:20:12,640 --> 00:20:14,630
+simple. like you're just filtering based
+on columns. But you can also do some
+
+1224
+00:20:14,630 --> 00:20:14,640
+on columns. But you can also do some
+ 
+
+1225
+00:20:14,640 --> 00:20:16,950
+on columns. But you can also do some
+more complex methods. So for example, we
+
+1226
+00:20:16,950 --> 00:20:16,960
+more complex methods. So for example, we
+ 
+
+1227
+00:20:16,960 --> 00:20:19,990
+more complex methods. So for example, we
+could say something like DF and then DF
+
+1228
+00:20:19,990 --> 00:20:20,000
+could say something like DF and then DF
+ 
+
+1229
+00:20:20,000 --> 00:20:21,909
+could say something like DF and then DF
+and what do we want to do here? Maybe
+
+1230
+00:20:21,909 --> 00:20:21,919
+and what do we want to do here? Maybe
+ 
+
+1231
+00:20:21,919 --> 00:20:23,669
+and what do we want to do here? Maybe
+this is what the customer name. Let's
+
+1232
+00:20:23,669 --> 00:20:23,679
+this is what the customer name. Let's
+ 
+
+1233
+00:20:23,679 --> 00:20:25,750
+this is what the customer name. Let's
+just look at this column. Yes, customer
+
+1234
+00:20:25,750 --> 00:20:25,760
+just look at this column. Yes, customer
+ 
+
+1235
+00:20:25,760 --> 00:20:28,149
+just look at this column. Yes, customer
+name. Okay, so we're going to say
+
+1236
+00:20:28,149 --> 00:20:28,159
+name. Okay, so we're going to say
+ 
+
+1237
+00:20:28,159 --> 00:20:31,190
+name. Okay, so we're going to say
+customer name and we're going to say dot
+
+1238
+00:20:31,190 --> 00:20:31,200
+customer name and we're going to say dot
+ 
+
+1239
+00:20:31,200 --> 00:20:34,630
+customer name and we're going to say dot
+string dot starts with and then we can
+
+1240
+00:20:34,630 --> 00:20:34,640
+string dot starts with and then we can
+ 
+
+1241
+00:20:34,640 --> 00:20:36,630
+string dot starts with and then we can
+uh do something like a. So in this case,
+
+1242
+00:20:36,630 --> 00:20:36,640
+uh do something like a. So in this case,
+ 
+
+1243
+00:20:36,640 --> 00:20:37,750
+uh do something like a. So in this case,
+this is going to give us all of the
+
+1244
+00:20:37,750 --> 00:20:37,760
+this is going to give us all of the
+ 
+
+1245
+00:20:37,760 --> 00:20:39,669
+this is going to give us all of the
+customers names that start with a. And
+
+1246
+00:20:39,669 --> 00:20:39,679
+customers names that start with a. And
+ 
+
+1247
+00:20:39,679 --> 00:20:41,590
+customers names that start with a. And
+you see we pull up all the customers
+
+1248
+00:20:41,590 --> 00:20:41,600
+you see we pull up all the customers
+ 
+
+1249
+00:20:41,600 --> 00:20:44,630
+you see we pull up all the customers
+that start with A. Okay. Now I believe
+
+1250
+00:20:44,630 --> 00:20:44,640
+that start with A. Okay. Now I believe
+ 
+
+1251
+00:20:44,640 --> 00:20:46,950
+that start with A. Okay. Now I believe
+we also have ends with. Let's see. Yeah.
+
+1252
+00:20:46,950 --> 00:20:46,960
+we also have ends with. Let's see. Yeah.
+ 
+
+1253
+00:20:46,960 --> 00:20:49,110
+we also have ends with. Let's see. Yeah.
+So ends with. So ends with A as well.
+
+1254
+00:20:49,110 --> 00:20:49,120
+So ends with. So ends with A as well.
+ 
+
+1255
+00:20:49,120 --> 00:20:50,549
+So ends with. So ends with A as well.
+Run this. We don't get any because it
+
+1256
+00:20:50,549 --> 00:20:50,559
+Run this. We don't get any because it
+ 
+
+1257
+00:20:50,559 --> 00:20:52,070
+Run this. We don't get any because it
+would be a lowercase A. So sorry. Let's
+
+1258
+00:20:52,070 --> 00:20:52,080
+would be a lowercase A. So sorry. Let's
+ 
+
+1259
+00:20:52,080 --> 00:20:53,750
+would be a lowercase A. So sorry. Let's
+go lowerase. And then you can see all
+
+1260
+00:20:53,750 --> 00:20:53,760
+go lowerase. And then you can see all
+ 
+
+1261
+00:20:53,760 --> 00:20:55,750
+go lowerase. And then you can see all
+the names that end in A. We pull them
+
+1262
+00:20:55,750 --> 00:20:55,760
+the names that end in A. We pull them
+ 
+
+1263
+00:20:55,760 --> 00:20:57,350
+the names that end in A. We pull them
+up. Of course, that would apply to any
+
+1264
+00:20:57,350 --> 00:20:57,360
+up. Of course, that would apply to any
+ 
+
+1265
+00:20:57,360 --> 00:20:58,789
+up. Of course, that would apply to any
+other column. What I've done is I've
+
+1266
+00:20:58,789 --> 00:20:58,799
+other column. What I've done is I've
+ 
+
+1267
+00:20:58,799 --> 00:21:00,710
+other column. What I've done is I've
+used dot string. So I've said, okay,
+
+1268
+00:21:00,710 --> 00:21:00,720
+used dot string. So I've said, okay,
+ 
+
+1269
+00:21:00,720 --> 00:21:02,470
+used dot string. So I've said, okay,
+customer name. We're looking for the
+
+1270
+00:21:02,470 --> 00:21:02,480
+customer name. We're looking for the
+ 
+
+1271
+00:21:02,480 --> 00:21:03,590
+customer name. We're looking for the
+string methods. And then we're looking
+
+1272
+00:21:03,590 --> 00:21:03,600
+string methods. And then we're looking
+ 
+
+1273
+00:21:03,600 --> 00:21:05,590
+string methods. And then we're looking
+at dot ends with. Now there's a few
+
+1274
+00:21:05,590 --> 00:21:05,600
+at dot ends with. Now there's a few
+ 
+
+1275
+00:21:05,600 --> 00:21:07,350
+at dot ends with. Now there's a few
+other methods that we can do. So for
+
+1276
+00:21:07,350 --> 00:21:07,360
+other methods that we can do. So for
+ 
+
+1277
+00:21:07,360 --> 00:21:09,190
+other methods that we can do. So for
+example, we could go here. Here we could
+
+1278
+00:21:09,190 --> 00:21:09,200
+example, we could go here. Here we could
+ 
+
+1279
+00:21:09,200 --> 00:21:13,990
+example, we could go here. Here we could
+say df country then dot is in and then
+
+1280
+00:21:13,990 --> 00:21:14,000
+say df country then dot is in and then
+ 
+
+1281
+00:21:14,000 --> 00:21:15,830
+say df country then dot is in and then
+we could specify an array. So we could
+
+1282
+00:21:15,830 --> 00:21:15,840
+we could specify an array. So we could
+ 
+
+1283
+00:21:15,840 --> 00:21:19,190
+we could specify an array. So we could
+do something like USA you know Sweden
+
+1284
+00:21:19,190 --> 00:21:19,200
+do something like USA you know Sweden
+ 
+
+1285
+00:21:19,200 --> 00:21:22,230
+do something like USA you know Sweden
+and maybe Brazil or something. Okay. And
+
+1286
+00:21:22,230 --> 00:21:22,240
+and maybe Brazil or something. Okay. And
+ 
+
+1287
+00:21:22,240 --> 00:21:23,990
+and maybe Brazil or something. Okay. And
+if we run this then it gives us all of
+
+1288
+00:21:23,990 --> 00:21:24,000
+if we run this then it gives us all of
+ 
+
+1289
+00:21:24,000 --> 00:21:25,669
+if we run this then it gives us all of
+the entries where they're in one of
+
+1290
+00:21:25,669 --> 00:21:25,679
+the entries where they're in one of
+ 
+
+1291
+00:21:25,679 --> 00:21:27,029
+the entries where they're in one of
+those countries. Okay. So rather than
+
+1292
+00:21:27,029 --> 00:21:27,039
+those countries. Okay. So rather than
+ 
+
+1293
+00:21:27,039 --> 00:21:28,870
+those countries. Okay. So rather than
+having to write out the complex kind of
+
+1294
+00:21:28,870 --> 00:21:28,880
+having to write out the complex kind of
+ 
+
+1295
+00:21:28,880 --> 00:21:29,990
+having to write out the complex kind of
+uh what do you call it combined
+
+1296
+00:21:29,990 --> 00:21:30,000
+uh what do you call it combined
+ 
+
+1297
+00:21:30,000 --> 00:21:31,830
+uh what do you call it combined
+condition you can use something like the
+
+1298
+00:21:31,830 --> 00:21:31,840
+condition you can use something like the
+ 
+
+1299
+00:21:31,840 --> 00:21:33,909
+condition you can use something like the
+is in operator. And then actually if we
+
+1300
+00:21:33,909 --> 00:21:33,919
+is in operator. And then actually if we
+ 
+
+1301
+00:21:33,919 --> 00:21:35,669
+is in operator. And then actually if we
+wanted to reverse this, this is going to
+
+1302
+00:21:35,669 --> 00:21:35,679
+wanted to reverse this, this is going to
+ 
+
+1303
+00:21:35,679 --> 00:21:37,110
+wanted to reverse this, this is going to
+look a little bit weird, but we can use
+
+1304
+00:21:37,110 --> 00:21:37,120
+look a little bit weird, but we can use
+ 
+
+1305
+00:21:37,120 --> 00:21:40,230
+look a little bit weird, but we can use
+the tilda operator. This is built into
+
+1306
+00:21:40,230 --> 00:21:40,240
+the tilda operator. This is built into
+ 
+
+1307
+00:21:40,240 --> 00:21:41,990
+the tilda operator. This is built into
+uh pandas. So this works and this
+
+1308
+00:21:41,990 --> 00:21:42,000
+uh pandas. So this works and this
+ 
+
+1309
+00:21:42,000 --> 00:21:44,310
+uh pandas. So this works and this
+essentially reverses this condition. So
+
+1310
+00:21:44,310 --> 00:21:44,320
+essentially reverses this condition. So
+ 
+
+1311
+00:21:44,320 --> 00:21:45,909
+essentially reverses this condition. So
+it would say essentially all of the
+
+1312
+00:21:45,909 --> 00:21:45,919
+it would say essentially all of the
+ 
+
+1313
+00:21:45,919 --> 00:21:47,750
+it would say essentially all of the
+countries that are not in this. So if I
+
+1314
+00:21:47,750 --> 00:21:47,760
+countries that are not in this. So if I
+ 
+
+1315
+00:21:47,760 --> 00:21:49,350
+countries that are not in this. So if I
+run this now, you see that we get
+
+1316
+00:21:49,350 --> 00:21:49,360
+run this now, you see that we get
+ 
+
+1317
+00:21:49,360 --> 00:21:51,750
+run this now, you see that we get
+anything that is not USA, Sweden or
+
+1318
+00:21:51,750 --> 00:21:51,760
+anything that is not USA, Sweden or
+ 
+
+1319
+00:21:51,760 --> 00:21:54,470
+anything that is not USA, Sweden or
+Brazil. Now again, there is a lot more
+
+1320
+00:21:54,470 --> 00:21:54,480
+Brazil. Now again, there is a lot more
+ 
+
+1321
+00:21:54,480 --> 00:21:55,830
+Brazil. Now again, there is a lot more
+filtering that you can do. I'm just
+
+1322
+00:21:55,830 --> 00:21:55,840
+filtering that you can do. I'm just
+ 
+
+1323
+00:21:55,840 --> 00:21:57,110
+filtering that you can do. I'm just
+trying to scratch the surface and show
+
+1324
+00:21:57,110 --> 00:21:57,120
+trying to scratch the surface and show
+ 
+
+1325
+00:21:57,120 --> 00:21:58,870
+trying to scratch the surface and show
+you a few examples. You kind of get the
+
+1326
+00:21:58,870 --> 00:21:58,880
+you a few examples. You kind of get the
+ 
+
+1327
+00:21:58,880 --> 00:22:00,950
+you a few examples. You kind of get the
+idea of how powerful this is. And now
+
+1328
+00:22:00,950 --> 00:22:00,960
+idea of how powerful this is. And now
+ 
+
+1329
+00:22:00,960 --> 00:22:03,270
+idea of how powerful this is. And now
+let's move on to the next example. Okay,
+
+1330
+00:22:03,270 --> 00:22:03,280
+let's move on to the next example. Okay,
+ 
+
+1331
+00:22:03,280 --> 00:22:04,549
+let's move on to the next example. Okay,
+so we've looked at a lot of filtering
+
+1332
+00:22:04,549 --> 00:22:04,559
+so we've looked at a lot of filtering
+ 
+
+1333
+00:22:04,559 --> 00:22:06,390
+so we've looked at a lot of filtering
+and kind of viewing the data, but now I
+
+1334
+00:22:06,390 --> 00:22:06,400
+and kind of viewing the data, but now I
+ 
+
+1335
+00:22:06,400 --> 00:22:07,830
+and kind of viewing the data, but now I
+want to show you how we can delete data
+
+1336
+00:22:07,830 --> 00:22:07,840
+want to show you how we can delete data
+ 
+
+1337
+00:22:07,840 --> 00:22:09,750
+want to show you how we can delete data
+and update data because obviously that's
+
+1338
+00:22:09,750 --> 00:22:09,760
+and update data because obviously that's
+ 
+
+1339
+00:22:09,760 --> 00:22:11,830
+and update data because obviously that's
+important. So let's say that we want to
+
+1340
+00:22:11,830 --> 00:22:11,840
+important. So let's say that we want to
+ 
+
+1341
+00:22:11,840 --> 00:22:14,710
+important. So let's say that we want to
+update a specific row or we want to
+
+1342
+00:22:14,710 --> 00:22:14,720
+update a specific row or we want to
+ 
+
+1343
+00:22:14,720 --> 00:22:17,029
+update a specific row or we want to
+maybe look for a row where Anna here
+
+1344
+00:22:17,029 --> 00:22:17,039
+maybe look for a row where Anna here
+ 
+
+1345
+00:22:17,039 --> 00:22:18,870
+maybe look for a row where Anna here
+exists and we want to update her and
+
+1346
+00:22:18,870 --> 00:22:18,880
+exists and we want to update her and
+ 
+
+1347
+00:22:18,880 --> 00:22:20,870
+exists and we want to update her and
+maybe change, I don't know, the quantity
+
+1348
+00:22:20,870 --> 00:22:20,880
+maybe change, I don't know, the quantity
+ 
+
+1349
+00:22:20,880 --> 00:22:22,549
+maybe change, I don't know, the quantity
+or something that she's ordered. Now
+
+1350
+00:22:22,549 --> 00:22:22,559
+or something that she's ordered. Now
+ 
+
+1351
+00:22:22,559 --> 00:22:23,990
+or something that she's ordered. Now
+again, there's a lot of ways to do this,
+
+1352
+00:22:23,990 --> 00:22:24,000
+again, there's a lot of ways to do this,
+ 
+
+1353
+00:22:24,000 --> 00:22:25,750
+again, there's a lot of ways to do this,
+but I'm going to show you one way. So
+
+1354
+00:22:25,750 --> 00:22:25,760
+but I'm going to show you one way. So
+ 
+
+1355
+00:22:25,760 --> 00:22:27,510
+but I'm going to show you one way. So
+another tool that I've uh not shown you
+
+1356
+00:22:27,510 --> 00:22:27,520
+another tool that I've uh not shown you
+ 
+
+1357
+00:22:27,520 --> 00:22:31,909
+another tool that I've uh not shown you
+yet is called okay or loc. Now loc means
+
+1358
+00:22:31,909 --> 00:22:31,919
+yet is called okay or loc. Now loc means
+ 
+
+1359
+00:22:31,919 --> 00:22:33,990
+yet is called okay or loc. Now loc means
+we're going to locate based on some
+
+1360
+00:22:33,990 --> 00:22:34,000
+we're going to locate based on some
+ 
+
+1361
+00:22:34,000 --> 00:22:36,149
+we're going to locate based on some
+label. Okay, a label being essentially
+
+1362
+00:22:36,149 --> 00:22:36,159
+label. Okay, a label being essentially
+ 
+
+1363
+00:22:36,159 --> 00:22:38,630
+label. Okay, a label being essentially
+any entry that's inside of this row
+
+1364
+00:22:38,630 --> 00:22:38,640
+any entry that's inside of this row
+ 
+
+1365
+00:22:38,640 --> 00:22:40,870
+any entry that's inside of this row
+rather than the index. So I could do
+
+1366
+00:22:40,870 --> 00:22:40,880
+rather than the index. So I could do
+ 
+
+1367
+00:22:40,880 --> 00:22:43,590
+rather than the index. So I could do
+something like df.illock and then 39,
+
+1368
+00:22:43,590 --> 00:22:43,600
+something like df.illock and then 39,
+ 
+
+1369
+00:22:43,600 --> 00:22:45,669
+something like df.illock and then 39,
+right? And then I'm accessing index 39
+
+1370
+00:22:45,669 --> 00:22:45,679
+right? And then I'm accessing index 39
+ 
+
+1371
+00:22:45,679 --> 00:22:47,669
+right? And then I'm accessing index 39
+which is Anna. But instead I'm going to
+
+1372
+00:22:47,669 --> 00:22:47,679
+which is Anna. But instead I'm going to
+ 
+
+1373
+00:22:47,679 --> 00:22:49,190
+which is Anna. But instead I'm going to
+do something different where maybe I
+
+1374
+00:22:49,190 --> 00:22:49,200
+do something different where maybe I
+ 
+
+1375
+00:22:49,200 --> 00:22:51,029
+do something different where maybe I
+don't know that she's at 39 or maybe
+
+1376
+00:22:51,029 --> 00:22:51,039
+don't know that she's at 39 or maybe
+ 
+
+1377
+00:22:51,039 --> 00:22:52,789
+don't know that she's at 39 or maybe
+there's multiple Annas. And what I would
+
+1378
+00:22:52,789 --> 00:22:52,799
+there's multiple Annas. And what I would
+ 
+
+1379
+00:22:52,799 --> 00:22:54,950
+there's multiple Annas. And what I would
+do is I would say df.locate. Okay. and
+
+1380
+00:22:54,950 --> 00:22:54,960
+do is I would say df.locate. Okay. and
+ 
+
+1381
+00:22:54,960 --> 00:22:56,710
+do is I would say df.locate. Okay. and
+I'm going to say df and then I'm going
+
+1382
+00:22:56,710 --> 00:22:56,720
+I'm going to say df and then I'm going
+ 
+
+1383
+00:22:56,720 --> 00:23:00,630
+I'm going to say df and then I'm going
+to say customer name is equal to and
+
+1384
+00:23:00,630 --> 00:23:00,640
+to say customer name is equal to and
+ 
+
+1385
+00:23:00,640 --> 00:23:02,149
+to say customer name is equal to and
+then I'm going to paste her name. Okay,
+
+1386
+00:23:02,149 --> 00:23:02,159
+then I'm going to paste her name. Okay,
+ 
+
+1387
+00:23:02,159 --> 00:23:03,430
+then I'm going to paste her name. Okay,
+so what I'm doing is I'm saying all
+
+1388
+00:23:03,430 --> 00:23:03,440
+so what I'm doing is I'm saying all
+ 
+
+1389
+00:23:03,440 --> 00:23:05,830
+so what I'm doing is I'm saying all
+right I want to locate the row right
+
+1390
+00:23:05,830 --> 00:23:05,840
+right I want to locate the row right
+ 
+
+1391
+00:23:05,840 --> 00:23:07,430
+right I want to locate the row right
+where the customer name is equal to
+
+1392
+00:23:07,430 --> 00:23:07,440
+where the customer name is equal to
+ 
+
+1393
+00:23:07,440 --> 00:23:09,430
+where the customer name is equal to
+this. So if I run this here boom it
+
+1394
+00:23:09,430 --> 00:23:09,440
+this. So if I run this here boom it
+ 
+
+1395
+00:23:09,440 --> 00:23:11,270
+this. So if I run this here boom it
+pulls up a data frame for me. Notice
+
+1396
+00:23:11,270 --> 00:23:11,280
+pulls up a data frame for me. Notice
+ 
+
+1397
+00:23:11,280 --> 00:23:12,950
+pulls up a data frame for me. Notice
+it's not just one row it's a data frame
+
+1398
+00:23:12,950 --> 00:23:12,960
+it's not just one row it's a data frame
+ 
+
+1399
+00:23:12,960 --> 00:23:14,630
+it's not just one row it's a data frame
+because there could be multiple here
+
+1400
+00:23:14,630 --> 00:23:14,640
+because there could be multiple here
+ 
+
+1401
+00:23:14,640 --> 00:23:16,390
+because there could be multiple here
+where the customer name is equal to
+
+1402
+00:23:16,390 --> 00:23:16,400
+where the customer name is equal to
+ 
+
+1403
+00:23:16,400 --> 00:23:19,029
+where the customer name is equal to
+Anna. Now if I want to change something
+
+1404
+00:23:19,029 --> 00:23:19,039
+Anna. Now if I want to change something
+ 
+
+1405
+00:23:19,039 --> 00:23:21,510
+Anna. Now if I want to change something
+here, what I can do is I can put a comma
+
+1406
+00:23:21,510 --> 00:23:21,520
+here, what I can do is I can put a comma
+ 
+
+1407
+00:23:21,520 --> 00:23:24,390
+here, what I can do is I can put a comma
+and I can put something like the
+
+1408
+00:23:24,390 --> 00:23:24,400
+and I can put something like the
+ 
+
+1409
+00:23:24,400 --> 00:23:26,950
+and I can put something like the
+product. Okay. And is it product name or
+
+1410
+00:23:26,950 --> 00:23:26,960
+product. Okay. And is it product name or
+ 
+
+1411
+00:23:26,960 --> 00:23:28,549
+product. Okay. And is it product name or
+is it just product? I think it's just
+
+1412
+00:23:28,549 --> 00:23:28,559
+is it just product? I think it's just
+ 
+
+1413
+00:23:28,559 --> 00:23:31,669
+is it just product? I think it's just
+product. Okay. And then we can say this
+
+1414
+00:23:31,669 --> 00:23:31,679
+product. Okay. And then we can say this
+ 
+
+1415
+00:23:31,679 --> 00:23:35,110
+product. Okay. And then we can say this
+is equal to Tim. Okay. And if I run this
+
+1416
+00:23:35,110 --> 00:23:35,120
+is equal to Tim. Okay. And if I run this
+ 
+
+1417
+00:23:35,120 --> 00:23:36,630
+is equal to Tim. Okay. And if I run this
+now, this actually is going to update
+
+1418
+00:23:36,630 --> 00:23:36,640
+now, this actually is going to update
+ 
+
+1419
+00:23:36,640 --> 00:23:38,870
+now, this actually is going to update
+the row. And then if we want, we can do
+
+1420
+00:23:38,870 --> 00:23:38,880
+the row. And then if we want, we can do
+ 
+
+1421
+00:23:38,880 --> 00:23:42,549
+the row. And then if we want, we can do
+another cell and we can just copy this.
+
+1422
+00:23:42,549 --> 00:23:42,559
+another cell and we can just copy this.
+ 
+
+1423
+00:23:42,559 --> 00:23:45,350
+another cell and we can just copy this.
+Okay. And run. And then you'll see the
+
+1424
+00:23:45,350 --> 00:23:45,360
+Okay. And run. And then you'll see the
+ 
+
+1425
+00:23:45,360 --> 00:23:48,149
+Okay. And run. And then you'll see the
+product has now changed to Tim. So I've
+
+1426
+00:23:48,149 --> 00:23:48,159
+product has now changed to Tim. So I've
+ 
+
+1427
+00:23:48,159 --> 00:23:50,070
+product has now changed to Tim. So I've
+located the entry that I want. I've
+
+1428
+00:23:50,070 --> 00:23:50,080
+located the entry that I want. I've
+ 
+
+1429
+00:23:50,080 --> 00:23:51,990
+located the entry that I want. I've
+specified the column that I want to
+
+1430
+00:23:51,990 --> 00:23:52,000
+specified the column that I want to
+ 
+
+1431
+00:23:52,000 --> 00:23:53,909
+specified the column that I want to
+change and then I've just modified it.
+
+1432
+00:23:53,909 --> 00:23:53,919
+change and then I've just modified it.
+ 
+
+1433
+00:23:53,919 --> 00:23:55,990
+change and then I've just modified it.
+Okay, made it equal to Tim. That's it.
+
+1434
+00:23:55,990 --> 00:23:56,000
+Okay, made it equal to Tim. That's it.
+ 
+
+1435
+00:23:56,000 --> 00:23:57,110
+Okay, made it equal to Tim. That's it.
+Again, I know it's a little bit weird
+
+1436
+00:23:57,110 --> 00:23:57,120
+Again, I know it's a little bit weird
+ 
+
+1437
+00:23:57,120 --> 00:23:58,470
+Again, I know it's a little bit weird
+with the syntax. You kind of need to get
+
+1438
+00:23:58,470 --> 00:23:58,480
+with the syntax. You kind of need to get
+ 
+
+1439
+00:23:58,480 --> 00:24:00,230
+with the syntax. You kind of need to get
+used to it, but that's how we just
+
+1440
+00:24:00,230 --> 00:24:00,240
+used to it, but that's how we just
+ 
+
+1441
+00:24:00,240 --> 00:24:02,230
+used to it, but that's how we just
+located this row and then we changed it.
+
+1442
+00:24:02,230 --> 00:24:02,240
+located this row and then we changed it.
+ 
+
+1443
+00:24:02,240 --> 00:24:03,590
+located this row and then we changed it.
+Now, if we wanted to, we could do
+
+1444
+00:24:03,590 --> 00:24:03,600
+Now, if we wanted to, we could do
+ 
+
+1445
+00:24:03,600 --> 00:24:05,909
+Now, if we wanted to, we could do
+something like df
+
+1446
+00:24:05,909 --> 00:24:05,919
+something like df
+ 
+
+1447
+00:24:05,919 --> 00:24:11,590
+something like df
+country is equal to USA. Okay? And then
+
+1448
+00:24:11,590 --> 00:24:11,600
+country is equal to USA. Okay? And then
+ 
+
+1449
+00:24:11,600 --> 00:24:14,230
+country is equal to USA. Okay? And then
+we could say country and we can make
+
+1450
+00:24:14,230 --> 00:24:14,240
+we could say country and we can make
+ 
+
+1451
+00:24:14,240 --> 00:24:17,350
+we could say country and we can make
+this equal to United States. All right.
+
+1452
+00:24:17,350 --> 00:24:17,360
+this equal to United States. All right.
+ 
+
+1453
+00:24:17,360 --> 00:24:19,029
+this equal to United States. All right.
+Now if I run this, what it's going to do
+
+1454
+00:24:19,029 --> 00:24:19,039
+Now if I run this, what it's going to do
+ 
+
+1455
+00:24:19,039 --> 00:24:20,549
+Now if I run this, what it's going to do
+is it's going to change all of the
+
+1456
+00:24:20,549 --> 00:24:20,559
+is it's going to change all of the
+ 
+
+1457
+00:24:20,559 --> 00:24:21,830
+is it's going to change all of the
+entries where the country is equal to
+
+1458
+00:24:21,830 --> 00:24:21,840
+entries where the country is equal to
+ 
+
+1459
+00:24:21,840 --> 00:24:24,870
+entries where the country is equal to
+USA to be equal to United States. So now
+
+1460
+00:24:24,870 --> 00:24:24,880
+USA to be equal to United States. So now
+ 
+
+1461
+00:24:24,880 --> 00:24:26,950
+USA to be equal to United States. So now
+again, let's just copy this filter.
+
+1462
+00:24:26,950 --> 00:24:26,960
+again, let's just copy this filter.
+ 
+
+1463
+00:24:26,960 --> 00:24:29,990
+again, let's just copy this filter.
+Let's paste it down here and run. And
+
+1464
+00:24:29,990 --> 00:24:30,000
+Let's paste it down here and run. And
+ 
+
+1465
+00:24:30,000 --> 00:24:31,909
+Let's paste it down here and run. And
+there's none that equal USA because we
+
+1466
+00:24:31,909 --> 00:24:31,919
+there's none that equal USA because we
+ 
+
+1467
+00:24:31,919 --> 00:24:33,350
+there's none that equal USA because we
+changed it. And then if we go United
+
+1468
+00:24:33,350 --> 00:24:33,360
+changed it. And then if we go United
+ 
+
+1469
+00:24:33,360 --> 00:24:35,269
+changed it. And then if we go United
+States, you can see all of these are now
+
+1470
+00:24:35,269 --> 00:24:35,279
+States, you can see all of these are now
+ 
+
+1471
+00:24:35,279 --> 00:24:37,029
+States, you can see all of these are now
+equal to United States. And sorry, my
+
+1472
+00:24:37,029 --> 00:24:37,039
+equal to United States. And sorry, my
+ 
+
+1473
+00:24:37,039 --> 00:24:38,710
+equal to United States. And sorry, my
+voice was falling apart there. So I'm
+
+1474
+00:24:38,710 --> 00:24:38,720
+voice was falling apart there. So I'm
+ 
+
+1475
+00:24:38,720 --> 00:24:40,870
+voice was falling apart there. So I'm
+back. But you get the idea. Okay. So we
+
+1476
+00:24:40,870 --> 00:24:40,880
+back. But you get the idea. Okay. So we
+ 
+
+1477
+00:24:40,880 --> 00:24:42,630
+back. But you get the idea. Okay. So we
+can do kind of these multiple changes.
+
+1478
+00:24:42,630 --> 00:24:42,640
+can do kind of these multiple changes.
+ 
+
+1479
+00:24:42,640 --> 00:24:44,070
+can do kind of these multiple changes.
+Now I could also say where all of the
+
+1480
+00:24:44,070 --> 00:24:44,080
+Now I could also say where all of the
+ 
+
+1481
+00:24:44,080 --> 00:24:45,430
+Now I could also say where all of the
+countries are equal to USA, I want to
+
+1482
+00:24:45,430 --> 00:24:45,440
+countries are equal to USA, I want to
+ 
+
+1483
+00:24:45,440 --> 00:24:46,470
+countries are equal to USA, I want to
+change something else. I want to change
+
+1484
+00:24:46,470 --> 00:24:46,480
+change something else. I want to change
+ 
+
+1485
+00:24:46,480 --> 00:24:47,669
+change something else. I want to change
+the quantity, I want to change the
+
+1486
+00:24:47,669 --> 00:24:47,679
+the quantity, I want to change the
+ 
+
+1487
+00:24:47,679 --> 00:24:49,990
+the quantity, I want to change the
+product, I want to change the order ID,
+
+1488
+00:24:49,990 --> 00:24:50,000
+product, I want to change the order ID,
+ 
+
+1489
+00:24:50,000 --> 00:24:51,750
+product, I want to change the order ID,
+etc., etc. Okay, there's more advanced
+
+1490
+00:24:51,750 --> 00:24:51,760
+etc., etc. Okay, there's more advanced
+ 
+
+1491
+00:24:51,760 --> 00:24:53,750
+etc., etc. Okay, there's more advanced
+stuff that we can do there. Now, if we
+
+1492
+00:24:53,750 --> 00:24:53,760
+stuff that we can do there. Now, if we
+ 
+
+1493
+00:24:53,760 --> 00:24:55,750
+stuff that we can do there. Now, if we
+wanted to as well, so we have United
+
+1494
+00:24:55,750 --> 00:24:55,760
+wanted to as well, so we have United
+ 
+
+1495
+00:24:55,760 --> 00:24:57,110
+wanted to as well, so we have United
+States. Now we've kind of made this
+
+1496
+00:24:57,110 --> 00:24:57,120
+States. Now we've kind of made this
+ 
+
+1497
+00:24:57,120 --> 00:24:59,430
+States. Now we've kind of made this
+change. What we could do down here is we
+
+1498
+00:24:59,430 --> 00:24:59,440
+change. What we could do down here is we
+ 
+
+1499
+00:24:59,440 --> 00:25:00,710
+change. What we could do down here is we
+could say something like this. We could
+
+1500
+00:25:00,710 --> 00:25:00,720
+could say something like this. We could
+ 
+
+1501
+00:25:00,720 --> 00:25:07,269
+could say something like this. We could
+say DF country is equal to DF. Okay? and
+
+1502
+00:25:07,269 --> 00:25:07,279
+say DF country is equal to DF. Okay? and
+ 
+
+1503
+00:25:07,279 --> 00:25:10,710
+say DF country is equal to DF. Okay? and
+then country.string.upper.
+
+1504
+00:25:10,710 --> 00:25:10,720
+
+ 
+
+1505
+00:25:10,720 --> 00:25:12,070
+
+Now, if I do this, what it's going to do
+
+1506
+00:25:12,070 --> 00:25:12,080
+Now, if I do this, what it's going to do
+ 
+
+1507
+00:25:12,080 --> 00:25:13,430
+Now, if I do this, what it's going to do
+is it's going to say, okay, so we're
+
+1508
+00:25:13,430 --> 00:25:13,440
+is it's going to say, okay, so we're
+ 
+
+1509
+00:25:13,440 --> 00:25:14,630
+is it's going to say, okay, so we're
+going to take country and we're going to
+
+1510
+00:25:14,630 --> 00:25:14,640
+going to take country and we're going to
+ 
+
+1511
+00:25:14,640 --> 00:25:16,149
+going to take country and we're going to
+make it equal to the dataf frame
+
+1512
+00:25:16,149 --> 00:25:16,159
+make it equal to the dataf frame
+ 
+
+1513
+00:25:16,159 --> 00:25:18,230
+make it equal to the dataf frame
+country, but we're going to modify all
+
+1514
+00:25:18,230 --> 00:25:18,240
+country, but we're going to modify all
+ 
+
+1515
+00:25:18,240 --> 00:25:19,669
+country, but we're going to modify all
+of the values here so that they're
+
+1516
+00:25:19,669 --> 00:25:19,679
+of the values here so that they're
+ 
+
+1517
+00:25:19,679 --> 00:25:22,470
+of the values here so that they're
+completely uppercase. So now, if I run
+
+1518
+00:25:22,470 --> 00:25:22,480
+completely uppercase. So now, if I run
+ 
+
+1519
+00:25:22,480 --> 00:25:24,710
+completely uppercase. So now, if I run
+this, okay, let's wait. Then we go down
+
+1520
+00:25:24,710 --> 00:25:24,720
+this, okay, let's wait. Then we go down
+ 
+
+1521
+00:25:24,720 --> 00:25:29,110
+this, okay, let's wait. Then we go down
+here and we can say like this df
+
+1522
+00:25:29,110 --> 00:25:29,120
+here and we can say like this df
+ 
+
+1523
+00:25:29,120 --> 00:25:31,350
+here and we can say like this df
+country. Okay, and when we run this,
+
+1524
+00:25:31,350 --> 00:25:31,360
+country. Okay, and when we run this,
+ 
+
+1525
+00:25:31,360 --> 00:25:33,029
+country. Okay, and when we run this,
+notice that we get United States. Okay.
+
+1526
+00:25:33,029 --> 00:25:33,039
+notice that we get United States. Okay.
+ 
+
+1527
+00:25:33,039 --> 00:25:34,630
+notice that we get United States. Okay.
+And it's in all capitals and everything
+
+1528
+00:25:34,630 --> 00:25:34,640
+And it's in all capitals and everything
+ 
+
+1529
+00:25:34,640 --> 00:25:35,909
+And it's in all capitals and everything
+actually is in all capitals because
+
+1530
+00:25:35,909 --> 00:25:35,919
+actually is in all capitals because
+ 
+
+1531
+00:25:35,919 --> 00:25:37,750
+actually is in all capitals because
+we've updated it. So everything is in
+
+1532
+00:25:37,750 --> 00:25:37,760
+we've updated it. So everything is in
+ 
+
+1533
+00:25:37,760 --> 00:25:39,510
+we've updated it. So everything is in
+all capitals. So if you want to change
+
+1534
+00:25:39,510 --> 00:25:39,520
+all capitals. So if you want to change
+ 
+
+1535
+00:25:39,520 --> 00:25:41,830
+all capitals. So if you want to change
+everything in one of the columns, you
+
+1536
+00:25:41,830 --> 00:25:41,840
+everything in one of the columns, you
+ 
+
+1537
+00:25:41,840 --> 00:25:43,269
+everything in one of the columns, you
+can kind of do it like this. Again,
+
+1538
+00:25:43,269 --> 00:25:43,279
+can kind of do it like this. Again,
+ 
+
+1539
+00:25:43,279 --> 00:25:44,630
+can kind of do it like this. Again,
+there's multiple ways to do it, but that
+
+1540
+00:25:44,630 --> 00:25:44,640
+there's multiple ways to do it, but that
+ 
+
+1541
+00:25:44,640 --> 00:25:46,870
+there's multiple ways to do it, but that
+is one way. Cool. All right. Now, a few
+
+1542
+00:25:46,870 --> 00:25:46,880
+is one way. Cool. All right. Now, a few
+ 
+
+1543
+00:25:46,880 --> 00:25:48,149
+is one way. Cool. All right. Now, a few
+last things that I want to show you.
+
+1544
+00:25:48,149 --> 00:25:48,159
+last things that I want to show you.
+ 
+
+1545
+00:25:48,159 --> 00:25:50,230
+last things that I want to show you.
+Let's say that maybe we want to remove
+
+1546
+00:25:50,230 --> 00:25:50,240
+Let's say that maybe we want to remove
+ 
+
+1547
+00:25:50,240 --> 00:25:52,630
+Let's say that maybe we want to remove
+some entries from our data frame. So
+
+1548
+00:25:52,630 --> 00:25:52,640
+some entries from our data frame. So
+ 
+
+1549
+00:25:52,640 --> 00:25:54,070
+some entries from our data frame. So
+what I can do is say something like df
+
+1550
+00:25:54,070 --> 00:25:54,080
+what I can do is say something like df
+ 
+
+1551
+00:25:54,080 --> 00:25:56,310
+what I can do is say something like df
+is equal to df.drop. And then I can drop
+
+1552
+00:25:56,310 --> 00:25:56,320
+is equal to df.drop. And then I can drop
+ 
+
+1553
+00:25:56,320 --> 00:25:58,630
+is equal to df.drop. And then I can drop
+something like 39. Now, if I do that,
+
+1554
+00:25:58,630 --> 00:25:58,640
+something like 39. Now, if I do that,
+ 
+
+1555
+00:25:58,640 --> 00:26:00,310
+something like 39. Now, if I do that,
+that means I'm going to drop the row
+
+1556
+00:26:00,310 --> 00:26:00,320
+that means I'm going to drop the row
+ 
+
+1557
+00:26:00,320 --> 00:26:03,909
+that means I'm going to drop the row
+that's at index 39. So, when I run this,
+
+1558
+00:26:03,909 --> 00:26:03,919
+that's at index 39. So, when I run this,
+ 
+
+1559
+00:26:03,919 --> 00:26:05,590
+that's at index 39. So, when I run this,
+okay, that's going to now drop the row.
+
+1560
+00:26:05,590 --> 00:26:05,600
+okay, that's going to now drop the row.
+ 
+
+1561
+00:26:05,600 --> 00:26:07,830
+okay, that's going to now drop the row.
+So, if I go df.tail
+
+1562
+00:26:07,830 --> 00:26:07,840
+So, if I go df.tail
+ 
+
+1563
+00:26:07,840 --> 00:26:10,470
+So, if I go df.tail
+now, okay, then you're going to see that
+
+1564
+00:26:10,470 --> 00:26:10,480
+now, okay, then you're going to see that
+ 
+
+1565
+00:26:10,480 --> 00:26:12,549
+now, okay, then you're going to see that
+we no longer have row 39 because we
+
+1566
+00:26:12,549 --> 00:26:12,559
+we no longer have row 39 because we
+ 
+
+1567
+00:26:12,559 --> 00:26:13,990
+we no longer have row 39 because we
+removed it. So, if you want to remove an
+
+1568
+00:26:13,990 --> 00:26:14,000
+removed it. So, if you want to remove an
+ 
+
+1569
+00:26:14,000 --> 00:26:15,669
+removed it. So, if you want to remove an
+individual row, you can do it like this
+
+1570
+00:26:15,669 --> 00:26:15,679
+individual row, you can do it like this
+ 
+
+1571
+00:26:15,679 --> 00:26:17,669
+individual row, you can do it like this
+using df.drop.
+
+1572
+00:26:17,669 --> 00:26:17,679
+using df.drop.
+ 
+
+1573
+00:26:17,679 --> 00:26:19,830
+using df.drop.
+Okay. And sorry, I just needed to reload
+
+1574
+00:26:19,830 --> 00:26:19,840
+Okay. And sorry, I just needed to reload
+ 
+
+1575
+00:26:19,840 --> 00:26:21,350
+Okay. And sorry, I just needed to reload
+this data frame because I had messed a
+
+1576
+00:26:21,350 --> 00:26:21,360
+this data frame because I had messed a
+ 
+
+1577
+00:26:21,360 --> 00:26:22,630
+this data frame because I had messed a
+few things up. So, we are back here and
+
+1578
+00:26:22,630 --> 00:26:22,640
+few things up. So, we are back here and
+ 
+
+1579
+00:26:22,640 --> 00:26:23,830
+few things up. So, we are back here and
+I'm going to show you a few other things
+
+1580
+00:26:23,830 --> 00:26:23,840
+I'm going to show you a few other things
+ 
+
+1581
+00:26:23,840 --> 00:26:26,789
+I'm going to show you a few other things
+that we can do. Okay. So with pandas,
+
+1582
+00:26:26,789 --> 00:26:26,799
+that we can do. Okay. So with pandas,
+ 
+
+1583
+00:26:26,799 --> 00:26:28,710
+that we can do. Okay. So with pandas,
+cleaning data is also something that's
+
+1584
+00:26:28,710 --> 00:26:28,720
+cleaning data is also something that's
+ 
+
+1585
+00:26:28,720 --> 00:26:31,350
+cleaning data is also something that's
+going to happen quite a bit. Now one
+
+1586
+00:26:31,350 --> 00:26:31,360
+going to happen quite a bit. Now one
+ 
+
+1587
+00:26:31,360 --> 00:26:32,549
+going to happen quite a bit. Now one
+thing that you'll see a lot of people
+
+1588
+00:26:32,549 --> 00:26:32,559
+thing that you'll see a lot of people
+ 
+
+1589
+00:26:32,559 --> 00:26:36,230
+thing that you'll see a lot of people
+doing commonly is dropping NA tables. So
+
+1590
+00:26:36,230 --> 00:26:36,240
+doing commonly is dropping NA tables. So
+ 
+
+1591
+00:26:36,240 --> 00:26:38,870
+doing commonly is dropping NA tables. So
+they can say dataf frame.rop NA. Now
+
+1592
+00:26:38,870 --> 00:26:38,880
+they can say dataf frame.rop NA. Now
+ 
+
+1593
+00:26:38,880 --> 00:26:40,710
+they can say dataf frame.rop NA. Now
+what this means is drop anything that
+
+1594
+00:26:40,710 --> 00:26:40,720
+what this means is drop anything that
+ 
+
+1595
+00:26:40,720 --> 00:26:43,350
+what this means is drop anything that
+contains any null values or NA values
+
+1596
+00:26:43,350 --> 00:26:43,360
+contains any null values or NA values
+ 
+
+1597
+00:26:43,360 --> 00:26:44,870
+contains any null values or NA values
+because sometimes you'll load in data
+
+1598
+00:26:44,870 --> 00:26:44,880
+because sometimes you'll load in data
+ 
+
+1599
+00:26:44,880 --> 00:26:46,630
+because sometimes you'll load in data
+where you'll have like missing entries.
+
+1600
+00:26:46,630 --> 00:26:46,640
+where you'll have like missing entries.
+ 
+
+1601
+00:26:46,640 --> 00:26:47,909
+where you'll have like missing entries.
+So like if you were to run this for
+
+1602
+00:26:47,909 --> 00:26:47,919
+So like if you were to run this for
+ 
+
+1603
+00:26:47,919 --> 00:26:49,430
+So like if you were to run this for
+example, I mean it would remove those.
+
+1604
+00:26:49,430 --> 00:26:49,440
+example, I mean it would remove those.
+ 
+
+1605
+00:26:49,440 --> 00:26:50,710
+example, I mean it would remove those.
+In our case, we don't have any NA
+
+1606
+00:26:50,710 --> 00:26:50,720
+In our case, we don't have any NA
+ 
+
+1607
+00:26:50,720 --> 00:26:53,029
+In our case, we don't have any NA
+values. So there's no problem. But this
+
+1608
+00:26:53,029 --> 00:26:53,039
+values. So there's no problem. But this
+ 
+
+1609
+00:26:53,039 --> 00:26:53,990
+values. So there's no problem. But this
+is a common thing that you're going to
+
+1610
+00:26:53,990 --> 00:26:54,000
+is a common thing that you're going to
+ 
+
+1611
+00:26:54,000 --> 00:26:56,710
+is a common thing that you're going to
+see to clean data. Okay. Now, another
+
+1612
+00:26:56,710 --> 00:26:56,720
+see to clean data. Okay. Now, another
+ 
+
+1613
+00:26:56,720 --> 00:26:57,990
+see to clean data. Okay. Now, another
+thing you might see is something like
+
+1614
+00:26:57,990 --> 00:26:58,000
+thing you might see is something like
+ 
+
+1615
+00:26:58,000 --> 00:26:59,669
+thing you might see is something like
+df.fill
+
+1616
+00:26:59,669 --> 00:26:59,679
+df.fill
+ 
+
+1617
+00:26:59,679 --> 00:27:02,630
+df.fill
+na. So here maybe we're going to say
+
+1618
+00:27:02,630 --> 00:27:02,640
+na. So here maybe we're going to say
+ 
+
+1619
+00:27:02,640 --> 00:27:06,149
+na. So here maybe we're going to say
+okay we want to fill all of the order
+
+1620
+00:27:06,149 --> 00:27:06,159
+okay we want to fill all of the order
+ 
+
+1621
+00:27:06,159 --> 00:27:08,789
+okay we want to fill all of the order
+ids that don't exist with just zero.
+
+1622
+00:27:08,789 --> 00:27:08,799
+ids that don't exist with just zero.
+ 
+
+1623
+00:27:08,799 --> 00:27:10,070
+ids that don't exist with just zero.
+Okay. So in this case rather than
+
+1624
+00:27:10,070 --> 00:27:10,080
+Okay. So in this case rather than
+ 
+
+1625
+00:27:10,080 --> 00:27:12,230
+Okay. So in this case rather than
+removing it we just fill them with zero.
+
+1626
+00:27:12,230 --> 00:27:12,240
+removing it we just fill them with zero.
+ 
+
+1627
+00:27:12,240 --> 00:27:13,990
+removing it we just fill them with zero.
+And then you would usually specify in
+
+1628
+00:27:13,990 --> 00:27:14,000
+And then you would usually specify in
+ 
+
+1629
+00:27:14,000 --> 00:27:16,070
+And then you would usually specify in
+place equals true. And what that means
+
+1630
+00:27:16,070 --> 00:27:16,080
+place equals true. And what that means
+ 
+
+1631
+00:27:16,080 --> 00:27:17,510
+place equals true. And what that means
+is it's going to actually modify the
+
+1632
+00:27:17,510 --> 00:27:17,520
+is it's going to actually modify the
+ 
+
+1633
+00:27:17,520 --> 00:27:19,990
+is it's going to actually modify the
+existing data frame not return you a new
+
+1634
+00:27:19,990 --> 00:27:20,000
+existing data frame not return you a new
+ 
+
+1635
+00:27:20,000 --> 00:27:21,830
+existing data frame not return you a new
+data frame. because here if you don't
+
+1636
+00:27:21,830 --> 00:27:21,840
+data frame. because here if you don't
+ 
+
+1637
+00:27:21,840 --> 00:27:23,510
+data frame. because here if you don't
+have in place equals to true, this
+
+1638
+00:27:23,510 --> 00:27:23,520
+have in place equals to true, this
+ 
+
+1639
+00:27:23,520 --> 00:27:25,269
+have in place equals to true, this
+actually returns new data frame. This
+
+1640
+00:27:25,269 --> 00:27:25,279
+actually returns new data frame. This
+ 
+
+1641
+00:27:25,279 --> 00:27:27,190
+actually returns new data frame. This
+modifies the existing data frame. Okay,
+
+1642
+00:27:27,190 --> 00:27:27,200
+modifies the existing data frame. Okay,
+ 
+
+1643
+00:27:27,200 --> 00:27:28,789
+modifies the existing data frame. Okay,
+so those are two quick ways that you can
+
+1644
+00:27:28,789 --> 00:27:28,799
+so those are two quick ways that you can
+ 
+
+1645
+00:27:28,799 --> 00:27:30,310
+so those are two quick ways that you can
+kind of clean data that you're going to
+
+1646
+00:27:30,310 --> 00:27:30,320
+kind of clean data that you're going to
+ 
+
+1647
+00:27:30,320 --> 00:27:32,470
+kind of clean data that you're going to
+see frequently. Again, in our place or
+
+1648
+00:27:32,470 --> 00:27:32,480
+see frequently. Again, in our place or
+ 
+
+1649
+00:27:32,480 --> 00:27:33,590
+see frequently. Again, in our place or
+in our example, they don't really make
+
+1650
+00:27:33,590 --> 00:27:33,600
+in our example, they don't really make
+ 
+
+1651
+00:27:33,600 --> 00:27:34,789
+in our example, they don't really make
+too much sense, but I wanted to show
+
+1652
+00:27:34,789 --> 00:27:34,799
+too much sense, but I wanted to show
+ 
+
+1653
+00:27:34,799 --> 00:27:36,470
+too much sense, but I wanted to show
+them to you. Now, another thing that you
+
+1654
+00:27:36,470 --> 00:27:36,480
+them to you. Now, another thing that you
+ 
+
+1655
+00:27:36,480 --> 00:27:38,630
+them to you. Now, another thing that you
+can do is you can rename columns. So,
+
+1656
+00:27:38,630 --> 00:27:38,640
+can do is you can rename columns. So,
+ 
+
+1657
+00:27:38,640 --> 00:27:40,710
+can do is you can rename columns. So,
+for example, we want to rename a column.
+
+1658
+00:27:40,710 --> 00:27:40,720
+for example, we want to rename a column.
+ 
+
+1659
+00:27:40,720 --> 00:27:42,310
+for example, we want to rename a column.
+So, maybe we want to change order ID to
+
+1660
+00:27:42,310 --> 00:27:42,320
+So, maybe we want to change order ID to
+ 
+
+1661
+00:27:42,320 --> 00:27:44,310
+So, maybe we want to change order ID to
+be order space ID. And then we can say
+
+1662
+00:27:44,310 --> 00:27:44,320
+be order space ID. And then we can say
+ 
+
+1663
+00:27:44,320 --> 00:27:46,390
+be order space ID. And then we can say
+in place is equal to true. So, we can
+
+1664
+00:27:46,390 --> 00:27:46,400
+in place is equal to true. So, we can
+ 
+
+1665
+00:27:46,400 --> 00:27:49,110
+in place is equal to true. So, we can
+run this. And then if we go here and we
+
+1666
+00:27:49,110 --> 00:27:49,120
+run this. And then if we go here and we
+ 
+
+1667
+00:27:49,120 --> 00:27:51,029
+run this. And then if we go here and we
+print the data frame, you'll see now
+
+1668
+00:27:51,029 --> 00:27:51,039
+print the data frame, you'll see now
+ 
+
+1669
+00:27:51,039 --> 00:27:52,870
+print the data frame, you'll see now
+that the order ID has a space between
+
+1670
+00:27:52,870 --> 00:27:52,880
+that the order ID has a space between
+ 
+
+1671
+00:27:52,880 --> 00:27:54,310
+that the order ID has a space between
+it. All right, so let's scroll down.
+
+1672
+00:27:54,310 --> 00:27:54,320
+it. All right, so let's scroll down.
+ 
+
+1673
+00:27:54,320 --> 00:27:56,789
+it. All right, so let's scroll down.
+Let's make a few more cells. Uh, again,
+
+1674
+00:27:56,789 --> 00:27:56,799
+Let's make a few more cells. Uh, again,
+ 
+
+1675
+00:27:56,799 --> 00:27:58,230
+Let's make a few more cells. Uh, again,
+so much stuff to cover here, so I'm
+
+1676
+00:27:58,230 --> 00:27:58,240
+so much stuff to cover here, so I'm
+ 
+
+1677
+00:27:58,240 --> 00:27:59,430
+so much stuff to cover here, so I'm
+trying to be a little bit selective, but
+
+1678
+00:27:59,430 --> 00:27:59,440
+trying to be a little bit selective, but
+ 
+
+1679
+00:27:59,440 --> 00:28:00,789
+trying to be a little bit selective, but
+I'm going to show you a few other cool
+
+1680
+00:28:00,789 --> 00:28:00,799
+I'm going to show you a few other cool
+ 
+
+1681
+00:28:00,799 --> 00:28:02,870
+I'm going to show you a few other cool
+ways to analyze data. And then that's
+
+1682
+00:28:02,870 --> 00:28:02,880
+ways to analyze data. And then that's
+ 
+
+1683
+00:28:02,880 --> 00:28:05,990
+ways to analyze data. And then that's
+pretty much going to be it. Okay, so
+
+1684
+00:28:05,990 --> 00:28:06,000
+pretty much going to be it. Okay, so
+ 
+
+1685
+00:28:06,000 --> 00:28:08,310
+pretty much going to be it. Okay, so
+let's say we want to look at our
+
+1686
+00:28:08,310 --> 00:28:08,320
+let's say we want to look at our
+ 
+
+1687
+00:28:08,320 --> 00:28:10,310
+let's say we want to look at our
+countries, for example. What we can do
+
+1688
+00:28:10,310 --> 00:28:10,320
+countries, for example. What we can do
+ 
+
+1689
+00:28:10,320 --> 00:28:12,630
+countries, for example. What we can do
+is something like value counts. And
+
+1690
+00:28:12,630 --> 00:28:12,640
+is something like value counts. And
+ 
+
+1691
+00:28:12,640 --> 00:28:14,149
+is something like value counts. And
+notice it's showing me a bunch of other
+
+1692
+00:28:14,149 --> 00:28:14,159
+notice it's showing me a bunch of other
+ 
+
+1693
+00:28:14,159 --> 00:28:15,430
+notice it's showing me a bunch of other
+methods that I could use here, which is
+
+1694
+00:28:15,430 --> 00:28:15,440
+methods that I could use here, which is
+ 
+
+1695
+00:28:15,440 --> 00:28:16,789
+methods that I could use here, which is
+kind of funny. So there you go, guys.
+
+1696
+00:28:16,789 --> 00:28:16,799
+kind of funny. So there you go, guys.
+ 
+
+1697
+00:28:16,799 --> 00:28:18,070
+kind of funny. So there you go, guys.
+you can see just how much stuff actually
+
+1698
+00:28:18,070 --> 00:28:18,080
+you can see just how much stuff actually
+ 
+
+1699
+00:28:18,080 --> 00:28:20,310
+you can see just how much stuff actually
+exists inside of pandas. But if I were
+
+1700
+00:28:20,310 --> 00:28:20,320
+exists inside of pandas. But if I were
+ 
+
+1701
+00:28:20,320 --> 00:28:22,230
+exists inside of pandas. But if I were
+to run this for example, you see now
+
+1702
+00:28:22,230 --> 00:28:22,240
+to run this for example, you see now
+ 
+
+1703
+00:28:22,240 --> 00:28:23,669
+to run this for example, you see now
+that it's going to give me a count of
+
+1704
+00:28:23,669 --> 00:28:23,679
+that it's going to give me a count of
+ 
+
+1705
+00:28:23,679 --> 00:28:26,310
+that it's going to give me a count of
+every single value that exists inside of
+
+1706
+00:28:26,310 --> 00:28:26,320
+every single value that exists inside of
+ 
+
+1707
+00:28:26,320 --> 00:28:27,830
+every single value that exists inside of
+here. So if you wanted to see, okay, you
+
+1708
+00:28:27,830 --> 00:28:27,840
+here. So if you wanted to see, okay, you
+ 
+
+1709
+00:28:27,840 --> 00:28:29,350
+here. So if you wanted to see, okay, you
+know, how many products are from US, how
+
+1710
+00:28:29,350 --> 00:28:29,360
+know, how many products are from US, how
+ 
+
+1711
+00:28:29,360 --> 00:28:31,190
+know, how many products are from US, how
+many products are from South Korea, you
+
+1712
+00:28:31,190 --> 00:28:31,200
+many products are from South Korea, you
+ 
+
+1713
+00:28:31,200 --> 00:28:32,230
+many products are from South Korea, you
+could do something like this and you
+
+1714
+00:28:32,230 --> 00:28:32,240
+could do something like this and you
+ 
+
+1715
+00:28:32,240 --> 00:28:33,750
+could do something like this and you
+would really quickly kind of get that
+
+1716
+00:28:33,750 --> 00:28:33,760
+would really quickly kind of get that
+ 
+
+1717
+00:28:33,760 --> 00:28:36,630
+would really quickly kind of get that
+analysis. Now, what we also could do is
+
+1718
+00:28:36,630 --> 00:28:36,640
+analysis. Now, what we also could do is
+ 
+
+1719
+00:28:36,640 --> 00:28:38,549
+analysis. Now, what we also could do is
+we can group by. Now, if you ever worked
+
+1720
+00:28:38,549 --> 00:28:38,559
+we can group by. Now, if you ever worked
+ 
+
+1721
+00:28:38,559 --> 00:28:40,470
+we can group by. Now, if you ever worked
+in SQL before, you probably know what
+
+1722
+00:28:40,470 --> 00:28:40,480
+in SQL before, you probably know what
+ 
+
+1723
+00:28:40,480 --> 00:28:42,070
+in SQL before, you probably know what
+this is. But we could do something like
+
+1724
+00:28:42,070 --> 00:28:42,080
+this is. But we could do something like
+ 
+
+1725
+00:28:42,080 --> 00:28:47,350
+this is. But we could do something like
+df dot okay, group by. All right. And
+
+1726
+00:28:47,350 --> 00:28:47,360
+df dot okay, group by. All right. And
+ 
+
+1727
+00:28:47,360 --> 00:28:48,950
+df dot okay, group by. All right. And
+then we're going to group by the
+
+1728
+00:28:48,950 --> 00:28:48,960
+then we're going to group by the
+ 
+
+1729
+00:28:48,960 --> 00:28:50,950
+then we're going to group by the
+country. And then we could do something
+
+1730
+00:28:50,950 --> 00:28:50,960
+country. And then we could do something
+ 
+
+1731
+00:28:50,960 --> 00:28:53,190
+country. And then we could do something
+like price
+
+1732
+00:28:53,190 --> 00:28:53,200
+like price
+ 
+
+1733
+00:28:53,200 --> 00:28:55,750
+like price
+dot sum. Now, if I run this, what it's
+
+1734
+00:28:55,750 --> 00:28:55,760
+dot sum. Now, if I run this, what it's
+ 
+
+1735
+00:28:55,760 --> 00:28:57,190
+dot sum. Now, if I run this, what it's
+going to do is it's going to sum the
+
+1736
+00:28:57,190 --> 00:28:57,200
+going to do is it's going to sum the
+ 
+
+1737
+00:28:57,200 --> 00:28:59,029
+going to do is it's going to sum the
+total price of all of the products
+
+1738
+00:28:59,029 --> 00:28:59,039
+total price of all of the products
+ 
+
+1739
+00:28:59,039 --> 00:29:02,389
+total price of all of the products
+grouped by countries. So for Argentina,
+
+1740
+00:29:02,389 --> 00:29:02,399
+grouped by countries. So for Argentina,
+ 
+
+1741
+00:29:02,399 --> 00:29:04,470
+grouped by countries. So for Argentina,
+all of the products there, their price
+
+1742
+00:29:04,470 --> 00:29:04,480
+all of the products there, their price
+ 
+
+1743
+00:29:04,480 --> 00:29:08,389
+all of the products there, their price
+total together is $22. Colombia 280. And
+
+1744
+00:29:08,389 --> 00:29:08,399
+total together is $22. Colombia 280. And
+ 
+
+1745
+00:29:08,399 --> 00:29:09,909
+total together is $22. Colombia 280. And
+you can keep going right all the way
+
+1746
+00:29:09,909 --> 00:29:09,919
+you can keep going right all the way
+ 
+
+1747
+00:29:09,919 --> 00:29:12,710
+you can keep going right all the way
+down to USA, 1265.
+
+1748
+00:29:12,710 --> 00:29:12,720
+down to USA, 1265.
+ 
+
+1749
+00:29:12,720 --> 00:29:13,830
+down to USA, 1265.
+Okay, so that's something interesting
+
+1750
+00:29:13,830 --> 00:29:13,840
+Okay, so that's something interesting
+ 
+
+1751
+00:29:13,840 --> 00:29:15,510
+Okay, so that's something interesting
+that you can do. And then also let's
+
+1752
+00:29:15,510 --> 00:29:15,520
+that you can do. And then also let's
+ 
+
+1753
+00:29:15,520 --> 00:29:16,870
+that you can do. And then also let's
+just do another one. We can do something
+
+1754
+00:29:16,870 --> 00:29:16,880
+just do another one. We can do something
+ 
+
+1755
+00:29:16,880 --> 00:29:20,470
+just do another one. We can do something
+like df dots sort values and then
+
+1756
+00:29:20,470 --> 00:29:20,480
+like df dots sort values and then
+ 
+
+1757
+00:29:20,480 --> 00:29:23,350
+like df dots sort values and then
+something like not that price ascending
+
+1758
+00:29:23,350 --> 00:29:23,360
+something like not that price ascending
+ 
+
+1759
+00:29:23,360 --> 00:29:25,510
+something like not that price ascending
+for example. Let's remove this. Of
+
+1760
+00:29:25,510 --> 00:29:25,520
+for example. Let's remove this. Of
+ 
+
+1761
+00:29:25,520 --> 00:29:27,430
+for example. Let's remove this. Of
+course the autocomplete is really being
+
+1762
+00:29:27,430 --> 00:29:27,440
+course the autocomplete is really being
+ 
+
+1763
+00:29:27,440 --> 00:29:30,149
+course the autocomplete is really being
+quite difficult to deal with here. Okay.
+
+1764
+00:29:30,149 --> 00:29:30,159
+quite difficult to deal with here. Okay.
+ 
+
+1765
+00:29:30,159 --> 00:29:32,070
+quite difficult to deal with here. Okay.
+So let's go here and run this. And then
+
+1766
+00:29:32,070 --> 00:29:32,080
+So let's go here and run this. And then
+ 
+
+1767
+00:29:32,080 --> 00:29:33,750
+So let's go here and run this. And then
+you see now they were running this with
+
+1768
+00:29:33,750 --> 00:29:33,760
+you see now they were running this with
+ 
+
+1769
+00:29:33,760 --> 00:29:35,430
+you see now they were running this with
+the price ascending and you can kind of
+
+1770
+00:29:35,430 --> 00:29:35,440
+the price ascending and you can kind of
+ 
+
+1771
+00:29:35,440 --> 00:29:37,430
+the price ascending and you can kind of
+scroll down and see all of the product
+
+1772
+00:29:37,430 --> 00:29:37,440
+scroll down and see all of the product
+ 
+
+1773
+00:29:37,440 --> 00:29:39,110
+scroll down and see all of the product
+prices or sorry descending not
+
+1774
+00:29:39,110 --> 00:29:39,120
+prices or sorry descending not
+ 
+
+1775
+00:29:39,120 --> 00:29:40,870
+prices or sorry descending not
+ascending. All right. So that's pretty
+
+1776
+00:29:40,870 --> 00:29:40,880
+ascending. All right. So that's pretty
+ 
+
+1777
+00:29:40,880 --> 00:29:42,470
+ascending. All right. So that's pretty
+much it. Now look there's so much other
+
+1778
+00:29:42,470 --> 00:29:42,480
+much it. Now look there's so much other
+ 
+
+1779
+00:29:42,480 --> 00:29:44,549
+much it. Now look there's so much other
+stuff to cover. Last quick thing I will
+
+1780
+00:29:44,549 --> 00:29:44,559
+stuff to cover. Last quick thing I will
+ 
+
+1781
+00:29:44,559 --> 00:29:45,590
+stuff to cover. Last quick thing I will
+show you is that if you make
+
+1782
+00:29:45,590 --> 00:29:45,600
+show you is that if you make
+ 
+
+1783
+00:29:45,600 --> 00:29:47,590
+show you is that if you make
+modifications to a dataf frame and you
+
+1784
+00:29:47,590 --> 00:29:47,600
+modifications to a dataf frame and you
+ 
+
+1785
+00:29:47,600 --> 00:29:48,870
+modifications to a dataf frame and you
+want to save it, you can do something
+
+1786
+00:29:48,870 --> 00:29:48,880
+want to save it, you can do something
+ 
+
+1787
+00:29:48,880 --> 00:29:50,710
+want to save it, you can do something
+like df.2
+
+1788
+00:29:50,710 --> 00:29:50,720
+like df.2
+ 
+
+1789
+00:29:50,720 --> 00:29:54,549
+like df.2
+csv can do, you know, new file.csv.
+
+1790
+00:29:54,549 --> 00:29:54,559
+csv can do, you know, new file.csv.
+ 
+
+1791
+00:29:54,559 --> 00:29:56,230
+csv can do, you know, new file.csv.
+And if you want to include the indexes,
+
+1792
+00:29:56,230 --> 00:29:56,240
+And if you want to include the indexes,
+ 
+
+1793
+00:29:56,240 --> 00:29:57,990
+And if you want to include the indexes,
+you can say index equals true. If you
+
+1794
+00:29:57,990 --> 00:29:58,000
+you can say index equals true. If you
+ 
+
+1795
+00:29:58,000 --> 00:30:00,230
+you can say index equals true. If you
+don't, you can say index equals false.
+
+1796
+00:30:00,230 --> 00:30:00,240
+don't, you can say index equals false.
+ 
+
+1797
+00:30:00,240 --> 00:30:01,669
+don't, you can say index equals false.
+And then boom, it will create a new file
+
+1798
+00:30:01,669 --> 00:30:01,679
+And then boom, it will create a new file
+ 
+
+1799
+00:30:01,679 --> 00:30:03,750
+And then boom, it will create a new file
+for you. So if I run this here, should
+
+1800
+00:30:03,750 --> 00:30:03,760
+for you. So if I run this here, should
+ 
+
+1801
+00:30:03,760 --> 00:30:06,149
+for you. So if I run this here, should
+see that we get this new file.csv that
+
+1802
+00:30:06,149 --> 00:30:06,159
+see that we get this new file.csv that
+ 
+
+1803
+00:30:06,159 --> 00:30:07,830
+see that we get this new file.csv that
+has all of these new values inside of
+
+1804
+00:30:07,830 --> 00:30:07,840
+has all of these new values inside of
+ 
+
+1805
+00:30:07,840 --> 00:30:09,750
+has all of these new values inside of
+here that we modified from our dataf
+
+1806
+00:30:09,750 --> 00:30:09,760
+here that we modified from our dataf
+ 
+
+1807
+00:30:09,760 --> 00:30:11,669
+here that we modified from our dataf
+frame. Okay, so I think with that said
+
+1808
+00:30:11,669 --> 00:30:11,679
+frame. Okay, so I think with that said
+ 
+
+1809
+00:30:11,679 --> 00:30:13,029
+frame. Okay, so I think with that said
+guys, that's going to wrap up this
+
+1810
+00:30:13,029 --> 00:30:13,039
+guys, that's going to wrap up this
+ 
+
+1811
+00:30:13,039 --> 00:30:15,029
+guys, that's going to wrap up this
+video. Again, all of this code will be
+
+1812
+00:30:15,029 --> 00:30:15,039
+video. Again, all of this code will be
+ 
+
+1813
+00:30:15,039 --> 00:30:16,630
+video. Again, all of this code will be
+available from the link in the
+
+1814
+00:30:16,630 --> 00:30:16,640
+available from the link in the
+ 
+
+1815
+00:30:16,640 --> 00:30:18,389
+available from the link in the
+description in case you want to check it
+
+1816
+00:30:18,389 --> 00:30:18,399
+description in case you want to check it
+ 
+
+1817
+00:30:18,399 --> 00:30:20,230
+description in case you want to check it
+out. There is a lot of stuff you can do
+
+1818
+00:30:20,230 --> 00:30:20,240
+out. There is a lot of stuff you can do
+ 
+
+1819
+00:30:20,240 --> 00:30:22,149
+out. There is a lot of stuff you can do
+with pandas. This video could easily be
+
+1820
+00:30:22,149 --> 00:30:22,159
+with pandas. This video could easily be
+ 
+
+1821
+00:30:22,159 --> 00:30:24,630
+with pandas. This video could easily be
+7 8 hours long. If you want more pandas
+
+1822
+00:30:24,630 --> 00:30:24,640
+7 8 hours long. If you want more pandas
+ 
+
+1823
+00:30:24,640 --> 00:30:26,230
+7 8 hours long. If you want more pandas
+content, then please let me know and I
+
+1824
+00:30:26,230 --> 00:30:26,240
+content, then please let me know and I
+ 
+
+1825
+00:30:26,240 --> 00:30:28,970
+content, then please let me know and I
+would be happy to make it.
+
+1826
+00:30:28,970 --> 00:30:28,980
+would be happy to make it.
+ 
+
+1827
+00:30:28,980 --> 00:30:38,060
+would be happy to make it.
+[Music]
+

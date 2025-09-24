@@ -1,0 +1,41 @@
+OrderID,Customer,Product,Category,Quantity,Price,OrderDate,Shipped,Country,Revenue
+1001,JOHN SMITH,Laptop,Electronics,1,1320.0,2024-06-01,Yes,United States,1200.0
+1002,SARAH LEE,Headphones,Electronics,2,165.0,2024-06-03,No,Canada,300.0
+1003,ALI KHAN,Office Chair,Furniture,1,330.0,2024-06-04,Yes,UAE,300.0
+1004,ALICE WONG,Desk Lamp,Furniture,3,49.50000000000001,2024-06-05,Yes,Singapore,135.0
+1005,CARLOS MENDEZ,Keyboard,Electronics,2,88.0,2024-06-06,No,Mexico,160.0
+1006,NORA IBRAHIM,Notebook,Stationery,5,5.5,2024-06-07,Yes,UAE,25.0
+1007,EMILY DAVIS,Standing Desk,Furniture,1,495.00000000000006,2024-06-08,Yes,UK,450.0
+1008,JAMES PARK,Monitor,Electronics,2,242.00000000000003,2024-06-09,No,South Korea,440.0
+1009,MARIA ROSSI,Pen,Stationery,10,1.6500000000000001,2024-06-10,Yes,Italy,15.0
+1010,TAKESHI NAKAMURA,Mouse,Electronics,1,38.5,2024-06-11,Yes,Japan,35.0
+1011,SOPHIE MARTIN,Webcam,Electronics,1,93.50000000000001,2024-06-12,Yes,France,85.0
+1012,RAJ PATEL,File Cabinet,Furniture,2,198.00000000000003,2024-06-13,No,India,360.0
+1013,EMMA WILSON,Stapler,Stationery,3,13.200000000000001,2024-06-14,Yes,Australia,36.0
+1014,DIEGO RODRIGUEZ,USB Drive,Electronics,5,27.500000000000004,2024-06-15,Yes,Spain,125.0
+1015,LISA CHEN,Bookshelf,Furniture,1,308.0,2024-06-16,No,China,280.0
+1016,AHMED HASSAN,Printer Paper,Stationery,20,8.8,2024-06-17,Yes,Egypt,160.0
+1017,ANNA KOWALSKI,Wireless Mouse,Electronics,2,49.50000000000001,2024-06-18,Yes,Poland,90.0
+1018,MICHAEL BROWN,Desk Organizer,Furniture,1,71.5,2024-06-19,No,USA,65.0
+1019,YUKI TANAKA,Calculator,Electronics,1,16.5,2024-06-20,Yes,Japan,15.0
+1020,FATIMA AL-ZAHRA,Whiteboard,Furniture,1,132.0,2024-06-21,Yes,Saudi Arabia,120.0
+1021,DAVID THOMPSON,Highlighters,Stationery,8,3.8500000000000005,2024-06-22,No,Canada,28.0
+1022,ISABELLA SILVA,Bluetooth Speaker,Electronics,1,104.50000000000001,2024-06-23,Yes,Brazil,95.0
+1023,OLIVER SCHMIDT,Office Plant,Furniture,2,38.5,2024-06-24,Yes,Germany,70.0
+1024,ZARA AHMED,Sticky Notes,Stationery,15,4.4,2024-06-25,No,Pakistan,60.0
+1025,LUCAS ANDERSON,Tablet Stand,Electronics,1,30.800000000000004,2024-06-26,Yes,Sweden,28.0
+1026,CHLOE DUBOIS,Paper Shredder,Electronics,1,82.5,2024-06-27,Yes,France,75.0
+1027,MIGUEL TORRES,Desk Chair Mat,Furniture,1,24.200000000000003,2024-06-28,No,Argentina,22.0
+1028,NINA PETROV,Binder Clips,Stationery,12,2.75,2024-06-29,Yes,Russia,30.0
+1029,SEO-YEON KIM,Wireless Keyboard,Electronics,1,121.00000000000001,2024-06-30,Yes,South Korea,110.0
+1030,GIUSEPPE ROMANO,Desk Calendar,Furniture,1,19.8,2024-07-01,No,Italy,18.0
+1031,AMIRA HASSAN,USB Hub,Electronics,1,35.2,2024-07-02,Yes,Morocco,32.0
+1032,THOMAS MÜLLER,Document Scanner,Electronics,1,154.0,2024-07-03,Yes,Germany,140.0
+1033,SOFIA RODRIGUEZ,Desk Drawer Organizer,Furniture,1,46.2,2024-07-04,No,Colombia,42.0
+1034,ALEX JOHNSON,Index Cards,Stationery,100,0.8800000000000001,2024-07-05,Yes,USA,80.0
+1035,YUKI YAMAMOTO,Monitor Stand,Electronics,1,60.50000000000001,2024-07-06,Yes,Japan,55.0
+1036,EMMA THOMPSON,Desk Lamp with USB,Furniture,1,74.80000000000001,2024-07-07,No,UK,68.0
+1037,CARLOS SANTOS,Wireless Earbuds,Electronics,1,137.5,2024-07-08,Yes,Portugal,125.0
+1038,LEILA MANSOURI,Desk Pad,Furniture,1,30.800000000000004,2024-07-09,Yes,Iran,28.0
+1039,DANIEL KIM,Power Strip,Electronics,2,19.8,2024-07-10,No,South Korea,36.0
+1040,ANNA IVANOVA,Desk Clock,Furniture,1,38.5,2024-07-11,Yes,Ukraine,35.0
